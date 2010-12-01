@@ -1,4 +1,4 @@
-Wiki Pages: <a href="https://github.com/Mottie/Keyboard/wiki">Home</a> | <a href="https://github.com/Mottie/Keyboard/wiki/Setup">Setup</a> | <a href="https://github.com/Mottie/Keyboard/wiki/Options">Options</a> ( <a href="https://github.com/Mottie/Keyboard/wiki/Layout">Layout</a> , <a href="https://github.com/Mottie/Keyboard/wiki/Language">Language</a> , <a href="https://github.com/Mottie/Keyboard/wiki/Useability">Useability</a> )  <a href="https://github.com/Mottie/Keyboard/wiki/Methods">Methods</a> | <a href="https://github.com/Mottie/Keyboard/wiki/Theme">Theme</a> | <a href="https://github.com/Mottie/Keyboard/wiki/Log">Log</a>
+Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
 Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] and on [Snipplr][3].
 
@@ -8,6 +8,7 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
 * The user can then type and preview their input before Accepting or Canceling.
 * Add custom keyboard layouts easily.
 * Add up to four standard key sets to each layout that use the shift and alt keys.
+* Add any number of optional modifier keys (meta keys) to add more key sets.
 * Position the keyboard in any location around the element, or target another element on the page.
 * Easily modify the key text to any language or symbol.
 * Allow direct input or lock the preview window.
