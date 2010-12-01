@@ -1,0 +1,86 @@
+Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]] ) | [[Methods]] | [[Theme]] | [[Log]]
+
+**Changelog**
+
+Version 1.5.3  (12/1/2010)
+
+* Added optional modifier keys (meta) to add additional key sets. There is no limit on the number of meta keys you can add. Look for meta key in the customLayout section for more details.
+* Changed keyset class names to include '-keyset' in them.
+* Completely changed the layout format
+    * When adding a custom layout, each keyset is named with all of it rows. This will make it easier to add meta key sets without defining shift and alt key sets as would be necessary in the original formatting. See the customLayout section for more details.
+    * Each keyset now contains the keyboard rows instead of each row containing each keyset. See the example HTML in the Theme section above.
+* Added another method to position the keyboard since the `position` property `of` works well if you target a single target. This new method requires the target to be added to the element data - in a variable named `keyboardPosition`. See the positioning section above for more details.
+
+Version 1.5.2 (11/30/2010)
+
+* Keyboard build now occurs after the target element gets focus to speed up startup.
+
+Version 1.5.1 (11/29/2010)
+
+* Added 'ui-keyboard-input' class to the target element.
+* Added `wheelMessage` to allow changing the language - this message is added to the hovered key's title attribute to so the user knows they can use the mousewheel to see the other key sets for that same key.
+* Added event triggers - `accepted`, `canceled`, `hidden` and `visible`. Open the (Firefox) firebug console to see the callback messages on the demo page.
+* Added `position` property `of`. By default (when it is `null`) it is set to the input element, but you can change it so the keyboard attaches to another object.
+* Modified the code to work with hidden inputs - but not `type="hidden"` inputs! See the last example on the demo page.
+* Added destroy method.
+
+Version 1.5 (11/28/2010)
+
+* Changed class of preview window from 'ui-state-active' to 'ui-widget-content' because it looks bad in some themes.
+* Added 'ui-widget-content' class to the element (input or textarea).
+* Added International keyboard Layout (AltGr key) and expanded the keysets up to four.
+* Added more special/"action" keys:
+    * Previous text only keys now have a companion symbol only key. The abbreviated names contain only a symbol so as to fit the layout style as desired.
+    * Added alt key to allow accessing two additional key sets.
+    * Changed name of {neg} to {sign}. This key changes the sign of the input.
+    * Added tab key
+* Fixed positioning utility problem I added in the last version - show the popup before positioning (duh).
+* Added `position` option to allow positioning the keyboard anywhere around the input/textarea.
+* Added `display` option to support multiple languages or change key symbols.
+* Added `actionClass` option to allow changing the style of the accept and cancel keys.
+* Added `lockInput` option to lock or unlock the ability to access the preview window.
+* Added `keyBinding` option to change the keyboard key behaviour.
+* Added `useCombos` to enable the dead key emulation which allows entering diacritic key combinations.
+* Using the escape key now closes the keyboard.
+* Added mousewheel support to allow scrolling through the other keysets while hovering over a key.
+* Added ARIA support (may not be complete).
+
+Version 1.4.2 (11/26/2010)
+
+* Made a copy of the code and documentation hosted at [snipplr][3] on github.
+* Slightly modified the code to correct JSLint nags. All except functions in a loop and adding conditions inside for in loop - will be fixed in next version.
+* Had to fix the keyboard positioning so it would work in IE properly
+    * Using jQuery UI position utility was causing a bug where opening the keyboard popup more than once would move the popup down and left
+    * See a demo of the problem here: http://jsfiddle.net/Mottie/EMXGF/.
+* Will add you Jeremy when you get a github account :)
+
+Version 1.4.1 (11/18/2010)
+
+* Attach keyboard to the body tag for instances where a parent element is position relative
+* Add focus method to refocus the input preview so that a cursor is visible
+
+Version 1.4
+
+* Update positioning to jQuery UI 1.8 position method
+* Other tweaks for cleaning code
+
+Version 1.3 (1/17/2010)
+
+* Hide keyboard when clicking outside of keyboard
+* Tweek positioning to fit better on screen if page scrolled or resized
+
+Version 1.2 (1/15/2010)
+
+* Align keyboard with element it is called from
+* Append keyboard DOM to elements parent instead of body
+
+Version 1.1 (10/30/2009)
+
+* Change Preview window to clone the selected element to match the proper formatting of the element (i.e. not showing characters in password fields)
+* Add Return key to insert new lines into textareas
+* Change style of Accept and Cancel buttons to "ui-state-highlight" to standout
+* Add ability for designer to create a custom keyboard layout
+
+Version 1.0 (10/21/2009)
+
+* Initial build by Jeremy Satterfield.
