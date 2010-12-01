@@ -1,3 +1,5 @@
+Wiki Pages: <a href="https://github.com/Mottie/Keyboard/wiki">Home</a> | <a href="https://github.com/Mottie/Keyboard/wiki/Setup">Setup</a> | <a href="https://github.com/Mottie/Keyboard/wiki/Options">Options</a> ( <a href="https://github.com/Mottie/Keyboard/wiki/Layout">Layout</a> , <a href="https://github.com/Mottie/Keyboard/wiki/Language">Language</a> , <a href="https://github.com/Mottie/Keyboard/wiki/Useability">Useability</a> )  <a href="https://github.com/Mottie/Keyboard/wiki/Methods">Methods</a> | <a href="https://github.com/Mottie/Keyboard/wiki/Theme">Theme</a> | <a href="https://github.com/Mottie/Keyboard/wiki/Log">Log</a>
+
 * Page Head
 
         <!-- jQuery & jQueryUI + theme -->
