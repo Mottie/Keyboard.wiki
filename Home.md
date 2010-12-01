@@ -27,7 +27,12 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
 * ARIA support (may not be fully implemented)
 * As a jQuery UI widget, this widget styling will automatically match the selected jQuery UI theme with the exception of the required CSS listed below.
 
+**Licensing**
+
+* [Creative Commons Attribution-Share Alike 3.0 Unported License][5]
+
   [1]: http://jsatt.blogspot.com/2010/01/on-screen-keyboard-widget-using-jquery.html
   [2]: http://plugins.jquery.com/project/virtual_keyboard
   [3]: http://snipplr.com/view/21577/virtual-keyboard-widget/
   [4]: http://mottie.github.com/Keyboard/
+  [5]: http://creativecommons.org/licenses/by-sa/3.0/
