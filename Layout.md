@@ -12,24 +12,38 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 
 **`customLayout`** - [Array] Specify a custom layout
 
-* An Array of arrays & each internal array is a new keyboard row.
+* **This was completely changed in version 1.5.3!**
+* The layout is defined as an object with arrays.
+* The object is set up as a `key : value` pair.
+* The key is the name of the key set: `'default'` (no modifier), `'shift'`, `'alt'`, `'alt-shift'`, `'meta#'`.
+* The value is an array containing blocks of strings that represent a keyboard row.
+* Inside each block are the defined keys, which must be separated from each other with a space.
+* The keys are added from top to bottom and left to right, so set it up appropriately.
+* Regular keys should be a single character or unicode string (e.g. \u2190 = left arrow).
+* Special action keys have curly brackets `{a}` around them.
 
         // two row keyboard
-        [ [row1], [row2] ]
+        customLayout: { 'default': ['r o w 1 {c}', 'r o w 2 {a}'] }
 
         // example: four rows; no shift/alt key sets
-        [ ['r o w 1'], ['r o w 2'], ['r o w 3'], ['{accept} {cancel}'] ]
+        customLayout: { 'default': ['r o w 1', 'r o w 2', 'r o w 3, '{accept} {cancel}'] }
 
-* Each internal array can contain one to four rows (default, shifted, alt and alt-shift... respectively).
-* String elements (Lower case and Upper case, alt lower case and alt-upper case respectively).
-* Each string element must have each character or key seperated by a space.
+* The default key set is shown above and should be defined in every custom layout.
+* To add additional key sets (e.g. `'shift'`) copy the same pattern as the default definition:
 
         // two rows; each row has four key sets. An {accept} or {check}, {shift} and {alt} key are required.
-        [ [default, shifted, alt, alt-shift], [default, shifted, alt, alt-shift] ]
+        customLayout: { 
+          'default': ['r o w 1 {c}', 'r o w 2 {a}'],
+          'shift'  : ['R O W 1 {c}', 'R O W 2 {a}']
+        }
 
-        // example: three rows; shift keyset rows included
+        // example: three rows and three key sets - shift & meta1 keyset rows included
         // note: the {shift} needs to be included in both the default and shifted keysets, that's why there are two
-        [ ['a b c d', 'A B C D'], ['e f g h', 'E F G H'], ['{shift} {check}', '{shift} {check}'] ]
+        customLayout: {
+          'default': ['a b c d e', 'f g h i j', '{shift} {meta1} {a} {c}'],
+          'shift'  : ['A B C D E', 'F G H I J', '{shift} {meta1} {a} {c}'],
+          'meta1'  : ['1 2 3 4 5', '6 7 8 9 0', '{shift} {meta1} {a} {c}']
+        }
 
 * In the list below where two special/"Action" keys are shown, both keys have the same action but different appearances.
 * Special/"Action" keys include:
@@ -57,7 +71,7 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
     * To add a new meta key set, add the name 'meta' plus a number (no spaces) in the `customLayout` definition, then define the key set.
     * Adding the display meta# name is optional, but the key added will be named 'meta#'.
     * The meta key that switches the key set must match the name defined in the customLayout, but be surrounded by curly brackets {}
-    * For example, if I add a `'meta1'` set, then the meta key that activates the set will be called `{meta1}`. See the example below and view the demo source for another example.
+    * For example, if I add a `'meta1'` key set in the custom layout, then the meta key that activates the set will be called `{meta1}` - added to the array. See the example below and view the demo source for another example.
 
             $('#meta').keyboard({
               layout: 'custom',
@@ -66,18 +80,9 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
                 'meta2'  : '\u2665'  // Heart
               },
               customLayout: {
-                'default' : [
-                  'd e f a u l t',
-                  '{meta1} {meta2} {accept} {cancel}'
-                ],
-                'meta1' : [
-                  'm y m e t a 1',
-                  '{meta1} {meta2} {accept} {cancel}'
-                ],
-                'meta2' : [
-                  'M Y M E T A 2',
-                  '{meta1} {meta2} {accept} {cancel}'
-                ]
+                'default' : [ 'd e f a u l t', '{meta1} {meta2} {accept} {cancel}' ],
+                'meta1'   : [ 'm y m e t a 1', '{meta1} {meta2} {accept} {cancel}' ],
+                'meta2'   : [ 'M Y M E T A 2', '{meta1} {meta2} {accept} {cancel}' ]
               }
             });
 
