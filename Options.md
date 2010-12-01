@@ -1,0 +1,24 @@
+Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]] ) | [[Methods]] | [[Theme]] | [[Log]]
+
+**Options overview**
+
+* [[Layout]]
+
+    * `layout` - [String] Specify which keyboard layout to use.
+    * `customLayout` - [Array] Specify a custom layout.
+    * `position` [Object] Set keyboard positioning.
+
+* [[Language & Look|Language]]
+
+    * `display` - [Object] Button language / symbol options.
+    * `wheelMessage` - [String] Message to tell users about the hidden feature.
+    * `actionClass` - [String] Class name used to make keys a different color.
+
+* [[Useability]]
+
+    * `lockInput` - [Boolean] Allow access to the preview window from outside the virtual keyboard
+    * `keyBinding` - [String] Mouse event used to interact with the key.
+    * `useCombos` [Boolean] Allows users to type in key combos to add characters with diacritics
+    * `Combos` [Object] Contains the list of diacritics. Not listed in the options, but you can add more if you wish
+
+
