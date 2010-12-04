@@ -18,7 +18,7 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 
         <!-- Target Input (script is initialized on this element by targeting "#keyboard") -->
         <input id="keyboard" class="ui-keyboard-input ui-widget-content ui-corner-all" type="text">
-        
+        <!-- ... -->
         <!-- Keyboard wrapper (QWERTY layout) -->
         <div class="ui-keyboard ui-widget-content ui-widget ui-corner-all ui-helper-clearfix ui-helper-hidden-accessible">
           <!-- preview window -->
