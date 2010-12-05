@@ -8,20 +8,22 @@ Version 1.5.4 (12/5/2010)
 * Added a `maxLength` option to limit the amount of text. It is set to `false` by default which disables the limit.
 * Added a way to name keys, these names are added to the key's title attribute. If a tooltip plugin is used on the page, just target '.ui-keyboard-button' and get the tooltip from the title.
     * Keys defined in the `display` option follow this format "Key Name:Key's Label". The "Key Name" is what is actually shown on the virtual keyboard, while "Key's Label" is added to the key's title attribute. The "Key's Label" can include spaces.
-
-            display: {
-              'accept' : 'Accept:Accept the Content',
-              'meta1'  : '\u2666:Alternate character set',  // Diamond
-              'meta2'  : '\u2665:Some other character set', // Heart
-            }
+```javascript
+  display: {
+    'accept' : 'Accept:Accept the Content',
+    'meta1'  : '\u2666:Alternate character set',  // Diamond
+    'meta2'  : '\u2665:Some other character set', // Heart
+  }
+```
 
     * The key names defined in the `customLayout` cannot include spaces, the script will assume you want a new key. So only in the `customLayout` follow this format "key:Key_Label" - replace all spaces with an underscore. Here is an example (view demo.js for another example - Meta):
-
-            customLayout: {
-              'default' : [
-                '! @:this_is_an_at_symbol # $ % ^ & *:this_is_an_asterisk ( ) - + {bksp}'
-              ]
-            }
+```javascript
+  customLayout: {
+    'default' : [
+      '! @:this_is_an_at_symbol # $ % ^ & *:this_is_an_asterisk ( ) - + {bksp}'
+    ]
+  }
+```
 
     * View demo.js source for more examples.
 
