@@ -26,7 +26,7 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
   customLayout: { 'default': ['r o w 1 {c}', 'r o w 2 {a}'] }
 
   // example: four rows; no shift/alt key sets
-  customLayout: { 'default': ['r o w 1', 'r o w 2', 'r o w 3, '{accept} {cancel}'] }
+  customLayout: { 'default': ['r o w 1', 'r o w 2', 'r o w 3', '{accept} {cancel}'] }
 ```
 
 * The default key set is shown above and must be defined in every custom layout.
