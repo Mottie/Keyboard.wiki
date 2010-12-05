@@ -12,7 +12,8 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
 * Position the keyboard in any location around the element, or target another element on the page.
 * Easily modify the key text to any language or symbol.
 * Allow direct input or lock the preview window.
-* Scroll through the other key sets using the mousewheel while hovering over a key to bypass the need to use alt, shift or meta keys.
+* Set a maximum length to the inputted content.
+* Scroll through the other key sets using the mouse wheel while hovering over a key to bypass the need to use alt, shift or meta keys.
 * Easily type in characters with diacritics. Here are some default combination examples - it is possible to add more.
 
     * ' + vowel ( vowel with acute accent, e.g. ' + e = é )
@@ -29,10 +30,13 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
 
 **Licensing**
 
-* [Creative Commons Attribution-Share Alike 3.0 Unported License][5]
+* Keyboard code: [Creative Commons Attribution-Share Alike 3.0 Unported License][5]
+* Caret code by C. F., Wong (Cloudgen): [MIT License][6]
+
 
   [1]: http://jsatt.blogspot.com/2010/01/on-screen-keyboard-widget-using-jquery.html
   [2]: http://plugins.jquery.com/project/virtual_keyboard
   [3]: http://snipplr.com/view/21577/virtual-keyboard-widget/
   [4]: http://mottie.github.com/Keyboard/
   [5]: http://creativecommons.org/licenses/by-sa/3.0/
+  [6]: http://www.opensource.org/licenses/mit-license.php
