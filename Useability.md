@@ -8,6 +8,12 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 * If true, the user will only be able to add characters to the preview window using the virtual keyboard.
 * Default is `false`.
 
+`maxLength` - [Boolean/Number] Set a maximum length to the content
+
+* When set to false, there is no maximum length to the input.
+* If `maxLength` is a number, then the content is limited to that length.
+* Default is `false`.
+
 `keyBinding` - [String] Mouse event used to interact with the key
 
 * This is the event type that the script binds to the key.
