@@ -23,6 +23,7 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
         <div class="ui-keyboard ui-widget-content ui-widget ui-corner-all ui-helper-clearfix ui-helper-hidden-accessible">
           <!-- preview window -->
           <div>
+            <!-- This input is a clone of the above target input, except that the ID was removed -->
             <input type="text" class="qwerty ui-keyboard-input ui-widget-content ui-corner-all ui-keyboard-preview">
           </div>
           <!-- ** default key set ** -->
