@@ -2,6 +2,34 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 
 **Changelog**
 
+Version 1.5.4 (12/5/2010)
+
+* Copied code from the jQuery Caret plugin to allow inserting text at the caret inside the preview window. It may not be perfect, but it appears to work in the latest versions of Firefox, Chrome, IE and Opera.
+* Added a `maxLength` option to limit the amount of text. It is set to `false` by default which disables the limit.
+* Added a way to name keys, these names are added to the key's title attribute. If a tooltip plugin is used on the page, just target '.ui-keyboard-button' and get the tooltip from the title.
+    * Keys defined in the `display` option follow this format "Key Name:Key's Label". The "Key Name" is what is actually shown on the virtual keyboard, while "Key's Label" is added to the key's title attribute. The "Key's Label" can include spaces.
+
+            display: {
+              'accept' : 'Accept:Accept the Content',
+              'meta1'  : '\u2666:Alternate character set',  // Diamond
+              'meta2'  : '\u2665:Some other character set', // Heart
+            }
+
+    * The key names defined in the `customLayout` cannot include spaces, the script will assume you want a new key. So only in the `customLayout` follow this format "key:Key_Label" - replace all spaces with an underscore. Here is an example (view demo.js for another example - Meta):
+
+            customLayout: {
+              'default' : [
+                '! @:this_is_an_at_symbol # $ % ^ & *:this_is_an_asterisk ( ) - + {bksp}'
+              ]
+            }
+
+    * View demo.js source for more examples.
+
+* Added `dec` to the `display` options for the decimal key (only allows one decimal). It wasn't previously added because the decimal key was just a period; now it can have a label! YAY!
+* Added a+e and o+e ligatures to the combination keys.
+* Replaced Hebrew characters from the Meta Sets Demo - it added characters from right-to-left and mixing them with left-to-right characters would just confuse people too much (as it did to me o.O)
+* Changed Custom: Junk demo to include vowels and accent keys to allow visualization of inputing combo keys.
+
 Version 1.5.3  (12/1/2010)
 
 * Added optional modifier keys (meta) to add additional key sets. There is no limit on the number of meta keys you can add. Look for meta key in the customLayout section for more details.
