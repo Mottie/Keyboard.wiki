@@ -20,10 +20,6 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 * Possible options include 'mouseup', 'mousedown' and 'click'. Using an event like 'mouseenter' may get a little messy.
 * Default is `'mousedown'`.
 
-`visible`, `hidden`, `canceled` or `accepted` [Function] callback function called
-
-* See the callback section below for more details.
-
 `useCombos` [Boolean] Allows users to type in key combos to add characters with diacritics
 
 * If true, the script will automatically convert key combinations into diacritics characters.
@@ -44,3 +40,7 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 * In the default settings the root key is a diacritic ( \`, ', ", ^, ~ ) and the script is only setup to accept these. And also the 'a' so the example above will work if you try it.
 * To use different diacritics the regex in the `_checkCombos` function will need to be modified. If you don't know how to do this, then please add an issue and we will look into adding it.
 * Note that even though these special characters are included in this plugin they may not be visible in all browsers. They may need to be set to the proper encoding (e.g. UTF-8, ISO-8859, etc).
+
+`visible`, `hidden`, `canceled` or `accepted` [Function] callback function called
+
+* See the Methods section for more details.
