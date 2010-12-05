@@ -33,12 +33,13 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 `Combos` [Object] Not listed in the above options, but you can add more if you wish
 
 * The full set of combinations are not intended to be changed so they were not listed in the options above.
-* But you can add more key combinations as desired by using this format (try it in the Custom: Junk demo)
-
-        combos : {
-          'a' : { e: 'æ' },
-          'A' : { E: 'Æ' }
-        }
+* But you can add more key combinations as desired by using this format (try it in any of the demos, except the Custom: Hex - we don't want have ligatures there).
+```javascript
+  combos : {
+    'a' : { e: '\u00e6' },
+    'A' : { E: '\u00c6' }
+   }
+```
 
 * In the default settings the root key is a diacritic ( \`, ', ", ^, ~ ) and the script is only setup to accept these. And also the 'a' so the example above will work if you try it.
 * To use different diacritics the regex in the `_checkCombos` function will need to be modified. If you don't know how to do this, then please add an issue and we will look into adding it.
