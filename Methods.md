@@ -14,14 +14,15 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 * Add a function to any or all of these callbacks in the initialization code as seen in the example below.
 * `e` is the event variable - `e.target` is the same object as `el`.
 * `el` in the example below is the `#keyboard` object (non-jQuery object). Use value to get the input/textarea content. Use `el.keyboard` to access the popup keyboard object.
+```javascript
+  // Using Callbacks
+  $('#keyboard').keyboard({
+    accepted : function(e, el){ alert('The content "' + el.value + '" was accepted!'); }
+  });
 
-        // Using Callbacks
-        $('#keyboard').keyboard({
-          accepted : function(e, el){ alert('The content "' + el.value + '" was accepted!'); }
-        });
-
-        // Using triggered events - set up to target all inputs on the page!
-        $('.ui-keyboard-input').bind('accepted', function(e, el){
-         var txt = 'Input ID of ' + el.id + ' has the accepted content of ' + el.value;
-         alert(txt);
-        });
+  // Using triggered events - set up to target all inputs on the page!
+  $('.ui-keyboard-input').bind('accepted', function(e, el){
+    var txt = 'Input ID of ' + el.id + ' has the accepted content of ' + el.value;
+    alert(txt);
+  });
+```
