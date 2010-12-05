@@ -16,9 +16,10 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 
 * [[Useability]]
 
-    * `lockInput` - [Boolean] Allow access to the preview window from outside the virtual keyboard
+    * `lockInput` - [Boolean] Allow access to the preview window from outside the virtual keyboard.
+    * `maxLength` - [Boolean/Number] Set a maximum length to the content.
     * `keyBinding` - [String] Mouse event used to interact with the key.
-    * `useCombos` [Boolean] Allows users to type in key combos to add characters with diacritics
-    * `Combos` [Object] Contains the list of diacritics. Not listed in the options, but you can add more if you wish
+    * `useCombos` [Boolean] Allows users to type in key combos to add characters with diacritics.
+    * `Combos` [Object] Contains the list of diacritics. Not listed in the options, but you can add more if you wish.
 
 
