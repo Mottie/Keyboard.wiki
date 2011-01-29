@@ -22,4 +22,3 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
     * `keyBinding` - [String] Mouse event used to interact with the key.
     * `useCombos` [Boolean] Allows users to type in key combos to add characters with diacritics.
     * `Combos` [Object] Contains the list of diacritics. Not listed in the options, but you can add more if you wish.
-
