@@ -8,6 +8,12 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 * If true, the user will only be able to add characters to the preview window using the virtual keyboard.
 * Default is `false`.
 
+`restrictInput` - [Boolean] Prevents keys not in the displayed keyboard from being typed in the input area.
+
+* When set to false, the user can click inside the input area and type or paste in any text.
+* If true, when the user types or pastes in any keys not found in the virtual keyboard, those characters will be removed.
+* Default is `false`.
+
 `maxLength` - [Boolean/Number] Set a maximum length to the content
 
 * When set to false, there is no maximum length to the input.
@@ -36,11 +42,10 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
     'A' : { E: '\u00c6' }
    }
 ```
-
 * In the default settings the root key is a diacritic ( \`, ', ", ^, ~ ) and the script is only setup to accept these. And also the 'a' so the example above will work if you try it.
 * To use different diacritics the regex in the `_checkCombos` function will need to be modified. If you don't know how to do this, then please add an issue and we will look into adding it.
 * Note that even though these special characters are included in this plugin they may not be visible in all browsers. They may need to be set to the proper encoding (e.g. UTF-8, ISO-8859, etc).
 
-`visible`, `hidden`, `canceled` or `accepted` [Function] callback function called
+`visible`, `hidden`, `canceled` or `accepted` [Function] callback function called.
 
 * See the Methods section for more details.
