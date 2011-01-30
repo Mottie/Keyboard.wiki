@@ -1,8 +1,16 @@
 Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
-**Changelog**
+# **Changelog**
 
-Version 1.5.4 (12/5/2010)
+### Version 1.5.6 (1/29/2011)
+
+* Added <code>restrictInput</code> option which when true will only allow keys that exist in the virtual keyboard to be typed/pasted into the window.
+
+### Version 1.5.5 (1/16/2011)
+
+* Removed jquery-ui class "ui-helper-hidden-accessible" as the recent change now prevents the popup from showing.
+
+### Version 1.5.4 (12/5/2010)
 
 * Copied code from the jQuery Caret plugin to allow inserting text at the caret inside the preview window. It may not be perfect, but it appears to work in the latest versions of Firefox, Chrome, IE and Opera.
 * Added a `maxLength` option to limit the amount of text. It is set to `false` by default which disables the limit.
@@ -32,7 +40,7 @@ Version 1.5.4 (12/5/2010)
 * Replaced Hebrew characters from the Meta Sets Demo - it added characters from right-to-left and mixing them with left-to-right characters would just confuse people too much (as it did to me o.O)
 * Changed Custom: Junk demo to include vowels and accent keys to allow visualization of inputing combo keys.
 
-Version 1.5.3  (12/1/2010)
+### Version 1.5.3  (12/1/2010)
 
 * Added optional modifier keys (meta) to add additional key sets. There is no limit on the number of meta keys you can add. Look for meta key in the customLayout section for more details.
 * Changed keyset class names to include '-keyset' in them.
@@ -41,11 +49,11 @@ Version 1.5.3  (12/1/2010)
     * Each keyset now contains the keyboard rows instead of each row containing each keyset. See the example HTML in the Theme section above.
 * Added another method to position the keyboard since the `position` property `of` works well if you target a single target. This new method requires the target to be added to the element data - in a variable named `keyboardPosition`. See the positioning section above for more details.
 
-Version 1.5.2 (11/30/2010)
+### Version 1.5.2 (11/30/2010)
 
 * Keyboard build now occurs after the target element gets focus to speed up startup.
 
-Version 1.5.1 (11/29/2010)
+### Version 1.5.1 (11/29/2010)
 
 * Added 'ui-keyboard-input' class to the target element.
 * Added `wheelMessage` to allow changing the language - this message is added to the hovered key's title attribute to so the user knows they can use the mousewheel to see the other key sets for that same key.
@@ -54,7 +62,7 @@ Version 1.5.1 (11/29/2010)
 * Modified the code to work with hidden inputs - but not `type="hidden"` inputs! See the last example on the demo page.
 * Added destroy method.
 
-Version 1.5 (11/28/2010)
+### Version 1.5 (11/28/2010)
 
 * Changed class of preview window from 'ui-state-active' to 'ui-widget-content' because it looks bad in some themes.
 * Added 'ui-widget-content' class to the element (input or textarea).
@@ -75,7 +83,7 @@ Version 1.5 (11/28/2010)
 * Added mousewheel support to allow scrolling through the other keysets while hovering over a key.
 * Added ARIA support (may not be complete).
 
-Version 1.4.2 (11/26/2010)
+### Version 1.4.2 (11/26/2010)
 
 * Made a copy of the code and documentation hosted at [snipplr][3] on github.
 * Slightly modified the code to correct JSLint nags. All except functions in a loop and adding conditions inside for in loop - will be fixed in next version.
@@ -84,33 +92,33 @@ Version 1.4.2 (11/26/2010)
     * See a demo of the problem here: http://jsfiddle.net/Mottie/EMXGF/.
 * Will add you Jeremy when you get a github account :)
 
-Version 1.4.1 (11/18/2010)
+### Version 1.4.1 (11/18/2010)
 
 * Attach keyboard to the body tag for instances where a parent element is position relative
 * Add focus method to refocus the input preview so that a cursor is visible
 
-Version 1.4
+### Version 1.4
 
 * Update positioning to jQuery UI 1.8 position method
 * Other tweaks for cleaning code
 
-Version 1.3 (1/17/2010)
+### Version 1.3 (1/17/2010)
 
 * Hide keyboard when clicking outside of keyboard
 * Tweek positioning to fit better on screen if page scrolled or resized
 
-Version 1.2 (1/15/2010)
+### Version 1.2 (1/15/2010)
 
 * Align keyboard with element it is called from
 * Append keyboard DOM to elements parent instead of body
 
-Version 1.1 (10/30/2009)
+### Version 1.1 (10/30/2009)
 
 * Change Preview window to clone the selected element to match the proper formatting of the element (i.e. not showing characters in password fields)
 * Add Return key to insert new lines into textareas
 * Change style of Accept and Cancel buttons to "ui-state-highlight" to standout
 * Add ability for designer to create a custom keyboard layout
 
-Version 1.0 (10/21/2009)
+### Version 1.0 (10/21/2009)
 
 * Initial build by Jeremy Satterfield.
