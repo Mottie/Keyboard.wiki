@@ -22,6 +22,7 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
   .ui-keyboard-space { width: 15em; }
   .ui-keyboard-preview { width: 100%; text-align: left; margin-bottom: 3px; }
   .ui-keyboard-keyset { text-align: center; }
+  .ui-keyboard-overlay { height: 100%; width: 100%; background: transparent; position: absolute; top: 0; left: 0; z-index: 15999; }
 ```
 
 * HTML
