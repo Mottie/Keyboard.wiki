@@ -14,6 +14,12 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 * If true, when the user types or pastes in any keys not found in the virtual keyboard, those characters will be removed.
 * Default is `false`.
 
+`preventPaste` - [Boolean] Prevents pasting content into the input/textarea by either (ctrl-v) or the right-click menu
+
+* When set to false, the user can paste content into the input/textarea. 
+* If true, then the user can not right click or open the context menu on the input/textarea, nor can they type in Ctrl-V to paste content into the area.
+* Default is `false`.
+
 `maxLength` - [Boolean/Number] Set a maximum length to the content
 
 * When set to false, there is no maximum length to the input.
