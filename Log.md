@@ -2,6 +2,12 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 
 # **Changelog**
 
+###Version 1.6.1 (2/13/2011)
+
+* Setting <code>restrictInput</code> to true now prevents showing invalid keys in the input/textarea while typing.
+* Added <code>preventPaste</code>. When true, it prevents pasting content into the input/textarea by either (ctrl-v) or the right-click menu.
+* Fixed issue #1 to prevent potential problems with prototype.
+
 ###Version 1.6 (2/11/2011)
 
 * Numerous problems were introduced with the release of jQuery 1.5 and jQuery UI 1.8.9, so the core code no longer uses the jQuery UI widget factory, but still needs jQuery UI. There were no changes to the way this plugin is called or modified with options.
