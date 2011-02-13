@@ -28,6 +28,11 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
 * ARIA support (may not be fully implemented)
 * As a jQuery UI widget, this widget styling will automatically match the selected jQuery UI theme with the exception of the required CSS listed below.
 
+**Known Problems**
+
+* IE: In a textarea with multiple (more than three) carriage returns, repositioning the caret near the end of the content will add the following clicked keys at the end.
+* Opera: When pressing the tab key while inside a textarea, all browsers but Opera add the tab to the virtual keyboard input.
+
 **Licensing**
 
 * Keyboard code: [Creative Commons Attribution-Share Alike 3.0 Unported License][5]
