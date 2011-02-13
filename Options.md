@@ -18,6 +18,7 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 
     * `lockInput` - [Boolean] Allow access to the preview window from outside the virtual keyboard.
     * `restrictInput` - [Boolean] Prevents keys not in the displayed keyboard from being typed in the input area.
+    * `preventPaste` - [Boolean] Prevents pasting content into the input/textarea by either (ctrl-v) or the right-click menu.
     * `maxLength` - [Boolean/Number] Set a maximum length to the content.
     * `keyBinding` - [String] Mouse event used to interact with the key.
     * `useCombos` [Boolean] Allows users to type in key combos to add characters with diacritics.
