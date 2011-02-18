@@ -2,6 +2,10 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 
 # **Changelog**
 
+###Version 1.6.2 (2/18/2011)
+
+* Prevent keyboard below the accept key from opening (stopped the event propogation) - fixed issue #2.
+
 ###Version 1.6.1 (2/13/2011)
 
 * Setting <code>restrictInput</code> to true now prevents showing invalid keys in the input/textarea while typing.
