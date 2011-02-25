@@ -11,6 +11,10 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
   <!-- keyboard widget css & script -->
   <link href="css/keyboard.css" type="text/css" rel="stylesheet" />
   <script src="js/jquery.keyboard.js" type="text/javascript"></script>
+
+  <!-- keyboard optional extensions -->
+  <script src="js/jquery.keyboard.extension-typing.js" type="text/javascript"></script>
+  <script src="js/jquery.keyboard.extension-autocomplete.js" type="text/javascript"></script>
 ```
 
 * CSS (from the keyboard.css file)
@@ -22,12 +26,15 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
   .ui-keyboard-space { width: 15em; }
   .ui-keyboard-preview { width: 100%; text-align: left; margin-bottom: 3px; }
   .ui-keyboard-keyset { text-align: center; }
+  .ui-keyboard-input { text-align: left; }
+  .ui-keyboard-input.placeholder { color: #888; }
+  /* only used in IE to prevent clicking in another input/textarea */
   .ui-keyboard-overlay { height: 100%; width: 100%; background: transparent; position: absolute; top: 0; left: 0; z-index: 15999; }
 ```
 
 * HTML
 ```html
-  <textarea id="keyboard"></textarea>
+  <textarea id="keyboard" placeholder="Enter Text..."></textarea>
 ```
 
 * Script (showing defaults)
@@ -91,4 +98,32 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
     visible  : null
 
   });
+```
+
+* Extensions - make sure you include the appropriate script in the head (see above)
+
+Autocomplete - integrate with jQuery UI Autocomplete
+```
+ // target a specific keyboard, or use $('.ui-keyboard-input') to target all
+ $('#keyboard1')
+  .keyboard(options1)     // keyboard plugin - see the full list of options above.
+  .autocomplete(options2) // jQuery UI autocomplete - go to http://jqueryui.com/demos/autocomplete/ for a complete list of options.
+  .addAutoComplete();     // keyboard autocomplete extension, there are no options.
+```
+
+Typing - Simulate typing into the keyboard (tutorials or assist user input)
+```
+ // Setup: targeting a specific keyboard, or use $('.ui-keyboard-input') to target all
+ $('#keyboard1')
+  .keyboard(options)
+  .typing();
+
+ // Usage: el.reveal().typeIn('text', time, callback);
+ // 'text' will be entered into the keyboard, time is the time in milliseconds between key strokes, callback is called when completed
+ // the following will type in the text with a 500ms delay then accept and close the keyboard when done.
+ var kb = $('#keyboard-input').getkeyboard();
+ kb
+  .reveal()
+  .typeIn('This is a test', 500, function(){ kb.accept(); });
+
 ```
