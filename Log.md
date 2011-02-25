@@ -2,6 +2,61 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 
 # **Changelog**
 
+###Version 1.7 (2/25/2011)
+
+* Added <code>autoAccept</code> option which, if true, will automatically accept the preview window content when clicking outside the keyboard popup. 
+* Added <code>change</code> callback/event which fires when the input has been changed (key clicked or manually added to the keyboard window).
+* Added input watermarks. Use HTML5 placeholder attribute, the script will emulate it if the browser doesn't support it.
+* Changed accepting content in input boxes from pressing enter to shift-enter (now the same as the textareas). This was changed to allow selecting items in the autocomplete popup when using the extension.
+* Rearranged code to allow limited chaining of functions and opening a virtual keyboard externally - the function is named <code>reveal</code>. See example below.
+* Renamed "acceptClose" function to <code>accept</code>. This function will accept the content and close the keyboard.
+* Renamed "kbHide" function to <code>close</code>. This function will close the keyboard and ignore the contents.
+* Made some functions chainable to allow the following code:
+
+        // $('#example').getkeyboard() returns keyboard data object, same as $('#example').data('keyboard')
+        var example = $('#example').getkeyboard();
+        example
+         .reveal()                   // opens the virtual keyboard (chainable)
+         .insertText('Hello World'); // instantly enters "Hello World" into the input area 
+        // do something else here
+        // when done you can 
+        example.accept();            // accepts the content & closes the keyboard
+
+* Added an extension which will simulate typing on the keyboard for tutorials, etc. Please read the documentation for more details.
+    * Setup:
+
+            // all keyboards
+            $('.ui-keyboard-input')
+             .keyboard(options)
+             .typing();
+
+            // or if targeting a specific keyboard
+            $('#keyboard1')
+            .keyboard(options)
+            .typing();
+
+    * Basic Usage:
+
+            // get keyboard object, open it, then start typing simulation
+            $('#keyboard-input').getkeyboard()
+             .reveal()
+             .typeIn('Hello World', 700); // types in the text with a 700ms delay between letters. No callback included.
+
+            // get keyboard object, open it, type in "This is a test" with 700ms delay between types, then the callback function will accept & close the keyboard.
+            var kb = $('#keyboard-input').getkeyboard();
+            kb
+             .reveal()
+             .typeIn('This is a test', 500, function(){ kb.accept(); }); // types in the text with a 500ms delay, then accepts the content when done.
+
+* Added an extension which integrates the keyboard with jQuery UI's autocomplete widget. Please read the documentation for more details.
+    * Setup:
+
+            // target a specific keyboard, or use $('.ui-keyboard-input') to target all
+            $('#keyboard1')
+             .keyboard(options)     // keyboard plugin
+             .autocomplete(options) // jQuery UI autocomplete
+             .addAutoComplete();    // keyboard autocomplete extension, there are no options
+
 ###Version 1.6.2 (2/18/2011)
 
 * Prevent keyboard below the accept key from opening (stopped the event propogation) - fixed issue #2.
