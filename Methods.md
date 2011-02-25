@@ -2,7 +2,7 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 
 **Callbacks &amp; Events**
 
-`visible`, `hidden`, `canceled` or `accepted` callbacks - [Function] callback function called
+`visible`, `hidden`, `change`, `canceled` or `accepted` callbacks - [Function] callback function called
 
 * Callbacks / Triggered Events:
 
