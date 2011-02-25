@@ -26,10 +26,14 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
 * Enable, disable or add more diacritic functionality as desired.
 * Use callbacks and event triggers that occur when the keyboard is open or closed and when the content has been accepted or canceled.
 * ARIA support (may not be fully implemented)
-* As a jQuery UI widget, this widget styling will automatically match the selected jQuery UI theme with the exception of the required CSS listed below.
+* As jQuery UI is a dependancy, this plugin's styling will automatically match the selected jQuery UI theme with the exception of the required CSS listed below.
+* Built in watermarking. Emulates HTML5 placeholder if the browser doesn't support it.
+* Typing extension allows you to simulate typing into the keyboard for demo purposes or to assist user input.
+* Autocomplete extension will integrate this keyboard plugin with jQuery UI's autocomplete widget.
 
 **Known Problems**
 
+* Autocomplete: When using the autocomplete extension and the suggestion window is open, pressing the up or down arrow keys too fast will reset the list.
 * IE: In a textarea with multiple (more than three) carriage returns, repositioning the caret near the end of the content will add the following clicked keys at the end.
 * Opera: When pressing the tab key while inside a textarea, all browsers but Opera add the tab to the virtual keyboard input.
 
@@ -37,7 +41,6 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
 
 * Keyboard code: [Creative Commons Attribution-Share Alike 3.0 Unported License][5]
 * Caret code by C. F., Wong (Cloudgen): [MIT License][6]
-
 
   [1]: http://jsatt.blogspot.com/2010/01/on-screen-keyboard-widget-using-jquery.html
   [2]: http://plugins.jquery.com/project/virtual_keyboard
