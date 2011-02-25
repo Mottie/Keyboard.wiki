@@ -8,6 +8,7 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 
     * `accepted` - Event called when the accept button on the virtual keyboard is pressed
     * `canceled` - Event called when the virtual keyboard was closed without accepting any changes.
+    * `change` - Event called when there is a change in the virtual keyboard input (key clicked or manual input).
     * `hidden` - Event called when the virtual keyboard is hidden.
     * `visible` - Event called when the virtual keyboard is visible.
 
