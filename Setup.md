@@ -34,6 +34,7 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 
 * HTML
 ```html
+  <!-- placeholder attribute adds a watermark to the input/textarea, overridden by HTML5 if supported -->
   <textarea id="keyboard" placeholder="Enter Text..."></textarea>
 ```
 
