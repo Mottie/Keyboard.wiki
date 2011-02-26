@@ -104,7 +104,7 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 * Extensions - make sure you include the appropriate script in the head (see above)
 
 Autocomplete - integrate with jQuery UI Autocomplete
-```
+```javascript
  // target a specific keyboard, or use $('.ui-keyboard-input') to target all
  $('#keyboard1')
   .keyboard(options1)     // keyboard plugin - see the full list of options above.
@@ -113,7 +113,7 @@ Autocomplete - integrate with jQuery UI Autocomplete
 ```
 
 Typing - Simulate typing into the keyboard (tutorials or assist user input)
-```
+```javascript
  // Setup: targeting a specific keyboard, or use $('.ui-keyboard-input') to target all
  $('#keyboard1')
   .keyboard(options)
