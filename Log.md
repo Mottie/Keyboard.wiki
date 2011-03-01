@@ -2,6 +2,11 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 
 # **Changelog**
 
+###Version 1.7.1 (3/1/2011)
+
+* Password type inputs will now have virtual keyboards with no key hover effects. Hopefully this will increase password security.
+* Some code rearrangment.
+
 ###Version 1.7 (2/25/2011)
 
 * Added <code>autoAccept</code> option which, if true, will automatically accept the preview window content when clicking outside the keyboard popup. 
