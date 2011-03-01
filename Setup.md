@@ -1,4 +1,4 @@
-Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]] ) | [[Methods]] | [[Theme]] | [[Log]]
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
 * Page Head
 ```html
@@ -20,7 +20,7 @@ Wiki Pages: [[Home]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Use
 * CSS (from the keyboard.css file)
 ```css
   .ui-keyboard { padding: .3em; position: absolute; left: 0; top: 0; z-index: 16000; }
-  .ui-keyboard div { font-size: 1.1em; }
+  .ui-keyboard div { font-size: 1.1em; } /* this will change the overall keyboard size */
   .ui-keyboard-button { height: 2em; width: 2em; margin: .1em; cursor: pointer; }
   .ui-keyboard-widekey { width: 4em; }
   .ui-keyboard-space { width: 15em; }
