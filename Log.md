@@ -34,53 +34,57 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * Renamed "acceptClose" function to <code>accept</code>. This function will accept the content and close the keyboard.
 * Renamed "kbHide" function to <code>close</code>. This function will close the keyboard and ignore the contents.
 * Made some functions chainable to allow the following code:
-
 ```javascript
-        // $('#example').getkeyboard() returns keyboard data object, same as $('#example').data('keyboard')
-        var example = $('#example').getkeyboard();
-        example
-         .reveal()                   // opens the virtual keyboard (chainable)
-         .insertText('Hello World'); // instantly enters "Hello World" into the input area 
-        // do something else here
-        // when done you can 
-        example.accept();            // accepts the content & closes the keyboard
+  // $('#example').getkeyboard() returns keyboard data object, same as $('#example').data('keyboard')
+  var example = $('#example').getkeyboard();
+  example
+   .reveal()                   // opens the virtual keyboard (chainable)
+   .insertText('Hello World'); // instantly enters "Hello World" into the input area 
+  // do something else here
+  // when done you can 
+  example.accept();            // accepts the content & closes the keyboard
 ```
+
 * Added an extension which will simulate typing on the keyboard for tutorials, etc. Please read the documentation for more details.
     * Setup:
 ```javascript
-            // all keyboards
-            $('.ui-keyboard-input')
-             .keyboard(options)
-             .typing();
+  // all keyboards
+  $('.ui-keyboard-input')
+   .keyboard(options)
+   .typing();
 
-            // or if targeting a specific keyboard
-            $('#keyboard1')
-            .keyboard(options)
-            .typing();
+  // or if targeting a specific keyboard
+  $('#keyboard1')
+   .keyboard(options)
+   .typing();
 ```
+
     * Basic Usage:
 ```javascript
-            // get keyboard object, open it, then start typing simulation
-            $('#keyboard-input').getkeyboard()
-             .reveal()
-             .typeIn('Hello World', 700); // types in the text with a 700ms delay between letters. No callback included.
+  // get keyboard object, open it, then start typing simulation
+  $('#keyboard-input').getkeyboard()
+   .reveal()
+   .typeIn('Hello World', 700); // types in the text with a 700ms delay between letters. No callback included.
 
-            // get keyboard object, open it, type in "This is a test" with 700ms delay between types, then the callback function will accept & close the keyboard.
+  // get keyboard object, open it, type in "This is a test" with 700ms delay between types, then the callback function will accept & close the keyboard.
 
-            var kb = $('#keyboard-input').getkeyboard();
-            kb
-             .reveal()
-             .typeIn('This is a test', 500, function(){ kb.accept(); }); // types in the text with a 500ms delay, then accepts the content when done.
+  var kb = $('#keyboard-input').getkeyboard();
+  kb
+   .reveal()
+   .typeIn('This is a test', 500, function(){ kb.accept(); }); // types in the text with a 500ms delay, then accepts the content when done.
 ```
+
 * Added an extension which integrates the keyboard with jQuery UI's autocomplete widget. Please read the documentation for more details.
+
     * Setup:
 ```javascript
-            // target a specific keyboard, or use $('.ui-keyboard-input') to target all
-            $('#keyboard1')
-             .keyboard(options)     // keyboard plugin
-             .autocomplete(options) // jQuery UI autocomplete
-             .addAutoComplete();    // keyboard autocomplete extension, there are no options
+  // target a specific keyboard, or use $('.ui-keyboard-input') to target all
+  $('#keyboard1')
+   .keyboard(options)     // keyboard plugin
+   .autocomplete(options) // jQuery UI autocomplete
+   .addAutoComplete();    // keyboard autocomplete extension, there are no options
 ```
+
 ###Version 1.6.2 (2/18/2011)
 
 * Prevent keyboard below the accept key from opening (stopped the event propogation) - fixed issue #2.
