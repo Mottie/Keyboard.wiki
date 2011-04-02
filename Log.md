@@ -2,6 +2,14 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 
 # **Changelog**
 
+###Version 1.7.5 (4/2/2011)
+
+* Keyboards in IE should no longer continue to expand with each opening of the keyboard - Fix for issue #6. 
+
+###Version 1.7.4 (3/24/2011)
+
+* Fixed issue #4, no more inifintie loop in IE. Thanks pgambling!
+
 ###Version 1.7.3 (3/20/2011)
 
 * Fixed a bug introduced with the watermark/placeholder script that clears out existing values.
