@@ -1,6 +1,12 @@
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]] ) | [[Methods]] | [[Theme]] | [[Log]]
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
 **Useability**
+
+`autoAccept` - [Boolean] Auto-accept content when clicking outside the keyboard (popup will close)
+
+* When set to false, clicking outside the keyboard will close and ignore the content in the preview window.
+* If true, clicking outside the keyboard or pressing escape will close the keyboard and accept the content from the preview window.
+* Default is `false`.
 
 `lockInput` - [Boolean] Allow access to the preview window from outside the virtual keyboard
 
