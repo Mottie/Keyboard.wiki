@@ -16,6 +16,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 
 * [[Useability]]
 
+    * `autoAccept` - [Boolean] Auto-accept content when clicking outside the keyboard (popup will close)
     * `lockInput` - [Boolean] Allow access to the preview window from outside the virtual keyboard.
     * `restrictInput` - [Boolean] Prevents keys not in the displayed keyboard from being typed in the input area.
     * `preventPaste` - [Boolean] Prevents pasting content into the input/textarea by either (ctrl-v) or the right-click menu.
