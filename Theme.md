@@ -1,4 +1,4 @@
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]] ) | [[Methods]] | [[Theme]] | [[Log]]
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
 **Theme / Style**
 
@@ -8,11 +8,11 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * All other keys will have the unicode decimal value of the first character in the class name ("ui-keyboard-#"). So the tidle character has a unicode decimal value of 126, the class name will be "ui-keyboard-126". This is the same as typing `&#126;` into the page or alt-0126 (hold down the alt key and press 0126 in the keypad).
 * Key sets are named as follows:
 
-    * 'ui-keyboard-keyset-default'  - Default (lower case keys)
-    * 'ui-keyboard-keyset-shift'  - Shift active (upper case keys).
-    * 'ui-keyboard-keyset-alt'  - Alt key set.
-    * 'ui-keyboard-keyset-altshift'  - Alt plus shift key set
-    * 'ui-keyboard-keyset-meta#'  - Meta key set (# can be any number)
+    * `'ui-keyboard-keyset-default'`  - Default (lower case keys)
+    * `'ui-keyboard-keyset-shift'`  - Shift active (upper case keys).
+    * `'ui-keyboard-keyset-alt'`  - Alt key set.
+    * `'ui-keyboard-keyset-altshift'`  - Alt plus shift key set
+    * `'ui-keyboard-keyset-meta#'`  - Meta key set (# can be any number)
 
 * The basic keyboard markup is as follows, using the basic QWERTY layout (**Note** this format was changed in version 1.5.3):
 ```html
