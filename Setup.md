@@ -75,21 +75,30 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
     wheelMessage : 'Use mousewheel to see other keys',
 
     // Class added to the Accept and cancel buttons (originally 'ui-state-highlight')
-    actionClass : 'ui-state-active',
+    actionClass  : 'ui-state-active',
 
     // *** Useability ***
+    // Auto-accept content when clicking outside the keyboard (popup will close)
+    autoAccept   : false,
+
     // Prevents direct input in the preview window when true
     lockInput    : false,
+
+    // Prevent keys not in the displayed keyboard from being typed in
+    restrictInput: false,
+
+    // Prevent pasting content into the area
+    preventPaste : false,
 
     // Set the max number of characters allowed in the input, setting it to false disables this option
     maxLength    : false,
 
     // When the character is added to the input
-    keyBinding : 'mousedown',
+    keyBinding   : 'mousedown',
 
     // combos (emulate dead keys : http://en.wikipedia.org/wiki/Keyboard_layout#US-International)
     // if user inputs `a the script converts it to à, ^o becomes ô, etc.
-    useCombos  : true,
+    useCombos    : true,
 
     // *** Methods ***
     // Callbacks - attach a function to any of these callbacks as desired
