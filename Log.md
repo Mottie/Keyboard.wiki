@@ -7,11 +7,13 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * This version is **NOT BACKWARDS COMPATABLE!**
 * Added event namespacing
     * If you used any custom binding events (i.e. keyboard 'visible', 'hidden' or content 'accepted', etc.), then just add '.keyboard' to the end of the event to make your script compatable with this version. Example:
+```javascript
+$('.ui-keyboard-input').bind('accepted.keyboard canceled.keyboard', function(event, elemnt){
+  // event.type will contain "accepted" or "canceled" as before, event.namespace will contain "keyboard"
+  var txt = $(elemnt).attr('name') + ' keyboard was closed and its content was ' + event.type;
+});
+```
 
-            $('.ui-keyboard-input').bind('accepted.keyboard canceled.keyboard', function(event, elemnt){
-              // event.type will contain "accepted" or "canceled" as before, event.namespace will contain "keyboard"
-              var txt = $(elemnt).attr('name') + ' keyboard was closed and its content was ' + event.type;
-            });
     * Namespacing was added because of the addition of multiple new keyboard layouts. Use the destroy method when switching layouts (see the layouts.html source for an example).
     * Because of the namespacing, this version now requires **a minimum of jQuery 1.4.3+**
 * Added `{combo}` action toggle key. While active, typing combo keys will continue to work as before. When inactive, combo keys are ignored, but all combos will be formed once active again.
@@ -42,16 +44,16 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * Added a layouts directory which contains the first few of many new layouts for various languages.
     * Not that many layouts are available yet... adding more as I have time.
     * To use a keyboard layout, include the file in the page header
-
-            <script src="layouts/albanian.js" type="text/javascript"></script>
-
+```html
+<script src="layouts/albanian.js" type="text/javascript"></script>
+```
     * Then initialize the keyboard using the appropriate layout name (found inside the file).
-
-            $('input').keyboard({ layout: 'qwertz-albanian' });
+```html
+$('input').keyboard({ layout: 'qwertz-albanian' });
+```
     * See the "layouts.htm" page source
 
 ####Version 1.7.7 (4/7/2011)
-
 * Added `usePreview` option
     * When true will add a preview window above the virtual keyboard (same as in previous versions).
     * If set to false, the actual input/textarea will be used.
