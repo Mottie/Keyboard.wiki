@@ -2,6 +2,76 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 
 # **Changelog**
 
+####Version 1.8 (4/21/2011)
+
+* This version is **NOT BACKWARDS COMPATABLE!**
+* Added event namespacing
+    * If you used any custom binding events (i.e. keyboard 'visible', 'hidden' or content 'accepted', etc.), then just add '.keyboard' to the end of the event to make your script compatable with this version. Example:
+
+            $('.ui-keyboard-input').bind('accepted.keyboard canceled.keyboard', function(event, elemnt){
+              // event.type will contain "accepted" or "canceled" as before, event.namespace will contain "keyboard"
+              var txt = $(elemnt).attr('name') + ' keyboard was closed and its content was ' + event.type;
+            });
+    * Namespacing was added because of the addition of multiple new keyboard layouts. Use the destroy method when switching layouts (see the layouts.html source for an example).
+    * Because of the namespacing, this version now requires **a minimum of jQuery 1.4.3+**
+* Added `{combo}` action toggle key. While active, typing combo keys will continue to work as before. When inactive, combo keys are ignored, but all combos will be formed once active again.
+* Improved the caret positioning to now allow replacing selected text - special thanks to Derek Wickwire for the code!
+* Text selection and navigation using arrow key shortcuts (shift-arrow, shift-ctrl-arrow, etc) now work as expected (except maybe in IE & Opera textareas with multiple carriage returns).
+* Fixed an issue with the keyboard closing automatically when a key set doesn't exist.
+* Virtual keyboards with `restrictInput` enabled (set to true) will now allow the use of delete, backspace and some navigation keys (arrows, home & end).
+* Typing on the virtual keyboard should now keep the cursor in view (in a textarea). It may be a bit buggy in IE.
+* Updated the typing extension (also not backwards compatable):
+    * Fixed a bug introduced into the typing extension with the last update... it wouldn't change keysets properly while typing - oops!
+    * It will now simulate typing on the virtual keyboard while typing on your real keyboard.
+    * When the extension is enabled, pressing Shift or alt on your real keyboard will change the displayed keyset on the virtual keyboard; but when using the alt in Windows, you'll have to press it twice to return focus from the menu back into the keyboard window (see known issues above).
+    * Two new options were added to the typing extension. `showTyping` and `delay`.
+        * `showTyping` (default is true) will enable or disable the virtual keyboard typing simulation, but the "typeIn()" function simulation will continue to work as it did before.
+        * `delay` will set the delay of the virtual keyboard highlighting that occurs while the user types on the real keyboard.
+* Fixed autocomplete extension problem with arrow key navigation reseting the list. It still does it, but very rarely.
+* Changed mapped keys introduced in version 1.7.7 to allow entering the actual key to change instead of the "event.which" value (which ends up being different depending on your browser - see http://unixpapa.com/js/key.html).
+    * Mapped keys will allow the user to type directly from the keyboard and enter the keys seen on the virtual keyboard.
+    * When defining a keyboard layout, assign the map value along with the key as follows:
+
+            "n(a):title/tooltip \u03b5(e):lower_case_epsilon_(type_e) \u0395(E):upper_case_epsilon_(type_E)"
+
+    * `n` is the key value (\u03b5 in the second example).
+    * `(a)` is now the actual keyboard character to replace (e in the second example). So in this example, when the user presses the "a" key on the keyboard, the character "n" will be entered into the input.
+    * `:title/tooltip` is the title/tooltip added to the key's title attribute and pops up when hovering over the key. All spaces must be replaced with an underscore "_". If you use spaces, the script will assume you are assigning a new key.
+    * See the "Mapped keys" demo for a full example and code.
+* The Decimal key (for a unique decimal) will now function properly when changing the display option for decimal from ".:Decimal" to ",:Decimal" (European notation).
+* Added a layouts directory which contains the first few of many new layouts for various languages.
+    * Not that many layouts are available yet... adding more as I have time.
+    * To use a keyboard layout, include the file in the page header
+
+            <script src="layouts/albanian.js" type="text/javascript"></script>
+
+    * Then initialize the keyboard using the appropriate layout name (found inside the file).
+
+            $('input').keyboard({ layout: 'qwertz-albanian' });
+    * See the "layouts.htm" page source
+
+####Version 1.7.7 (4/7/2011)
+
+* Added `usePreview` option
+    * When true will add a preview window above the virtual keyboard (same as in previous versions).
+    * If set to false, the actual input/textarea will be used.
+    * Added `at2` option to the `position` option which is used when this option is false to position the keyboard so it doesn't cover up the input.
+    * Added `.ui-keyboard-overlay-input` css class which is only used in IE and when this option is false. This is to keep the input above the overlay.
+
+* Added mapped keys
+    * Mapped keys will allow the user to type directly from the keyboard and enter the keys seen on the keyboard.
+    * When defining a keyboard layout, assign the map value along with the key as follows:
+
+            "k(m):title/tooltip \u03b5(69):lower_case_epsilon_(type_e) \u0395(69s):upper_case_epsilon_(type_E)"
+
+    * `k` is the key value (\u03b5 in the example).
+    * `(m)` is the keyboard character code (69 from event.which value for "e" on the keyboard). 
+    * `(ms)` is needed for shifted keys because the mapped numbers need to be unique. So shifted keysets must have a character code followed by an "s" (for shift).
+    * `:title/tooltip` is the title/tooltip added to the key's title attribute and pops up when hovering over the key.
+    * At this time, this functionality is limited to the default and shifted key sets. If alt or meta key sets are added, these keysets will be ignored; but only when direct typing on the keyboard (the virtual keyboard will still work as usual).
+    * See the "Mapped keys" demo for a full example and code.
+
+
 ###Version 1.7.6 (4/6/2011)
 
 * Pressing the tab or enter key inside of an input will now be ignored. Previously it added a "\t" or "\r\n" respectively which sometimes appeared to be adding a space.
