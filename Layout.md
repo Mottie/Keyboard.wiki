@@ -141,11 +141,13 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 
 * `my` refers to a keyboard location. `'center top'` is the keyboard point that is attached to the `at` element location.
 * `at` refers to the element location (the input or textbox). `'center top'` is the element point where the keypoint point is attached.
+* `at2` is used when the `usePreview` option is `false`. The preview window is removed and all input goes directly into the original input/textarea.
 ```javascript
   position : {
     of : null, // null (attach to input/textarea) or a jQuery object (attach elsewhere)
     my : 'center top',
-    at : 'center top'
+    at : 'center top',
+    at2: 'center bottom' // used when "usePreview" is false (centers the keyboard at the bottom of the input/textarea)
   }
 ```
 
