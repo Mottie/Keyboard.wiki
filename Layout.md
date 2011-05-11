@@ -116,9 +116,9 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 
 * The script uses the jQuery UI positioning utility
 * Adjust where the keyboard pops up relative to the input area.
-* `of` refers to the jQuery object where the keyboard attaches. 
+* `of` refers to an object (selector, element or jQuery object) where the keyboard attaches. 
     * The default below is null, but it reverts to the input object. Add a jQuery object (e.g. `$('#keyboard-anchor')`) to attach the keyboard elsewhere. This method works well for a single keyboard target.
-    * If there are multiple keyboard targets, `$('.targets')` would not work as the position utility would target the first element in that jQuery object (equivalent to `$('.targets:first')`). So an alternat method was devised where the target object is stored in the element data variable `keyboardPosition`. For example, multiple hidden inputs have a keyboard link:
+    * If there are multiple keyboard targets, `$('.targets')` would not work as the position utility would target the first element in that jQuery object (equivalent to `$('.targets:first')`). So an alternate method was devised where the target object is stored in the element data variable `keyboardPosition`. For example, multiple hidden inputs have a keyboard link:
 ```html
   <a href="#" class="keyboard-links">Hidden input</a>
   <!-- DON'T use type="hidden" because IE doesn't like hidden inputs -->
@@ -139,9 +139,9 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
   });
 ```
 
-* `my` refers to a keyboard location. `'center top'` is the keyboard point that is attached to the `at` element location.
-* `at` refers to the element location (the input or textbox). `'center top'` is the element point where the keypoint point is attached.
-* `at2` is used when the `usePreview` option is `false`. The preview window is removed and all input goes directly into the original input/textarea.
+* `my` (string) refers to a keyboard location. `'center top'` is the keyboard point that is attached to the `at` element location.
+* `at` (string) refers to the element location (the input or textbox). `'center top'` is the element point where the keypoint point is attached.
+* `at2` (string) is used when the `usePreview` option is `false`. The preview window is removed and all input goes directly into the original input/textarea. The reason this is separate is that the usePreview option can be changed dynamically.
 ```javascript
   position : {
     of : null, // null (attach to input/textarea) or a jQuery object (attach elsewhere)
@@ -150,6 +150,8 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
     at2: 'center bottom' // used when "usePreview" is false (centers the keyboard at the bottom of the input/textarea)
   }
 ```
+* `offset` (string) values are added to the left-top values to the calculated position, eg. "50 50" (left top) A single value such as "50" will apply to both.
+* `collision` (string) value repositions the object when the positioned element overflows the window in some direction, it moves it to an alternative position. Similar to my and at, this accepts a single value or a pair for horizontal/vertical, eg. "flip", "fit", "fit flip", "fit none". 
 
 * For more information see the jQuery UI position utility [[documents|http://jqueryui.com/demos/position/]].
 * The default settings are shown above.
