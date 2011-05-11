@@ -2,8 +2,15 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 
 # **Changelog**
 
-####Version 1.8 (4/21/2011)
+####Version 1.8.2 (5/11/2011)
+* Fixed a problem with decimals not working in Eurpoean format when `restrictedInput` is `true`.
+* Fixed code that allows adding custom action keys. It now works properly when adding a corresponding display option. Examples added to the [[Actions]] wiki page.
 
+####Version 1.8.1 (5/11/2011)
+* Added `beforeClose` trigger and callback which is called just before the contents are accepted/canceled.
+* Fixed keyboard positioning to now include `offset` options... opps!
+
+####Version 1.8 (4/21/2011)
 * This version is **NOT BACKWARDS COMPATABLE!**
 * Added event namespacing
     * If you used any custom binding events (i.e. keyboard 'visible', 'hidden' or content 'accepted', etc.), then just add '.keyboard' to the end of the event to make your script compatable with this version. Example:
