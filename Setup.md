@@ -48,7 +48,8 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
     position     : {
       of : null, // optional - null (attach to input/textarea) or a jQuery object (attach elsewhere)
       my : 'center top',
-      at : 'center top'
+      at : 'center top',
+      at2: 'center bottom' // used when "usePreview" is false (centers the keyboard at the bottom of the input/textarea)
     },
 
     // *** change keyboard language & look ***
