@@ -13,7 +13,7 @@ $.keyboard.keyaction.test = function(base){
 $('#junk').keyboard({
   layout: 'custom',
   display: {
-    'test' : 'Cheese' // change the test keyaction name to "Cheese"
+    'test' : 'Cheese' // change the test keyaction displayed name to "Cheese"
   },
   customLayout: {
     'default' : [
