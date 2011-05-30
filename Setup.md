@@ -127,7 +127,7 @@ Typing - Simulate typing into the keyboard (tutorials or assist user input)
  // Setup: targeting a specific keyboard, or use $('.ui-keyboard-input') to target all
  $('#keyboard1')
   .keyboard(options)
-  .typing();
+  .addTyping();
 
  // Usage: el.reveal().typeIn('text', time, callback);
  // 'text' will be entered into the keyboard, time is the time in milliseconds between key strokes, callback is called when completed
