@@ -1,6 +1,8 @@
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
+
 ##Add Action Keys
 
-* Add a keyaction function (e.g. `$.keyboard.keyaction.test = function(base){};`)
+* Add a keyaction function (e.g. `$.keyboard.keyaction.test = function(base){};`), or extend the variable to add more than one (e.g. `$.extend( $.keyboard.keyaction, { test : function(base){}, test2 : function(base){} });`)
 * Add a display option name update (optional) into the keyboard initialization options. In the example below, if you don't change the display name, the action key name will be "test"
 * Add the new action key to your layout by simply wrapping the key name in curly brackets e.g. "{test}"
 
@@ -24,6 +26,8 @@ $('#junk').keyboard({
   }
 });
 ```
+
+* See the [scientific calculator script](https://github.com/Mottie/Keyboard/blob/master/demo/calculator.js) for a lot more examples.
 
 ##Default Actions
 * Any of the following keyaction functions can be modified as desired.
@@ -89,3 +93,5 @@ $.keyboard.keyaction = {
   }
 };
 ```
+
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
