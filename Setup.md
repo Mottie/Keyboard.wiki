@@ -6,13 +6,13 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
   <link href="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/themes/ui-lightness/jquery-ui.css" type="text/css" rel="stylesheet" />
   <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.5/jquery.min.js" type="text/javascript"></script>
   <script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/jquery-ui.min.js" type="text/javascript"></script>
-  <script src="js/jquery.mousewheel.js" type="text/javascript"></script>
 
   <!-- keyboard widget css & script -->
   <link href="css/keyboard.css" type="text/css" rel="stylesheet" />
   <script src="js/jquery.keyboard.js" type="text/javascript"></script>
 
   <!-- keyboard optional extensions -->
+  <script src="js/jquery.mousewheel.js" type="text/javascript"></script>
   <script src="js/jquery.keyboard.extension-typing.js" type="text/javascript"></script>
   <script src="js/jquery.keyboard.extension-autocomplete.js" type="text/javascript"></script>
 ```
