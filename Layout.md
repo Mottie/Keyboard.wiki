@@ -10,7 +10,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * 'custom' - Uses a custom layout as defined by the `customLayout` option.
 * Default value is 'qwerty'
 
-**`customLayout`** - [Array] Specify a custom layout
+**`customLayout`** - [Object] Specify a custom layout
 
 * **This was completely changed in version 1.5.3!**
 * The layout is defined as an object with arrays.
@@ -21,6 +21,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * The keys are added from top to bottom and left to right, so set it up appropriately.
 * Regular keys should be a single character or unicode string (e.g. \u2190 = left arrow).
 * Special action keys have curly brackets `{a}` around them.
+
 ```javascript
   // two row keyboard
   customLayout: { 'default': ['r o w 1 {c}', 'r o w 2 {a}'] }
@@ -48,13 +49,15 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 ```
 
 * In the list below where two special/"Action" keys are shown, both keys have the same action but different appearances.
-* Special/"Action" keys include:
+* You can define your own key functions by adding the action key name to the `$.keyboard.keyaction` variable.
+* Default special/"Action" keys include:
 
     * `{a}`, `{accept}` - (required) Updates element value and closes keyboard.
     * `{alt}`, `{altgr}` - (optional/required) AltGr for International keyboard which switches the key set. Required for alt keysets.
     * `{b}`, `{bksp}` - (optional) Backspace. Deletes from the end of the content (for now).
     * `{c}`, `{cancel}` - (optional) Clears changes and closes keyboard (clicking outside or hitting escape does this as well)
     * `{clear}` - (optional) Clear input window - used in num pad
+    * `{combo}` - (optional) Toggle combo (diacritic) key
     * `{dec}` - (optional) Decimal for numeric entry, only allows one decimal point in the window (meant for use in num pad)
     * `{e}`, `{enter}` - (optional) Enter/New Line. {e} is the narrow enter key.
     * `{meta1}`, `{meta2}`, `{meta3}`, `{meta4}` - meta keys that change the key set.
@@ -114,7 +117,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 
 **`position`** [Object] Set keyboard positioning
 
-* The script uses the jQuery UI positioning utility
+* The portion of the script uses the jQuery UI positioning utility
 * Adjust where the keyboard pops up relative to the input area.
 * `of` refers to an object (selector, element or jQuery object) where the keyboard attaches. 
     * The default below is null, but it reverts to the input object. Add a jQuery object (e.g. `$('#keyboard-anchor')`) to attach the keyboard elsewhere. This method works well for a single keyboard target.
@@ -135,7 +138,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
   // Don't define the position property when the keyboard is initialized
   $('.keyboard').keyboard({
     layout: 'qwerty',
-    accepted: function(e, el){ alert('The content "' + el.value + '" was accepted!'); }
+    accepted: function(e, keyboard, el){ alert('The content "' + el.value + '" was accepted!'); }
   });
 ```
 
