@@ -42,7 +42,6 @@ $.keyboard.keyaction = {
   },
   alt : function(base,el){
     base.altActive = !base.altActive;
-    base.metaActive = false;
     base.showKeySet(el);
   },
   bksp : function(base){
@@ -76,7 +75,6 @@ $.keyboard.keyaction = {
   },
   shift : function(base,el){
     base.shiftActive = !base.shiftActive;
-    base.metaActive = false;
     base.showKeySet(el);
   },
   sign : function(base){
