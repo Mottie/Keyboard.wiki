@@ -2,7 +2,41 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 
 # **Changelog**
 
-###Version 1.8.3 (6/4/2011)
+####Version 1.8.9 (8/12/2011)
+* Added shift, alt and shift-alt keysets to meta keysets.
+ * When adding these keysets to the layout, use `meta#`, `meta#-shift`, `meta#-alt` and `meta#-alt-shift`.
+ * Enhancement request from [pascal-bach](https://github.com/pascal-bach) in [issue #17](https://github.com/Mottie/Keyboard/issues/17), thanks for the suggestion!
+ * Updated the [Custom: Meta Sets](http://mottie.github.com/Keyboard/) demo to reflect these enhancements. 
+
+####Version 1.8.8 (8/11/2011)
+* Fixed a bug where multiple "alwaysOpen" keyboards would not switch focus.
+
+####Version 1.8.7 (8/8/2011)
+* Fixed a bug that expanded the keyboard/moved it each time it is opened - one pixel at a time.
+
+####Version 1.8.6a (7/27/2011)
+* Added a Danish keyboard layout, thanks to Torben Junker Kjær!
+* Changed the name of the Scandinavian keyboard layout to Swedish. Also thanks to Torben.
+
+####Version 1.8.6 (7/6/2011)
+* Added `ui-keyboard-has-focus`
+ * This class is added to the keyboard when it opens
+ * If the keyboard has `alwaysOpen` set to `true`, the currently focused keyboard will have this class applied.
+ * In the base css, the z-index of this class is slightly bigger than the open keyboard.
+
+####Version 1.8.5 (7/5/2011)
+* Added Russian layout - thanks to Yury Kotlyarov (https://github.com/yura).
+* Added `alwaysOpen` option
+  * Setting this option to `true` will keep the keyboard open at all times.
+  * The keyboard will automatically open when initialized.
+  * The class `ui-keyboard-always-open` will be added to the keyboard.
+  * See the Layout demo page to see this option in action!
+* Renamed `placeholder` class to `ui-keyboard-placeholder`.
+
+####Version 1.8.4 (6/10/2011)
+* Fixed lockedInput causing errors in Firefox - fix for [issue #12](https://github.com/Mottie/Keyboard/issues/12).
+
+####Version 1.8.3 (6/4/2011)
 * Replaced all the keyboard keys with `<buttons>` instead of `<input>` to allow adding of an image overlay.
 * Removed all keyrow wrappers, so now every key is floating inside the keyset. This allows you to make different sized keys and position them however you want with the CSS.
 * *NOTE* Changed the order of parameters in every event!
