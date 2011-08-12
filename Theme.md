@@ -1,6 +1,6 @@
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
-**Theme / Style**
+###**Theme / Style**
 
 * The keyboard is set up to match the current jQuery UI theme, but it is still highly customizable with CSS.
 * The basic css, shown above, has no color styling but can have styling added to override the jQuery UI theme.
@@ -11,8 +11,11 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
     * `'ui-keyboard-keyset-default'`  - Default (lower case keys)
     * `'ui-keyboard-keyset-shift'`  - Shift active (upper case keys).
     * `'ui-keyboard-keyset-alt'`  - Alt key set.
-    * `'ui-keyboard-keyset-altshift'`  - Alt plus shift key set
+    * `'ui-keyboard-keyset-alt-shift'`  - Alt plus shift key set
     * `'ui-keyboard-keyset-meta#'`  - Meta key set (# can be any number)
+    * `'ui-keyboard-keyset-meta#-shift'`  - Meta shift active (upper case keys).
+    * `'ui-keyboard-keyset-meta#-alt'`  - Meta alt key set.
+    * `'ui-keyboard-keyset-meta#-alt-shift'`  - Meta alt plus shift key set
 
 * The basic keyboard markup is as follows, using the basic QWERTY layout (**Note** this format was changed in version 1.8.3):
 
