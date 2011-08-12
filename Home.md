@@ -7,8 +7,9 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
 * An on-screen virtual keyboard embedded within the browser window which will popup when a specified entry field is focused.
 * The user can then type and preview their input before Accepting or Canceling.
 * Add custom keyboard layouts easily.
-* Add up to four standard key sets to each layout that use the shift and alt keys.
+* Add up to four standard key sets to each layout that use the shift and alt keys (default, shift, alt and alt-shift).
 * Add any number of optional modifier keys (meta keys) to add more key sets.
+* Each meta key set also includes the shift, alt and alt-shift keysets - New in version 1.8.9.
 * Position the keyboard in any location around the element, or target another element on the page.
 * Easily modify the key text to any language or symbol.
 * Allow direct input or lock the preview window.
@@ -30,6 +31,7 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
 * Built in watermarking. Emulates HTML5 placeholder if the browser doesn't support it.
 * Typing extension allows you to simulate typing into the keyboard for demo purposes or to assist user input.
 * Autocomplete extension will integrate this keyboard plugin with jQuery UI's autocomplete widget.
+* Multiple region specific keyboard layouts included in a separate directory. This is a work in progress and slowly growing.
 
 **Known Problems**
 
