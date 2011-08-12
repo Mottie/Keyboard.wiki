@@ -15,6 +15,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
     * `'ui-keyboard-keyset-meta#'`  - Meta key set (# can be any number)
 
 * The basic keyboard markup is as follows, using the basic QWERTY layout (**Note** this format was changed in version 1.8.3):
+
 ```html
 <!-- Target Input (script is initialized on this element by targeting "#keyboard") -->
 <input id="keyboard" class="ui-keyboard-input ui-widget-content ui-corner-all" type="text">
