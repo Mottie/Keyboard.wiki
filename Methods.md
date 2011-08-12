@@ -1,6 +1,6 @@
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
-**Callbacks &amp; Events**
+###**Callbacks &amp; Events**
 
 `visible`, `hidden`, `change`, `beforeClose`, `canceled` or `accepted` callbacks - [Function] callback function called
 
@@ -17,6 +17,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * When binding to an event, make sure you include the namespace '.keyboard' (e.g. "accepted.keyboard")
 * `e` is the event variable - `e.target` is the same object as `el`.
 * `el` in the example below is the `#keyboard` object (non-jQuery object). Use value to get the input/textarea content. Use `el.keyboard` to access the popup keyboard object.
+
 ```javascript
   // Using Callbacks
   $('#keyboard').keyboard({
