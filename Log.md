@@ -25,7 +25,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
  * In the base css, the z-index of this class is slightly bigger than the open keyboard.
 
 ###Version 1.8.5 (7/5/2011)
-* Added Russian layout - thanks to Yury Kotlyarov (https://github.com/yura).
+* Added Russian layout - thanks to [Yury Kotlyarov](https://github.com/yura).
 * Added `alwaysOpen` option
   * Setting this option to `true` will keep the keyboard open at all times.
   * The keyboard will automatically open when initialized.
@@ -76,7 +76,8 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * This version is **NOT BACKWARDS COMPATABLE!**
 * Added event namespacing
     * If you used any custom binding events (i.e. keyboard 'visible', 'hidden' or content 'accepted', etc.), then just add '.keyboard' to the end of the event to make your script compatable with this version. Example:
-```javascript
+
+        ```javascript
 $('.ui-keyboard-input').bind('accepted.keyboard canceled.keyboard', function(event, elemnt){
   // event.type will contain "accepted" or "canceled" as before, event.namespace will contain "keyboard"
   var txt = $(elemnt).attr('name') + ' keyboard was closed and its content was ' + event.type;
@@ -113,13 +114,17 @@ $('.ui-keyboard-input').bind('accepted.keyboard canceled.keyboard', function(eve
 * Added a layouts directory which contains the first few of many new layouts for various languages.
     * Not that many layouts are available yet... adding more as I have time.
     * To use a keyboard layout, include the file in the page header
-```html
+
+        ```html
 <script src="layouts/albanian.js" type="text/javascript"></script>
 ```
+
     * Then initialize the keyboard using the appropriate layout name (found inside the file).
-```html
+
+        ```html
 $('input').keyboard({ layout: 'qwertz-albanian' });
 ```
+
     * See the "layouts.htm" page source
 
 ###Version 1.7.7 (4/7/2011)
@@ -142,12 +147,12 @@ $('input').keyboard({ layout: 'qwertz-albanian' });
     * At this time, this functionality is limited to the default and shifted key sets. If alt or meta key sets are added, these keysets will be ignored; but only when direct typing on the keyboard (the virtual keyboard will still work as usual).
     * See the "Mapped keys" demo for a full example and code.
 
-
 ###Version 1.7.6 (4/6/2011)
 
 * Pressing the tab or enter key inside of an input will now be ignored. Previously it added a "\t" or "\r\n" respectively which sometimes appeared to be adding a space.
 * Made keyactions into a public method to make it easier to modify. For example, to make the enter key inside an input to automattically submit the form, do something like this:
-```javascript
+
+    ```javascript
 $.keyboard.keyaction.enter = function(base){
   if (base.el.tagName === "input") {
     base.accept();      // accept the content
@@ -157,15 +162,18 @@ $.keyboard.keyaction.enter = function(base){
   }
 };
 ```
+
 * Updated the typing keyboard extension to work properly with the public keyactions
 * The "change" event now provides the event object from the change. To use it, bind to the keyboard change event as follows:
-```javascript
+
+    ```javascript
 $('.ui-keyboard-input').bind('change', function(event, elemnt, keyEvent){
   var txt = event.type + ' event triggered on ' + $(elemnt).attr('name') +
     '; key code = ' + (keyEvent.which !== 1 ? keyEvent.which : keyEvent.text); 
   console.debug(txt);
 });
 ```
+
  * When using the virtual keyboard, keyEvent.text contains the actual text (keyEvent.which == 1).
  * When typing on a real keyboard, keyEvent.text doesn't exist and keyEvent.which contains the key code.
  * Maybe there is a better method for this.
@@ -194,15 +202,16 @@ $('.ui-keyboard-input').bind('change', function(event, elemnt, keyEvent){
 
 ###Version 1.7 (2/25/2011)
 
-* Added <code>autoAccept</code> option which, if true, will automatically accept the preview window content when clicking outside the keyboard popup. 
-* Added <code>change</code> callback/event which fires when the input has been changed (key clicked or manually added to the keyboard window).
+* Added `autoAccept` option which, if true, will automatically accept the preview window content when clicking outside the keyboard popup. 
+* Added `change` callback/event which fires when the input has been changed (key clicked or manually added to the keyboard window).
 * Added input watermarks. Use HTML5 placeholder attribute, the script will emulate it if the browser doesn't support it.
 * Changed accepting content in input boxes from pressing enter to shift-enter (now the same as the textareas). This was changed to allow selecting items in the autocomplete popup when using the extension.
-* Rearranged code to allow limited chaining of functions and opening a virtual keyboard externally - the function is named <code>reveal</code>. See example below.
-* Renamed "acceptClose" function to <code>accept</code>. This function will accept the content and close the keyboard.
-* Renamed "kbHide" function to <code>close</code>. This function will close the keyboard and ignore the contents.
+* Rearranged code to allow limited chaining of functions and opening a virtual keyboard externally - the function is named `reveal`. See example below.
+* Renamed "acceptClose" function to `accept`. This function will accept the content and close the keyboard.
+* Renamed "kbHide" function to `close`. This function will close the keyboard and ignore the contents.
 * Made some functions chainable to allow the following code:
-```javascript
+
+    ```javascript
   // $('#example').getkeyboard() returns keyboard data object, same as $('#example').data('keyboard')
   var example = $('#example').getkeyboard();
   example
@@ -215,12 +224,12 @@ $('.ui-keyboard-input').bind('change', function(event, elemnt, keyEvent){
 
 * Added an extension which will simulate typing on the keyboard for tutorials, etc. Please read the documentation for more details.
     * Setup:
-```javascript
+
+        ```javascript
   // all keyboards
   $('.ui-keyboard-input')
    .keyboard(options)
    .typing();
-
   // or if targeting a specific keyboard
   $('#keyboard1')
    .keyboard(options)
@@ -228,14 +237,13 @@ $('.ui-keyboard-input').bind('change', function(event, elemnt, keyEvent){
 ```
 
     * Basic Usage:
-```javascript
+
+        ```javascript
   // get keyboard object, open it, then start typing simulation
   $('#keyboard-input').getkeyboard()
    .reveal()
    .typeIn('Hello World', 700); // types in the text with a 700ms delay between letters. No callback included.
-
   // get keyboard object, open it, type in "This is a test" with 700ms delay between types, then the callback function will accept & close the keyboard.
-
   var kb = $('#keyboard-input').getkeyboard();
   kb
    .reveal()
@@ -245,7 +253,8 @@ $('.ui-keyboard-input').bind('change', function(event, elemnt, keyEvent){
 * Added an extension which integrates the keyboard with jQuery UI's autocomplete widget. Please read the documentation for more details.
 
     * Setup:
-```javascript
+
+        ```javascript
   // target a specific keyboard, or use $('.ui-keyboard-input') to target all
   $('#keyboard1')
    .keyboard(options)     // keyboard plugin
@@ -259,15 +268,15 @@ $('.ui-keyboard-input').bind('change', function(event, elemnt, keyEvent){
 
 ###Version 1.6.1 (2/13/2011)
 
-* Setting <code>restrictInput</code> to true now prevents showing invalid keys in the input/textarea while typing.
-* Added <code>preventPaste</code>. When true, it prevents pasting content into the input/textarea by either (ctrl-v) or the right-click menu.
+* Setting `restrictInput` to true now prevents showing invalid keys in the input/textarea while typing.
+* Added `preventPaste`. When true, it prevents pasting content into the input/textarea by either (ctrl-v) or the right-click menu.
 * Fixed issue #1 to prevent potential problems with prototype.
 
 ###Version 1.6 (2/11/2011)
 
 * Numerous problems were introduced with the release of jQuery 1.5 and jQuery UI 1.8.9, so the core code no longer uses the jQuery UI widget factory, but still needs jQuery UI. There were no changes to the way this plugin is called or modified with options.
 * Cleaned up code and made some parts more readable.
-* Fixed IE keyboard going across the screen. Removed 100% width from the <code>.ui-keyboard-preview</code> css as the width is now set in the code.
+* Fixed IE keyboard going across the screen. Removed 100% width from the `.ui-keyboard-preview` css as the width is now set in the code.
 * Fixed IE placing cursor at beginning of content when opened a second time.
 * Fixed IE memory overflow error using custom events. Somehow related to jQuery 1.5.
 * Fixed IE problem with clicking in another input block which did close the previous virtual keyboard, but did not initialize the keyboard in the input/keyboard that was clicked inside. Added an overlay under the keyboard, in IE only, to resolve this problem.
@@ -278,7 +287,7 @@ $('.ui-keyboard-input').bind('change', function(event, elemnt, keyEvent){
 
 ### Version 1.5.6 (1/29/2011)
 
-* Added <code>restrictInput</code> option which when true will only allow keys that exist in the virtual keyboard to be typed/pasted into the window.
+* Added `restrictInput` option which when true will only allow keys that exist in the virtual keyboard to be typed/pasted into the window.
 
 ### Version 1.5.5 (1/16/2011)
 
@@ -290,7 +299,8 @@ $('.ui-keyboard-input').bind('change', function(event, elemnt, keyEvent){
 * Added a `maxLength` option to limit the amount of text. It is set to `false` by default which disables the limit.
 * Added a way to name keys, these names are added to the key's title attribute. If a tooltip plugin is used on the page, just target '.ui-keyboard-button' and get the tooltip from the title.
     * Keys defined in the `display` option follow this format "Key Name:Key's Label". The "Key Name" is what is actually shown on the virtual keyboard, while "Key's Label" is added to the key's title attribute. The "Key's Label" can include spaces.
-```javascript
+
+        ```javascript
   display: {
     'accept' : 'Accept:Accept the Content',
     'meta1'  : '\u2666:Alternate character set',  // Diamond
@@ -298,7 +308,8 @@ $('.ui-keyboard-input').bind('change', function(event, elemnt, keyEvent){
   }
 ```
     * The key names defined in the `customLayout` cannot include spaces, the script will assume you want a new key. So only in the `customLayout` follow this format "key:Key_Label" - replace all spaces with an underscore. Here is an example (view demo.js for another example - Meta):
-```javascript
+
+        ```javascript
   customLayout: {
     'default' : [
       '! @:this_is_an_at_symbol # $ % ^ & *:this_is_an_asterisk ( ) - + {bksp}'
