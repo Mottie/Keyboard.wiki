@@ -1,6 +1,6 @@
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
-**Useability**
+###**Useability**
 
 `autoAccept` - [Boolean] Auto-accept content when clicking outside the keyboard (popup will close)
 
