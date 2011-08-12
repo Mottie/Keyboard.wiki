@@ -1,30 +1,30 @@
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
-# **Changelog**
+## **Changelog**
 
-####Version 1.8.9 (8/12/2011)
+###Version 1.8.9 (8/12/2011)
 * Added shift, alt and shift-alt keysets to meta keysets.
  * When adding these keysets to the layout, use `meta#`, `meta#-shift`, `meta#-alt` and `meta#-alt-shift`.
  * Enhancement request from [pascal-bach](https://github.com/pascal-bach) in [issue #17](https://github.com/Mottie/Keyboard/issues/17), thanks for the suggestion!
  * Updated the [Custom: Meta Sets](http://mottie.github.com/Keyboard/) demo to reflect these enhancements. 
 
-####Version 1.8.8 (8/11/2011)
+###Version 1.8.8 (8/11/2011)
 * Fixed a bug where multiple "alwaysOpen" keyboards would not switch focus.
 
-####Version 1.8.7 (8/8/2011)
+###Version 1.8.7 (8/8/2011)
 * Fixed a bug that expanded the keyboard/moved it each time it is opened - one pixel at a time.
 
-####Version 1.8.6a (7/27/2011)
+###Version 1.8.6a (7/27/2011)
 * Added a Danish keyboard layout, thanks to Torben Junker Kjær!
 * Changed the name of the Scandinavian keyboard layout to Swedish. Also thanks to Torben.
 
-####Version 1.8.6 (7/6/2011)
+###Version 1.8.6 (7/6/2011)
 * Added `ui-keyboard-has-focus`
  * This class is added to the keyboard when it opens
  * If the keyboard has `alwaysOpen` set to `true`, the currently focused keyboard will have this class applied.
  * In the base css, the z-index of this class is slightly bigger than the open keyboard.
 
-####Version 1.8.5 (7/5/2011)
+###Version 1.8.5 (7/5/2011)
 * Added Russian layout - thanks to Yury Kotlyarov (https://github.com/yura).
 * Added `alwaysOpen` option
   * Setting this option to `true` will keep the keyboard open at all times.
@@ -33,10 +33,10 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
   * See the Layout demo page to see this option in action!
 * Renamed `placeholder` class to `ui-keyboard-placeholder`.
 
-####Version 1.8.4 (6/10/2011)
+###Version 1.8.4 (6/10/2011)
 * Fixed lockedInput causing errors in Firefox - fix for [issue #12](https://github.com/Mottie/Keyboard/issues/12).
 
-####Version 1.8.3 (6/4/2011)
+###Version 1.8.3 (6/4/2011)
 * Replaced all the keyboard keys with `<buttons>` instead of `<input>` to allow adding of an image overlay.
 * Removed all keyrow wrappers, so now every key is floating inside the keyset. This allows you to make different sized keys and position them however you want with the CSS.
 * *NOTE* Changed the order of parameters in every event!
@@ -64,15 +64,15 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * Moved demo files into a separate directory.
 * Updated all demo pages to HTML5 formatting.
 
-####Version 1.8.2 (5/11/2011)
+###Version 1.8.2 (5/11/2011)
 * Fixed a problem with decimals not working in Eurpoean format when `restrictedInput` is `true`.
 * Fixed code that allows adding custom action keys. It now works properly when adding a corresponding display option. Examples added to the [[Actions]] wiki page.
 
-####Version 1.8.1 (5/11/2011)
+###Version 1.8.1 (5/11/2011)
 * Added `beforeClose` trigger and callback which is called just before the contents are accepted/canceled.
 * Fixed keyboard positioning to now include `offset` options... opps!
 
-####Version 1.8 (4/21/2011)
+###Version 1.8 (4/21/2011)
 * This version is **NOT BACKWARDS COMPATABLE!**
 * Added event namespacing
     * If you used any custom binding events (i.e. keyboard 'visible', 'hidden' or content 'accepted', etc.), then just add '.keyboard' to the end of the event to make your script compatable with this version. Example:
@@ -122,7 +122,7 @@ $('input').keyboard({ layout: 'qwertz-albanian' });
 ```
     * See the "layouts.htm" page source
 
-####Version 1.7.7 (4/7/2011)
+###Version 1.7.7 (4/7/2011)
 * Added `usePreview` option
     * When true will add a preview window above the virtual keyboard (same as in previous versions).
     * If set to false, the actual input/textarea will be used.
