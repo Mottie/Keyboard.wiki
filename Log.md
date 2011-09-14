@@ -2,6 +2,60 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 
 ## **Changelog**
 
+###Version 1.8.14.1 (9/6/2011)
+* Fixed the navigation extension to not include a return key to the input area unintentionally.
+
+###Version 1.8.14 (9/5/2011)
+* Changed some of the data attributes for each virtual keyboard key
+  * Added `data-pos` which contains the button's row and row-index - used by the navigation extension.
+  * Removed the data that is now in `data-pos` from the button name attribute.
+  * The name attribute now contains the action key name (e.g. Enter, Accept, etc) or the key's ascii character code (e.g. "a" has a name attribute of "97").
+* Typing Extension (v1.3)
+  * Updated to work when `alwaysOpen` is `true` - it never knew the keyboard was open.
+* Autocomplete Extension (v1.2)
+  * Updated to work when `alwaysOpen` is `true`.
+* Added navigation extension (v1.0)
+  * This extension allows you to navigate the virtual keyboard using the navigation keys: up, down, left, right, pageUp, pageDown, home and end.
+  * The disadvantage is that now you will need to use the mouse to position the caret inside of the input or textarea.
+  * Pressing enter will trigger the key - same as mouse clicking on it.
+
+###Version 1.8.13 (9/2/2011)
+* Updates for changes brought up in [issue #20](https://github.com/Mottie/Keyboard/issues/20):
+  * Fixed the ability to switch to the base meta keyset if the meta set doesn't have a shift or alt key. Previously, it would just ignore the keyset change.
+  * When the `stickyShift` is `false`, switching to any meta key set will now release the shift key.
+  * Thanks for the suggestions Pascal-bach!
+
+###Version 1.8.12 (8/30/2011)
+* Updated the caret script
+ * It will now differentiate IE9 from older versions, as IE9 behaves like the other modern browsers.
+ * There are still problems with Opera, IE7 and IE8 in textareas with multiple carriage returns; but it's a little bit easier to deal with.
+ * Safari still does not return the correct caret position in the [QWERTY Text Area](http://mottie.github.com/Keyboard/) demo with locked input (readonly is applied to the textarea). So any entered text will always be positioned at the start of the text area. I'll try to figure out a work around for this.
+* Ctrl (or Command) Y and Z are now allowed keys to enable use of the redo and undo keyboard shortcuts.
+
+###Version 1.8.11 (8/25/2011)
+* Added `{lock}` action toggle key.
+ * This key will act like a caps lock key, but as described in the last update, its status does not always match the actual caps lock key
+ * This behaviour could be very confusing to users, so I decided not to include the caps lock key in any of the default keyboards. But it is available.
+ * When active, the shift key set will be visible until the caps lock or shift key is pressed.
+* Added `stickyShift` option
+ * This option only applies to the virtual keyboard keys (mouse clicks), the actual keyboard overrides this option.
+ * When true, the shift key will behave as it always has - it will toggle the shift key set until pressed again.
+ * If false, the shift key set will remain active until after the next key is clicked on.
+* Removed some uncommon default diacritics & ligatures
+ * they can easily be added back using the [`combos` option](https://github.com/Mottie/Keyboard/wiki/Useability) - the regex wasn't changed
+ * ' + c = ç, ' + C = Ç
+ * ~ + n = ñ, ~ + N = Ñ
+ * a + e = æ, A + E = Æ
+ * o + e = œ, O + E = Œ
+
+###Version 1.8.10 (8/18/2011)
+* Added caps lock key functionality
+ * No caps lock key was added to the keyboard. The existing shift key should show the status of the caps lock (inconsistently).
+ * There is no reliable method to detect the state of the caps lock key, except while typing the normal alphabet.
+ * The displayed key set will properly update when the user starts typing.
+ * Pressing the shift key on the keyboard will override the key set shown; but if the caps lock is enabled, the shift state will correct itself when typing is resumed.
+ * Using a mouse still functions as before - clicking the shift key toggles its state.
+
 ###Version 1.8.9 (8/12/2011)
 * Added shift, alt and shift-alt keysets to meta keysets.
  * When adding these keysets to the layout, use `meta#`, `meta#-shift`, `meta#-alt` and `meta#-alt-shift`.
