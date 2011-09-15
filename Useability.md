@@ -54,12 +54,14 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 
 * The full set of combinations are not intended to be changed so they were not listed in the options above.
 * But you can add more key combinations as desired by using this format (try it in any of the demos, except the Custom: Hex - we don't want have ligatures there).
-```javascript
+
+    ```javascript
   combos : {
     'a' : { e: '\u00e6' },
     'A' : { E: '\u00c6' }
    }
 ```
+
 * In the default settings the root key is a diacritic ( \`, ', ", ^, ~ ) and the script is only setup to accept these. And also the 'a' so the example above will work if you try it.
 * To use different diacritics the regex in the `$.keyboard.comboRegex` variable will need to be modified. If you don't know how to do this, then please add an issue and we will look into adding it.
 * Note that even though these special characters are included in this plugin they may not be visible in all browsers. They may need to be set to the proper encoding (e.g. UTF-8, ISO-8859, etc).
@@ -68,29 +70,33 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
         * You can change $.keyboard.comboRegex BEFORE initializing the keyboard because it stores the current regex. All subsequent keyboards will be effected by this change.
 
             ```javascript
-            $.keyboard.comboRegex = /([<`\'~\^\"ao])([a-z])/mig; // "<" added to the beginning of the default regex
-            ```
+// "<" added to the beginning of the default regex
+$.keyboard.comboRegex = /([<`\'~\^\"ao])([a-z])/mig;
+```
 
         * If you only want the regex applied to this particular keyboard, then change the regex afterwards in the `initialization` callback
 
             ```javascript
-            $('#keyboard').keyboard({
-              initialized : function(e, keyboard, el){
-                keyboard.regex = /([<`\'~\^\"ao])([a-z3])/mig; // "<" added to the beginning of the default regex
-              },
-              combos : {
-                '<' : { 3:"\u2665" } // turn <3 into a heart
-              }
-            });
-            ```
+$('#keyboard').keyboard({
+  initialized : function(e, keyboard, el){
+    // "<" added to the beginning of the default regex
+    keyboard.regex = /([<`\'~\^\"ao])([a-z3])/mig;
+  },
+  combos : {
+    '<' : { 3:"\u2665" } // turn <3 into a heart
+  }
+});
+```
+
         * If you look close at the regex definitions above, the `<` was added to the beginning of the first portion of the regex and a `3` was added to the second portion:
 
             ```javascript
-            //                       ([first part])([2nd])
-            $.keyboard.comboRegex = /([`\'~\^\"ao])([a-z])/mig;  // original regex
-            // the first part is ([`\'~\^\"ao]), add any new accents or characters inside of the square brackets
-            // the second part is ([a-z]), add any new characters inside the square brackets; to include all numbers add `\d` inside the square brackets.
-            ```
+//                       ([first part])([2nd])
+$.keyboard.comboRegex = /([`\'~\^\"ao])([a-z])/mig;  // original regex
+// the first part is ([`\'~\^\"ao]), add any new accents or characters inside of the square brackets
+// the second part is ([a-z]), add any new characters inside the square brackets;
+// to include all numbers add `\d` inside the square brackets.
+```
 
     * Then you just need to define the combo `'<' : { 3:"\u2665" }` in the combos option when initializing the plugin (see above).
 
@@ -98,4 +104,5 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 
 * See the Methods section for more details.
 
+***
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
