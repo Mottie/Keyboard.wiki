@@ -141,26 +141,60 @@ $('#keyboard').keyboard({
 ###Autocomplete - integrate with jQuery UI Autocomplete
 
 ```javascript
- // target a specific keyboard, or use $('.ui-keyboard-input') to target all
- $('#keyboard1')
-.keyboard(options1)     // keyboard plugin - see the full list of options above.
-.autocomplete(options2) // jQuery UI autocomplete - go to http://jqueryui.com/demos/autocomplete/ for a complete list of options.
-.addAutoComplete();     // keyboard autocomplete extension, there are no options.
+// target a specific keyboard, or use $('.ui-keyboard-input') to target all
+$('#keyboard1')
+  .keyboard(options1)     // keyboard plugin - see the full list of options above.
+  .autocomplete(options2) // jQuery UI autocomplete - go to http://jqueryui.com/demos/autocomplete/ for a complete list of options.
+  .addAutoComplete();     // keyboard autocomplete extension, there are no options.
 ```
 
 ###Typing - Simulate typing into the keyboard (tutorials or assist user input)
 
 ```javascript
- // Setup: targeting a specific keyboard, or use $('.ui-keyboard-input') to target all
- $('#keyboard1')
-.keyboard(options)
-.addTyping();
+// Setup: targeting a specific keyboard, or use $('.ui-keyboard-input') to target all
+$('#keyboard1')
+  .keyboard(options)
+  .addTyping();
+```
 
- // Usage: el.reveal().typeIn('text', time, callback);
- // 'text' will be entered into the keyboard, time is the time in milliseconds between key strokes, callback is called when completed
- // the following will type in the text with a 500ms delay then accept and close the keyboard when done.
- var kb = $('#keyboard-input').getkeyboard();
- kb
-.reveal()
-.typeIn('This is a test', 500, function(){ kb.accept(); });
+```javascript
+// Usage: el.reveal().typeIn('text', time, callback);
+// 'text' will be entered into the keyboard, time is the time in milliseconds between
+// key strokes, the callback is called when completed.
+// the following will type in the text with a 500ms delay then accept and close the keyboard when done.
+var kb = $('#keyboard-input').getkeyboard();
+kb
+  .reveal()
+  .typeIn('This is a test', 500, function(){ kb.accept(); });
+```
+
+###Navigation - Allows navigating the virtual keyboard using the arrow keys (use F1 to toggle the mode)
+
+CSS needed to better highlight the action keys (shift, enter, accept, etc)
+
+```css
+/* Add this css so we can see when the action (orange) keys are highlighted */
+.ui-keyboard-button.ui-state-active.ui-state-hover {
+  border: 1px solid #fff;
+  -moz-box-shadow: 1px 1em 1px #ffba2b inset;
+  -webkit-box-shadow: 1px 1em 1px #ffba2b inset;
+  box-shadow: 1px 1em 1px #ffba2b inset;
+}
+/* Class added to indicate the virtual keyboard has navigation focus */
+.hasFocus {
+  border-color: #59b4d4;
+}
+```
+
+Javascript
+
+```javascript
+$('#keyboard')
+  .keyboard(options)
+  .addNavigation({
+    position   : [0,0],     // set start position [row-number, key-index]
+    toggleMode : false,     // true = navigate the virtual keyboard, false = navigate in input/textarea
+    toggleKey  : 112,       // toggle key; F1 = 112 (event.which value for function 1 key)
+    focusClass : 'hasFocus' // css class added to the keyboard when toggle mode is on
+  });
 ```
