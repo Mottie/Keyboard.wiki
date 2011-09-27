@@ -2,7 +2,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 
 Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] and on [Snipplr][3].
 
-**Features** ([Demo][4])
+### **Features** ([Demo][4])
 
 * An on-screen virtual keyboard embedded within the browser window which will popup when a specified entry field is focused.
 * The user can then type and preview their input before Accepting or Canceling.
@@ -33,14 +33,14 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
 * Autocomplete extension will integrate this keyboard plugin with jQuery UI's autocomplete widget.
 * Multiple region specific keyboard layouts included in a separate directory. This is a work in progress and slowly growing.
 
-**Known Problems**
+### **Known Problems**
 
 * Caps Lock: There is no reliable way to detect the state of the caps lock key. Although the plugin can detect the differences in the characters while actively typing, the shift key on the virtual keyboard may not reliably display this state.
 * Autocomplete: When using the autocomplete extension and the suggestion window is open, pressing the up or down arrow keys too fast will reset the list.
 * IE: In a textarea with multiple (more than three) carriage returns, repositioning the caret near the end of the content will add the following clicked keys at the end.
 * Opera: When pressing the tab key while inside a textarea, all browsers but Opera add the tab to the virtual keyboard input.
 
-**Licensing**
+### **Licensing**
 
 * Keyboard code: [Creative Commons Attribution-Share Alike 3.0 Unported License][5]
 * Caret code by C. F., Wong (Cloudgen): [MIT License][6]
