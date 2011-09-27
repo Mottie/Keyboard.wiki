@@ -125,13 +125,13 @@ $('#keyboard').keyboard({
   useCombos    : true,
 
   // *** Methods ***
-  // Callbacks - attach a function to any of these callbacks as desired
-  initialized : null,
-  accepted    : null,
-  canceled    : null,
-  hidden      : null,
-  visible     : null,
-  beforeClose : null
+  // Callbacks - add code inside any of these callback functions as desired
+  initialized : function(e, keyboard, el) {},
+  accepted    : function(e, keyboard, el) {},
+  canceled    : function(e, keyboard, el) {},
+  hidden      : function(e, keyboard, el) {},
+  visible     : function(e, keyboard, el) {},
+  beforeClose : function(e, keyboard, el, accepted) {}
 
 });
 ```
