@@ -1,8 +1,6 @@
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
-###**Callbacks &amp; Events**
-
-`visible`, `hidden`, `change`, `beforeClose`, `canceled` or `accepted` callbacks - [Function] callback function called
+### **visible**, **hidden**, **change**, **beforeClose**, **canceled** or **accepted** callbacks - [Function] callback function called
 
 * Callbacks / Triggered Events:
 
@@ -19,25 +17,30 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * `keyboard` is the keyboard data object which you can also access using `$('#keyboard').getkeyboard()`
 * `el` in the example below is the `#keyboard` object (non-jQuery object). Use value to get the input/textarea content. Use `el.keyboard` to access the popup keyboard object.
 
-```javascript
-  // Using Callbacks
-  $('#keyboard').keyboard({
-    accepted : function(e, keyboard, el){ alert('The content "' + el.value + '" was accepted!'); }
-  });
+    Callbacks
 
-  // Using triggered events - set up to target all inputs on the page!
-  $('.ui-keyboard-input').bind('accepted.keyboard', function(e, keyboard, el){
-    var txt = 'Input ID of ' + el.id + ' has the accepted content of ' + el.value;
-    alert(txt);
-  });
+    ```javascript
+    // Using Callbacks
+    $('#keyboard').keyboard({
+      accepted : function(e, keyboard, el){ alert('The content "' + el.value + '" was accepted!'); }
+    });
+```
 
-  // Binding to the "beforeClose" event - it has an extra parameter ("accepted")
-  $('.ui-keyboard-input').bind('beforeClose.keyboard', function(e, keyboard, el, accepted){
-    var txt = "Virtual Keyboard for " + el.id + " is about to close, and it's contents were ";
-    txt += (accepted ? 'accepted' : 'ignored');
-    txt += '. Current content = ' + el.value;
-    txt += '. Original content = ' + keyboard.originalContent;
-    alert(txt);
-  });
+    Events
 
+    ```javascript
+    // Using triggered events - set up to target all inputs on the page!
+    $('.ui-keyboard-input').bind('accepted.keyboard', function(e, keyboard, el){
+      var txt = 'Input ID of ' + el.id + ' has the accepted content of ' + el.value;
+      alert(txt);
+    });
+
+    // Binding to the "beforeClose" event - it has an extra parameter ("accepted")
+    $('.ui-keyboard-input').bind('beforeClose.keyboard', function(e, keyboard, el, accepted){
+      var txt = "Virtual Keyboard for " + el.id + " is about to close, and it's contents were ";
+      txt += (accepted ? 'accepted' : 'ignored');
+      txt += '. Current content = ' + el.value;
+      txt += '. Original content = ' + keyboard.originalContent;
+      alert(txt);
+    });
 ```
