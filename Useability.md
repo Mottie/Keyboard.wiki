@@ -1,56 +1,54 @@
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
-###**Useability**
-
-`autoAccept` - [Boolean] Auto-accept content when clicking outside the keyboard (popup will close)
+### **autoAccept** - [Boolean] Auto-accept content when clicking outside the keyboard (popup will close)
 
 * When set to false, clicking outside the keyboard will close and ignore the content in the preview window.
 * If true, clicking outside the keyboard or pressing escape will close the keyboard and accept the content from the preview window.
 * Default is `false`.
 
-`lockInput` - [Boolean] Allow access to the preview window from outside the virtual keyboard
+### **lockInput** - [Boolean] Allow access to the preview window from outside the virtual keyboard
 
 * When set to false, the user can type and edit in the preview window
 * If true, the user will only be able to add characters to the preview window using the virtual keyboard.
 * Default is `false`.
 
-`restrictInput` - [Boolean] Prevents keys not in the displayed keyboard from being typed in the input area.
+### **restrictInput** - [Boolean] Prevents keys not in the displayed keyboard from being typed in the input area.
 
 * When set to false, the user can click inside the input area and type or paste in any text.
 * If true, when the user types or pastes in any keys not found in the virtual keyboard, those characters will be removed.
 * Default is `false`.
 
-`openOn` - [String] Event used to open the keyboard.
+### **openOn** - [String] Event used to open the keyboard.
 
 * This string contains the event(s) that open the keyboard.
 * To disable this, set this value to an empty string "".
 * Default is `focus`.
 
-`preventPaste` - [Boolean] Prevents pasting content into the input/textarea by either (ctrl-v) or the right-click menu
+### **preventPaste** - [Boolean] Prevents pasting content into the input/textarea by either (ctrl-v) or the right-click menu
 
 * When set to false, the user can paste content into the input/textarea. 
 * If true, then the user can not right click or open the context menu on the input/textarea, nor can they type in Ctrl-V to paste content into the area.
 * Default is `false`.
 
-`maxLength` - [Boolean/Number] Set a maximum length to the content
+### **maxLength** - [Boolean/Number] Set a maximum length to the content
 
 * When set to false, there is no maximum length to the input.
 * If `maxLength` is a number, then the content is limited to that length.
 * Default is `false`.
 
-`keyBinding` - [String] Mouse event used to interact with the key
+### **keyBinding** - [String] Mouse event used to interact with the key
 
 * This is the event type that the script binds to the key.
 * Possible options include 'mouseup', 'mousedown' and 'click'. Using an event like 'mouseenter' may get a little messy.
 * Default is `'mousedown'`.
 
-`useCombos` [Boolean] Allows users to type in key combos to add characters with diacritics
+### **useCombos** [Boolean] Allows users to type in key combos to add characters with diacritics
 
 * If true, the script will automatically convert key combinations into diacritics characters.
 * If false, the script will ignore the triggering key combinations.
 * This is an automatic feature on international keyboards ([dead keys][6]), so the script is only emulating the same function.
 
-`Combos` [Object] Not listed in the above options, but you can add more if you wish
+### **Combos** [Object] Not listed in the above options, but you can add more if you wish
 
 * The full set of combinations are not intended to be changed so they were not listed in the options above.
 * But you can add more key combinations as desired by using this format (try it in any of the demos, except the Custom: Hex - we don't want have ligatures there).
@@ -100,7 +98,7 @@ $.keyboard.comboRegex = /([`\'~\^\"ao])([a-z])/mig;  // original regex
 
     * Then you just need to define the combo `'<' : { 3:"\u2665" }` in the combos option when initializing the plugin (see above).
 
-`visible`, `hidden`, `canceled` or `accepted` [Function] callback function called.
+### **visible**, **hidden**, **canceled** or **accepted** [Function] callback function called.
 
 * See the Methods section for more details.
 
