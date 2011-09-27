@@ -45,7 +45,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 ##HTML
 
 ```html
-<!-- placeholder attribute adds a watermark to the input/textarea, overridden by HTML5 if supported -->
+<!-- placeholder attribute adds a watermark to the input/textarea; Added by the plugin if the browser doesn't support HTML5 -->
 <textarea id="keyboard" placeholder="Enter Text..."></textarea>
 ```
 
