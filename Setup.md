@@ -67,6 +67,9 @@ $('#keyboard').keyboard({
   // preview added above keyboard if true, original input/textarea used if false
   usePreview   : true,
 
+  // if true, the keyboard will always be visible
+  alwaysOpen   : false,
+
   // if true, keyboard will remain open even if the input loses focus.
   stayOpen     : false,
 
@@ -107,6 +110,16 @@ $('#keyboard').keyboard({
 
   // Prevent keys not in the displayed keyboard from being typed in
   restrictInput: false,
+
+  // Use tab to navigate between input fields
+  tabNavigation: false,
+
+  // Set this to append the keyboard immediately after the input/textarea it is attached to. This option
+  // works best when the input container doesn't have a set width and when the "tabNavigation" option is true
+  appendLocally: false,
+
+  // If false, the shift key will remain active until the next key is (mouse) clicked on; if true it will stay active until pressed again
+  stickyShift  : true,
 
   // Prevent pasting content into the area
   preventPaste : false,
