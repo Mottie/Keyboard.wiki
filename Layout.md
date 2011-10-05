@@ -23,11 +23,11 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * Special action keys have curly brackets `{a}` around them.
 
     ```javascript
-// two row keyboard
-customLayout: { 'default': ['r o w 1 {c}', 'r o w 2 {a}'] }
-// example: four rows; no shift/alt key sets
-customLayout: { 'default': ['r o w 1', 'r o w 2', 'r o w 3', '{accept} {cancel}'] }
-```
+    // two row keyboard
+    customLayout: { 'default': ['r o w 1 {c}', 'r o w 2 {a}'] }
+    // example: four rows; no shift/alt key sets
+    customLayout: { 'default': ['r o w 1', 'r o w 2', 'r o w 3', '{accept} {cancel}'] }
+    ```
 
 * The default key set is shown above and must be defined in every custom layout.
 * To add additional key sets (e.g. `'shift'`) copy the same pattern as the default definition:
@@ -45,7 +45,7 @@ customLayout: { 'default': ['r o w 1', 'r o w 2', 'r o w 3', '{accept} {cancel}'
       'shift'  : ['A B C D E', 'F G H I J', '{shift} {meta1} {a} {c}'],
       'meta1'  : ['1 2 3 4 5', '6 7 8 9 0', '{shift} {meta1} {a} {c}']
     }
-```
+    ```
 
 * In the list below where two special/"Action" keys are shown, both keys have the same action but different appearances.
 * You can define your own key functions by adding the action key name to the `$.keyboard.keyaction` variable.
@@ -90,7 +90,7 @@ customLayout: { 'default': ['r o w 1', 'r o w 2', 'r o w 3', '{accept} {cancel}'
             'meta2'   : [ 'M Y M E T A 2', '{meta1} {meta2} {accept} {cancel}' ]
           }
         });
-```
+        ```
 
 * Key Names:
     * As of version 1.5.4, all keys can be assigned a name (text put into the title attribute).
@@ -103,7 +103,7 @@ customLayout: { 'default': ['r o w 1', 'r o w 2', 'r o w 3', '{accept} {cancel}'
           'meta1'  : '\u2666:Alternate character set',  // Diamond
           'meta2'  : '\u2665:Some other character set', // Heart
         }
-```
+        ```
 
     * The key names defined in the `customLayout` cannot include spaces, the script will assume you want a new key. So only in the `customLayout` follow this format "key:Key_Label" - replace all spaces with an underscore. Here is an example (view demo.js for another example - Meta):
 
@@ -113,7 +113,7 @@ customLayout: { 'default': ['r o w 1', 'r o w 2', 'r o w 3', '{accept} {cancel}'
             '! @:this_is_an_at_symbol # $ % ^ & *:this_is_an_asterisk ( ) - + {bksp}'
           ]
         }
-```
+        ```
 
     * View demo.js source for more examples.
 
@@ -128,10 +128,10 @@ customLayout: { 'default': ['r o w 1', 'r o w 2', 'r o w 3', '{accept} {cancel}'
         HTML
 
         ```html
-    <a href="#" class="keyboard-links">Hidden input</a>
-    <!-- DON'T use type="hidden" because IE doesn't like hidden inputs -->
-    <input id="hidden" type="text" style="display:none;" />
-```
+        <a href="#" class="keyboard-links">Hidden input</a>
+        <!-- DON'T use type="hidden" because IE doesn't like hidden inputs -->
+        <input id="hidden" type="text" style="display:none;" />
+        ```
         Script
 
         ```javascript
@@ -146,7 +146,7 @@ customLayout: { 'default': ['r o w 1', 'r o w 2', 'r o w 3', '{accept} {cancel}'
           layout: 'qwerty',
           accepted: function(e, keyboard, el){ alert('The content "' + el.value + '" was accepted!'); }
         });
-```
+        ```
 
 * `my` (string) refers to a keyboard location. `'center top'` is the keyboard point that is attached to the `at` element location.
 * `at` (string) refers to the element location (the input or textbox). `'center top'` is the element point where the keypoint point is attached.
@@ -159,7 +159,7 @@ customLayout: { 'default': ['r o w 1', 'r o w 2', 'r o w 3', '{accept} {cancel}'
       at : 'center top',
       at2: 'center bottom' // used when "usePreview" is false (centers keyboard at the bottom of the input/textarea)
     }
-```
+    ```
 
 * `offset` (string) values are added to the left-top values to the calculated position, eg. "50 50" (left top) A single value such as "50" will apply to both.
 * `collision` (string) value repositions the object when the positioned element overflows the window in some direction, it moves it to an alternative position. Similar to my and at, this accepts a single value or a pair for horizontal/vertical, eg. "flip", "fit", "fit flip", "fit none". 
