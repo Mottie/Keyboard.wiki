@@ -79,7 +79,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
       'a' : { e: '\u00e6' },
       'A' : { E: '\u00c6' }
     }
-```
+    ```
 
 * In the default settings the root key is a diacritic ( \`, ', ", ^, ~ ) and the script is only setup to accept these. And also the 'a' so the example above will work if you try it.
 * To use different diacritics the regex in the `$.keyboard.comboRegex` variable will need to be modified. If you don't know how to do this, then please add an issue and we will look into adding it.
@@ -89,9 +89,9 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
         * You can change $.keyboard.comboRegex BEFORE initializing the keyboard because it stores the current regex. All subsequent keyboards will be effected by this change.
 
             ```javascript
-// "<" added to the beginning of the default regex
-$.keyboard.comboRegex = /([<`\'~\^\"ao])([a-z])/mig;
-```
+            // "<" added to the beginning of the default regex
+            $.keyboard.comboRegex = /([<`\'~\^\"ao])([a-z])/mig;
+            ```
 
         * If you only want the regex applied to this particular keyboard, then change the regex afterwards in the `initialization` callback
 
@@ -105,17 +105,17 @@ $.keyboard.comboRegex = /([<`\'~\^\"ao])([a-z])/mig;
                 '<' : { 3:"\u2665" } // turn <3 into a heart
               }
             });
-```
+            ```
 
         * If you look close at the regex definitions above, the `<` was added to the beginning of the first portion of the regex and a `3` was added to the second portion:
 
             ```javascript
-//                       ([first part])([2nd])
-$.keyboard.comboRegex = /([`\'~\^\"ao])([a-z])/mig;  // original regex
-// the first part is ([`\'~\^\"ao]), add any new accents or characters inside of the square brackets
-// the second part is ([a-z]), add any new characters inside the square brackets;
-// to include all numbers add `\d` inside the square brackets.
-```
+            //                       ([first part])([2nd])
+            $.keyboard.comboRegex = /([`\'~\^\"ao])([a-z])/mig;  // original regex
+            // the first part is ([`\'~\^\"ao]), add any new accents or characters inside of the square brackets
+            // the second part is ([a-z]), add any new characters inside the square brackets;
+            // to include all numbers add `\d` inside the square brackets.
+            ```
 
     * Then you just need to define the combo `'<' : { 3:"\u2665" }` in the combos option when initializing the plugin (see above).
 
