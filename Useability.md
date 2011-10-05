@@ -1,14 +1,14 @@
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
-### **autoAccept** - [Boolean] Auto-accept content when clicking outside the keyboard (popup will close)
+### **autoAccept** - [Boolean] Auto-accept content when clicking outside the keyboard (popup will close).
 
 * When set to false, clicking outside the keyboard will close and ignore the content in the preview window.
 * If true, clicking outside the keyboard or pressing escape will close the keyboard and accept the content from the preview window.
 * Default is `false`.
 
-### **lockInput** - [Boolean] Allow access to the preview window from outside the virtual keyboard
+### **lockInput** - [Boolean] Allow access to the preview window from outside the virtual keyboard.
 
-* When set to false, the user can type and edit in the preview window
+* When set to false, the user can type and edit in the preview window.
 * If true, the user will only be able to add characters to the preview window using the virtual keyboard.
 * Default is `false`.
 
@@ -17,6 +17,27 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * When set to false, the user can click inside the input area and type or paste in any text.
 * If true, when the user types or pastes in any keys not found in the virtual keyboard, those characters will be removed.
 * Default is `false`.
+
+### **tabNavigation** - [Boolean] Allows the use of the tab key to navigate to the next input/textarea.
+
+* When false, tab keys inside of an input will be ignored and the tab key inside of a textarea will add a tab to that area.
+* When true, using the tab key inside of an input will shift focus from the current input to the next input/textarea. Or previous input/textarea if you use Shift-Tab. The tab inside of a textarea should still add a tab inside of the area.
+* Default is `false`.
+
+### **appendLocally** - [Boolean] Append the keyboard locally (next to the input), so tabNavigation will work.
+
+* When false, the virtual keyboard is appended to the body of the page. This allows it to be free of any constraints placed on the input.
+* When true, the virtual keyboard is added after the input it is applied to. This has the following consequences:
+  * An advantage of this would be that the virtual keyboard's preview input is kept in line with the input it is attached to, so setting `tabNavigation` to true, allows you to press tab and get to the next input/textarea. If the keyboard was appended to the body of the page, pressing tab would move the focus up to the browser location window.
+  * Another advantage would be that the styling of a keyboard attached locally could be changed, using css, to appear different from other keyboards. This doesn't work so well if you want to use completely different jQuery UI themes, but you can target the virtual keyboard uniquely using css.
+  * A disadvantage of this setting would be that any layout restrictions applied to the original input's container would be applied to the virtual keyboard. For example, the index.html demo page has each example wrapped in a div with a width of 262 pixels. The keyboard that is appended locally will also have it's width limited to this value and as Mr. Horse would say, "No sir, I don't like it".
+* Default is `false`.
+
+### **stickyShift** - Shift key stays active until it is clicked again.
+
+* When false, the shift key will remain active until the next key is (mouse) clicked on.
+* If true, the shift will stay active until pressed again.
+* Default is `true`.
 
 ### **openOn** - [String] Event used to open the keyboard.
 
