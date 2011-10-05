@@ -12,6 +12,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 
     * `actionClass` - [String] Class name used to make keys a different color.
     * `display` - [Object] Button language / symbol options.
+    * `alwaysOpen` - [Boolean] Keyboard will always remain visible.
     * `stayOpen` - [Boolean] Keyboard remains open when input loses focus.
     * `usePreview` - [Boolean] Include a preview input or use the original.
     * `wheelMessage` - [String] Message to tell users about the hidden feature.
@@ -21,6 +22,9 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
     * `autoAccept` - [Boolean] Auto-accept content when clicking outside the keyboard (popup will close)
     * `lockInput` - [Boolean] Allow access to the preview window from outside the virtual keyboard.
     * `restrictInput` - [Boolean] Prevents keys not in the displayed keyboard from being typed in the input area.
+    * `tabNavigation` - [Boolean] Allow using the tab key to navigate between other inputs on the page.
+    * `appendLocally` - [Boolean] Append the keyboard locally (next to the input), so tabNavigation will work
+    * `stickyShift` - [Boolean] Shift key stays active until it is clicked again
     * `openOn` - [String] Event used to open the keyboard.
     * `preventPaste` - [Boolean] Prevents pasting content into the input/textarea by either (ctrl-v) or the right-click menu.
     * `maxLength` - [Boolean/Number] Set a maximum length to the content.
