@@ -24,7 +24,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
     $('#keyboard').keyboard({
       accepted : function(e, keyboard, el){ alert('The content "' + el.value + '" was accepted!'); }
     });
-```
+    ```
 
     Events
 
@@ -43,4 +43,4 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
       txt += '. Original content = ' + keyboard.originalContent;
       alert(txt);
     });
-```
+    ```
