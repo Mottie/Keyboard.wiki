@@ -2,6 +2,13 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 
 ## **Changelog**
 
+####Version 1.8.17 (10/6/2011)
+* Changed the license to a [MIT License][18].
+ * Previous versions will be retroactively converted from a [Creative Commons Attribution-Share Alike 3.0 Unported License][17] to a [MIT License][18].
+ * I have spoken with the original author, Jeremy Satterfield, and he has agreed to this change.
+ * This licensing change applies to all of the extensions as well, which were previously dual licensed under MIT and GPLv2.
+* The layout files will remain under [WTFPL][19].
+
 ####Version 1.8.16 (10/5/2011)
 * Added `tabNavigation` option:
   * Setting this option to `true` allows the tab key (on the real keyboard) to tab into the next input/textarea.
