@@ -42,8 +42,9 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
 
 ### **Licensing**
 
-* Keyboard code: [Creative Commons Attribution-Share Alike 3.0 Unported License][5]
+* Keyboard code & extensions: [MIT License][6]
 * Caret code by C. F., Wong (Cloudgen): [MIT License][6]
+* Layout files: Most are under [WTFPL][7], unless the file itself specifies otherwise.
 
   [1]: http://jsatt.blogspot.com/2010/01/on-screen-keyboard-widget-using-jquery.html
   [2]: http://plugins.jquery.com/project/virtual_keyboard
@@ -51,3 +52,4 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
   [4]: http://mottie.github.com/Keyboard/
   [5]: http://creativecommons.org/licenses/by-sa/3.0/
   [6]: http://www.opensource.org/licenses/mit-license.php
+  [7]: http://sam.zoy.org/wtfpl/
