@@ -48,7 +48,7 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
 * [Reset keyset](http://jsfiddle.net/Mottie/Em8sG/486/) - Make sure the default keyset is showing when the keyboard opens.
 * [Add class to input when keyboard opens](http://jsfiddle.net/Mottie/Em8sG/616/) - Ohh pretty red input!
 * [Auto close after input](http://jsfiddle.net/Mottie/Em8sG/626/) - Only one state can be entered
-* [Touch key auto-repeat](http://jsfiddle.net/Mottie/Em8sG/628/) - Simulate keydown repeating character with touchstart/mousedown.
+* [Touch key auto-repeat](http://jsfiddle.net/Mottie/Em8sG/629/) - Simulate keydown repeating character with touchstart/mousedown.
 * [Donation Form Demo](http://jsfiddle.net/Mottie/Em8sG/624/) - This demo adds a "next" and "prev" button to allow switching between inputs in a form.
 
 ### **Known Problems**
