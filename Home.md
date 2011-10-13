@@ -22,7 +22,6 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
     * " + vowel ( vowel with diaeresis, e.g., " + e = ë )
     * ^ + vowel ( vowel with circumflex accent, e.g., ^ + e = ê )
     * ~ + certain letters ( letter with tilde, e.g. ~ + n = ñ, ~ + o = õ )
-    * ' + c ( becomes ç )
 
 * Enable, disable or add more diacritic functionality as desired.
 * Use callbacks and event triggers that occur when the keyboard is open or closed and when the content has been accepted or canceled.
@@ -32,6 +31,25 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
 * Typing extension allows you to simulate typing into the keyboard for demo purposes or to assist user input.
 * Autocomplete extension will integrate this keyboard plugin with jQuery UI's autocomplete widget.
 * Multiple region specific keyboard layouts included in a separate directory. This is a work in progress and slowly growing.
+
+### **Main Demos**
+
+* [Main demo](http://mottie.github.com/Keyboard/index.html) - Include demos of almost all of the keyboard features
+* [Basic demo](http://mottie.github.com/Keyboard/basic.html) - Use this as a starter for any project.
+* [Layouts](http://mottie.github.com/Keyboard/layouts.html) - Different language layouts (slowly adding more).
+* [Navigate extension](http://mottie.github.com/Keyboard/navigate.html) - A demo of the navigation extension; press F1 to toggle modes
+* [Calculator](http://mottie.github.com/Keyboard/calculator.html) - My feeble attempt at making a scientific calculator
+
+### **More Demos**
+
+* [Select Text](http://jsfiddle.net/Mottie/Em8sG/625/) - Select all text when keyboard opens
+* [Restricted input](http://jsfiddle.net/Mottie/Em8sG/610/) - A demo with long words, restricted input and no pasting allowed.
+* [Multiple inputs](http://jsfiddle.net/Mottie/Em8sG/381/) - Stacking keyboards to make it appear there is one keyboard.
+* [Reset keyset](http://jsfiddle.net/Mottie/Em8sG/486/) - Make sure the default keyset is showing when the keyboard opens.
+* [Add class to input when keyboard opens](http://jsfiddle.net/Mottie/Em8sG/616/) - Ohh pretty red input!
+* [Auto close after input](http://jsfiddle.net/Mottie/Em8sG/626/) - Only one state can be entered
+* [Touch key auto-repeat](http://jsfiddle.net/Mottie/Em8sG/623/) - Simulate keydown repeating character with touchstart/mousedown.
+* [Donation Form Demo](http://jsfiddle.net/Mottie/Em8sG/624/) - This demo adds a "next" and "prev" button to allow switching between inputs in a form.
 
 ### **Known Problems**
 
