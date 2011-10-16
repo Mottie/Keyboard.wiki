@@ -4,18 +4,20 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 
 ```html
 <!-- jQuery & jQueryUI + theme -->
-<link href="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/themes/ui-lightness/jquery-ui.css" type="text/css" rel="stylesheet" />
-<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.5/jquery.min.js" type="text/javascript"></script>
-<script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/jquery-ui.min.js" type="text/javascript"></script>
+<link href="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/themes/ui-lightness/jquery-ui.css" rel="stylesheet">
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.6/jquery.min.js"></script>
+<script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/jquery-ui.min.js"></script>
 
 <!-- keyboard widget css & script -->
-<link href="css/keyboard.css" type="text/css" rel="stylesheet" />
-<script src="js/jquery.keyboard.js" type="text/javascript"></script>
+<link href="css/keyboard.css" rel="stylesheet">
+<script src="js/jquery.keyboard.js"></script>
 
 <!-- keyboard optional extensions -->
-<script src="js/jquery.mousewheel.js" type="text/javascript"></script>
-<script src="js/jquery.keyboard.extension-typing.js" type="text/javascript"></script>
-<script src="js/jquery.keyboard.extension-autocomplete.js" type="text/javascript"></script>
+<script src="js/jquery.mousewheel.js"></script>
+<script src="js/jquery.keyboard.extension-autocomplete.js"></script>
+<script src="js/jquery.keyboard.extension-typing.js"></script>
+<script src="js/jquery.keyboard.extension-mobile.js"></script>
+<script src="js/jquery.keyboard.extension-navigation.js"></script>
 ```
 
 ##CSS (from the keyboard.css file)
@@ -28,24 +30,25 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 .ui-keyboard-button-endrow { clear: left; }
 .ui-keyboard-widekey { width: 4em; }
 .ui-keyboard-space { width: 15em; text-indent: -999em; }
-.ui-keyboard-preview { text-align: left; margin: 0 0 3px 0; display: inline; } /* width: 100%; now full window width in IE =( */ 
+/* width is calculated in IE, since 99% = 99% full browser width =( */
+.ui-keyboard-preview { text-align: left; margin: 0 0 3px 0; display: inline; width: 99%; }
 .ui-keyboard-keyset { text-align: center; }
 .ui-keyboard-input { text-align: left; }
 .ui-keyboard-input.placeholder { color: #888; }
-.ui-keyboard-nokeyboard { color: #888; border-color: #888; } /* disabled or readonly inputs, or use input[disabled='disabled'] { color: #f00; } */
-
-/* only used in IE to prevent clicking in another input/textarea */
-.ui-keyboard-overlay { height: 100%; width: 100%; background: transparent; position: absolute; top: 0; left: 0; z-index: 15999; }
-.ui-keyboard-overlay-input { position: relative; top: 0; left: 0; zoom: 1; z-index: 16000; } /* put input above overlay if preview is not used - IE only */
+/* disabled or readonly inputs, or use input[disabled='disabled'] { color: #f00; } */
+.ui-keyboard-nokeyboard { color: #888; border-color: #888; }
 
 /* combo key styling - toggles diacritics on/off */
 .ui-keyboard-button.ui-keyboard-combo.ui-state-default { border-color: #ffaf0f; }
+
+/* jQuery Mobile specific definitions & media queries can be found in keyboard.css file, but not included here */
 ```
 
 ##HTML
 
 ```html
-<!-- placeholder attribute adds a watermark to the input/textarea; Added by the plugin if the browser doesn't support HTML5 -->
+<!-- placeholder attribute adds a watermark to the input/textarea; if the
+  browser doesn't support HTML5, the plugin will take care of it automatically -->
 <textarea id="keyboard" placeholder="Enter Text..."></textarea>
 ```
 
@@ -57,11 +60,12 @@ $('#keyboard').keyboard({
   // *** choose layout ***
   layout       : 'qwerty',
   customLayout : { default: ['{cancel}'] },
+
   position     : {
     of : null, // optional - null (attach to input/textarea) or a jQuery object (attach elsewhere)
     my : 'center top',
     at : 'center top',
-    at2: 'center bottom' // used when "usePreview" is false (centers the keyboard at the bottom of the input/textarea)
+    at2: 'center bottom' // used when "usePreview" is false (centers keyboard at bottom of the input/textarea)
   },
 
   // preview added above keyboard if true, original input/textarea used if false
@@ -84,22 +88,29 @@ $('#keyboard').keyboard({
     'cancel' : 'Cancel:Cancel',
     'clear'  : 'C:Clear',            // clear num pad
     'combo'  : '\u00f6:Toggle Combo Keys',
-    'dec'    : '.:Decimal',          // decimal point for num pad (optional) - if used, only one decimal point is allowed
+    'dec'    : '.:Decimal',          // decimal point for num pad - if used, only one decimal point is allowed
     'e'      : '\u21b5:Enter',       // down, then left arrow - enter symbol
     'enter'  : 'Enter:Enter',
+    'lock'   : '\u21ea Lock:Caps Lock', // caps lock
     's'      : '\u21e7:Shift',       // thick hollow up arrow
     'shift'  : 'Shift:Shift',
     'sign'   : '\u00b1:Change Sign', // +/- sign for num pad
     'space'  : 'Space:Space',
-    't'      : '\u21e5:Tab',         // right arrow to bar (used since this virtual keyboard works with one directional tabs)
+    't'      : '\u21e5:Tab',         // right arrow to bar (one directional tabs)
     'tab'    : '\u21e5 Tab:Tab'      // \u21b9 is the true tab symbol (left & right arrows)
   },
 
   // Message added to the key title while hovering, if the mousewheel plugin exists
   wheelMessage : 'Use mousewheel to see other keys',
 
-  // Class added to the Accept and cancel buttons (originally 'ui-state-highlight')
-  actionClass  : 'ui-state-active',
+  css : {
+    input          : 'ui-widget-content ui-corner-all', // input & preview
+    container      : 'ui-widget-content ui-widget ui-corner-all ui-helper-clearfix', // keyboard container
+    buttonDefault  : 'ui-state-default ui-corner-all', // default state
+    buttonHover    : 'ui-state-hover',  // hovered button
+    buttonAction   : 'ui-state-active', // Action keys (e.g. Accept, Cancel, Tab, etc); replaces "actionClass"
+    buttonDisabled : 'ui-state-disabled' // used when disabling the decimal button {dec}
+  },
 
   // *** Useability ***
   // Auto-accept content when clicking outside the keyboard (popup will close)
@@ -118,7 +129,8 @@ $('#keyboard').keyboard({
   // works best when the input container doesn't have a set width and when the "tabNavigation" option is true
   appendLocally: false,
 
-  // If false, the shift key will remain active until the next key is (mouse) clicked on; if true it will stay active until pressed again
+  // If false, the shift key will remain active until the next key is (mouse) clicked on;
+  // if true it will stay active until pressed again
   stickyShift  : true,
 
   // Prevent pasting content into the area
@@ -126,6 +138,16 @@ $('#keyboard').keyboard({
 
   // Set the max number of characters allowed in the input, setting it to false disables this option
   maxLength    : false,
+
+  // Mouse repeat delay - when clicking/touching a virtual keyboard key, after this delay the key
+  // will start repeating
+  repeatDelay  : 500,
+
+  // Mouse repeat rate - after the repeatDelay, this is the rate (characters per second) at which the
+  // key is repeated. Added to simulate holding down a real keyboard key and having it repeat. I haven't
+  // calculated the upper limit of this rate, but it is limited to how fast the javascript can process
+  // the keys. And for me, in Firefox, it's around 20.
+  repeatRate   : 20,
 
   // Event (namespaced) on the input to reveal the keyboard. To disable it, just set it to ''.
   openOn       : 'focus',
@@ -156,9 +178,12 @@ $('#keyboard').keyboard({
 ```javascript
 // target a specific keyboard, or use $('.ui-keyboard-input') to target all
 $('#keyboard1')
-  .keyboard(options1)     // keyboard plugin - see the full list of options above.
-  .autocomplete(options2) // jQuery UI autocomplete - go to http://jqueryui.com/demos/autocomplete/ for a complete list of options.
-  .addAutoComplete();     // keyboard autocomplete extension, there are no options.
+  // keyboard plugin - see the full list of options above.
+  .keyboard(options1)
+  // jQuery UI autocomplete - go to http://jqueryui.com/demos/autocomplete/ for a complete list of options.
+  .autocomplete(options2) 
+  // keyboard autocomplete extension, there are no options.
+  .addAutoComplete();
 ```
 
 ###Typing - Simulate typing into the keyboard (tutorials or assist user input)
@@ -179,6 +204,42 @@ var kb = $('#keyboard-input').getkeyboard();
 kb
   .reveal()
   .typeIn('This is a test', 500, function(){ kb.accept(); });
+```
+
+###Mobile - switch keyboard theme to match jQuery Mobile theme styles
+
+```javascript
+// target a specific keyboard, or use $('.ui-keyboard-input') to target all
+$('#keyboard')
+  .keyboard({
+    keyBinding : 'mousedown touchstart',
+    alwaysOpen : true,
+    // make sure jQuery UI styles aren't applied even if the stylesheet has loaded
+    // the Mobile UI theme will still over-ride the jQuery UI theme
+    css : {
+      input          : '',
+      container      : '',
+      buttonDefault  : '',
+      buttonHover    : '',
+      buttonActive   : '',
+      buttonDisabled : ''
+    }
+  })
+  // For a better idea of what the theme letters represent, try out the mobile demo, or
+  // go directly to the jQuery Mobile theming overview page:
+  // http://jquerymobile.com/demos/1.0rc1/docs/api/themes.html
+  .addMobile({
+    // keyboard wrapper theme
+    container    : { theme:'a' },
+    // theme added to all regular buttons
+    buttonMarkup : { theme:'a', shadow:'true', inline:'true', corners:'false' },
+    // theme added to action buttons (e.g. tab, shift, accept, cancel);
+    // parameters here will override the settings in the buttonMarkup
+    buttonAction : { theme:'b' },
+    // theme added to button when it is active (e.g. shift is down)
+    // All extra parameters will be ignored
+    buttonActive : { theme:'e' }
+  });
 ```
 
 ###Navigation - Allows navigating the virtual keyboard using the arrow keys (use F1 to toggle the mode)
