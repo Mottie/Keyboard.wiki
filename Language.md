@@ -1,11 +1,27 @@
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
-### **actionClass** - [String] Class name used to make keys a different color
+### **css** - [Object] Class names used to make the keyboard work with jQuery UI theming.
 
-* This varibale contains the class that is only added to the Accept and cancel buttons to give them a different color from the normal keys.
-* It was originally set to 'ui-state-highlight' which looks good in some themes, but not others.
-* This class name can also be a custom one that you set up for these keys as well.
-* Default is `'ui-state-active'`.
+* This variable contains the class names needed to apply a jQuery UI theme to the keyboard.
+* Because of the methods used by the jQuery Mobile theme, it would be best to either clear out all of these class names, or just not load the jQuery UI stylesheet on mobile devices.
+* The default values are as follows:
+
+    ```javascript
+    css : {
+      // input & preview styles
+      input          : 'ui-widget-content ui-corner-all',
+      // keyboard container - this wraps the preview area (if `usePreview` is true) and all keys
+      container      : 'ui-widget-content ui-widget ui-corner-all ui-helper-clearfix',
+      // default keyboard button state, these are applied to all keys, the remaining css options are toggled as needed
+      buttonDefault  : 'ui-state-default ui-corner-all',
+      // hovered button
+      buttonHover    : 'ui-state-hover',
+      // Action keys (e.g. Accept, Cancel, Tab, etc); this replaces the "actionClass" option
+      buttonAction   : 'ui-state-active',
+      // used when disabling the decimal button {dec} when a decimal exists in the input area
+      buttonDisabled : 'ui-state-disabled'
+    },
+    ```
 
 ### **display** - [Object] Button language / symbol options
 
@@ -56,3 +72,14 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * This message is only added when a key on the keyboard is hovered over.
 * The text is added to the title attribute of the key, so if you want to have a tooltip attached to it. You will probably need a 'live' tooltip that targets the 'ui-keyboard-button' class.
 * Default message is `'Use mousewheel to see other keys'`.
+
+##Deprecated
+
+### **actionClass** - [String] Class name used to make keys a different color
+
+* This variable contains the class that is only added to the Accept and cancel buttons to give them a different color from the normal keys.
+* It was originally set to 'ui-state-highlight' which looks good in some themes, but not others.
+* This class name can also be a custom one that you set up for these keys as well.
+* Default is `'ui-state-active'`.
+* This option has been replaced by `buttonAction` within the `css` option.
+
