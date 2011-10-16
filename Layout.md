@@ -59,7 +59,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
     * `{combo}` - (optional) Toggle combo (diacritic) key
     * `{dec}` - (optional) Decimal for numeric entry, only allows one decimal point in the window (meant for use in num pad)
     * `{e}`, `{enter}` - (optional) Enter/New Line. {e} is the narrow enter key.
-    * `{meta1}`, `{meta2}`, `{meta3}`, `{meta4}` - meta keys that change the key set.
+    * `{meta1}`, `{meta2}` ... `{meta#}` - meta keys that change the key set (no limit on numbers).
     * `{s}`, `{shift}` - (optional/required) Shift/Capslock. Required to show shifted keysets.
     * `{sign}` - (optional) Change sign of numeric entry (positive or negative)
     * `{sp:#}` - (optional) Replace # with a numerical value, adds blank space in the keyboard. A value of 1 ~ width of one key (1em).
@@ -69,7 +69,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * Meta keys
 
     * These keys are independent of the `{shift}` and `{alt}` keys, but essentially do the same thing - they change the key set.
-    * When a meta key is clicked, the `{shift}` and `{alt}` keys have no effect on the meta keyset, in fact clicking on either will turn off the meta key set.
+    * Meta key sets also include `{shift}` and `{alt}` key sets.
     * While hovering over any key, scrolling the mousewheel will allow access to all keys from other key sets in the same position.
     * You can add ANY NUMBER of meta key sets.
     * To add a new meta key set, add the name 'meta' plus a number (no spaces) in the `customLayout` definition, then define the key set.
