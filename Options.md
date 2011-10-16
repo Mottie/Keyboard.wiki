@@ -10,7 +10,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 
 * [[Language & Look|Language]]
 
-    * `actionClass` - [String] Class name used to make keys a different color.
+    * `css` - [Object] Class names used to make the keyboard work with jQuery UI theming.
     * `display` - [Object] Button language / symbol options.
     * `alwaysOpen` - [Boolean] Keyboard will always remain visible.
     * `stayOpen` - [Boolean] Keyboard remains open when input loses focus.
@@ -28,6 +28,12 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
     * `openOn` - [String] Event used to open the keyboard.
     * `preventPaste` - [Boolean] Prevents pasting content into the input/textarea by either (ctrl-v) or the right-click menu.
     * `maxLength` - [Boolean/Number] Set a maximum length to the content.
+    * `repeatDelay` - [Number] Time in milliseconds to pause before starting key repeat (mouse/touch only).
+    * `repeatRate` - [Number] Rate of characters per second to add mouse/touch keys to the input area.
     * `keyBinding` - [String] Mouse event used to interact with the key.
     * `useCombos` [Boolean] Allows users to type in key combos to add characters with diacritics.
     * `Combos` [Object] Contains the list of diacritics. Not listed in the options, but you can add more if you wish.
+
+* Deprecated
+
+    * `actionClass` - [String] Class name used to make keys a different color. Replaced by `buttonAction` within the `css` option.
