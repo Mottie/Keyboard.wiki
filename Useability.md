@@ -57,6 +57,20 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * If `maxLength` is a number, then the content is limited to that length.
 * Default is `false`.
 
+### **repeatDelay** - [Number] Time to pause before starting key repeat.
+
+* The value is the time in milliseconds to pause before starting a key repeat.
+* This repeat was added to the virtual keyboard to emulate a real keyboard key repeat. When clicking down or touching (touch devices) a virtual keyboard button the key will repeat.
+* Without this ability, each click or touch on the virtual keyboard would only add one character to the input.
+* The default value is `500` (milliseconds).
+
+### **repeatRate** - [Number] Rate (characters per second) at which to repeat keys.
+
+* This value, represented as characters per second (cps), is the rate at which characters are added to the input area while holding down a virtual keyboard button.
+* The repeated keys starts after the initial `repeatDelay`.
+* This rate is very dependent on the speed of javascript in the particular browser being used. In Firefox, it appears that the upper rate limit is around 20 cps, in that any values above that don't appear to increase the speed of the repeat. I'm sure Chrome will have a much higher rate and older IE will be much lower.
+* The default value is `20` (cps).
+
 ### **keyBinding** - [String] Mouse event used to interact with the key
 
 * This is the event type that the script binds to the key.
