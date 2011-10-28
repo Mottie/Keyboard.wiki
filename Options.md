@@ -23,6 +23,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
     * `lockInput` - [Boolean] Allow access to the preview window from outside the virtual keyboard.
     * `restrictInput` - [Boolean] Prevents keys not in the displayed keyboard from being typed in the input area.
     * `tabNavigation` - [Boolean] Allow using the tab key to navigate between other inputs on the page.
+    * `enterNavigation` - [Boolean] Press enter (shift-enter in textarea) to go to the next input field.
     * `appendLocally` - [Boolean] Append the keyboard locally (next to the input), so tabNavigation will work
     * `stickyShift` - [Boolean] Shift key stays active until it is clicked again
     * `openOn` - [String] Event used to open the keyboard.
