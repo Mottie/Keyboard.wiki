@@ -24,6 +24,12 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * When true, using the tab key inside of an input will shift focus from the current input to the next input/textarea. Or previous input/textarea if you use Shift-Tab. The tab inside of a textarea should still add a tab inside of the area.
 * Default is `false`.
 
+### **enterNavigation** - [Boolean] Press enter (shift-enter in textarea) to go to the next input field.
+
+* When false, pressing enter do nothing in an input and shift to the next line in a textarea.
+* When true, pressing enter (shift-enter in textarea) on either the real or virtual keyboard will shift focus to the next input with a keyboard attached. I am considering changing this to the next input ( with or without a keyboard attached ).
+* Default is `true`.
+
 ### **appendLocally** - [Boolean] Append the keyboard locally (next to the input), so tabNavigation will work.
 
 * When false, the virtual keyboard is appended to the body of the page. This allows it to be free of any constraints placed on the input.
