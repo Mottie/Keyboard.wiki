@@ -34,7 +34,8 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 .ui-keyboard-preview { text-align: left; margin: 0 0 3px 0; display: inline; width: 99%; }
 .ui-keyboard-keyset { text-align: center; }
 .ui-keyboard-input { text-align: left; }
-.ui-keyboard-input.placeholder { color: #888; }
+.ui-keyboard-input-current { -moz-box-shadow: 1px 1px 10px #00f; -webkit-box-shadow: 1px 1px 10px #00f; box-shadow: 1px 1px 10px #00f; }
+.ui-keyboard-input-placeholder { color: #888; }
 /* disabled or readonly inputs, or use input[disabled='disabled'] { color: #f00; } */
 .ui-keyboard-nokeyboard { color: #888; border-color: #888; }
 
@@ -124,6 +125,9 @@ $('#keyboard').keyboard({
 
   // Use tab to navigate between input fields
   tabNavigation: false,
+
+  // press enter (shift-enter in textarea) to go to the next input field
+  enterNavigation : true,
 
   // Set this to append the keyboard immediately after the input/textarea it is attached to. This option
   // works best when the input container doesn't have a set width and when the "tabNavigation" option is true
