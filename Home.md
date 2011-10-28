@@ -50,6 +50,7 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
 * [Auto close after input](http://jsfiddle.net/Mottie/Em8sG/626/) - Only one state can be entered
 * [Touch key auto-repeat](http://jsfiddle.net/Mottie/Em8sG/629/) - Simulate keydown repeating character with touchstart/mousedown. This is now built into version 1.9+.
 * [Donation Form Demo](http://jsfiddle.net/Mottie/Em8sG/624/) - This demo adds a "next" and "prev" button to allow switching between inputs in a form.
+* [Using enterNavigation](http://jsfiddle.net/Mottie/Em8sG/683/) - Use tab or enter to shift to the next input/textarea.
 
 ### **Known Problems**
 
