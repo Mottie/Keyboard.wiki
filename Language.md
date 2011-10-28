@@ -45,7 +45,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
     * `'s'      : '\u21e7:Shift'` - Alternate shift button - unicode for a thick up arrow
     * `'shift'  : 'Shift:Shift'` - Shift button text
     * `'sign'   : '\u00b1:Change Sign'` - Change sign (used in num pad) - unicode for a +- symbol
-    * `'space'  : ' :Space'` - Space button text
+    * `'space'  : '&nbsp;:Space'` - Space button text
     * `'t'      : '\u21e5:Tab'` - Alternate tab button - unicode for right arrow to bar (used since only one directional tabs available)
     * `'tab'    : '\u21e5 Tab:Tab'` - Tab button text (Note: \u21b9 is the true tab symbol (left & right arrows) but not used here)
 
