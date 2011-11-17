@@ -51,7 +51,7 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
 * [Touch key auto-repeat](http://jsfiddle.net/Mottie/Em8sG/629/) - Simulate keydown repeating character with touchstart/mousedown. This is now built into version 1.9+.
 * [Donation Form Demo](http://jsfiddle.net/Mottie/Em8sG/624/) - This demo adds a "next" and "prev" button to allow switching between inputs in a form.
 * [Using enterNavigation](http://jsfiddle.net/Mottie/Em8sG/683/) - Use tab or enter to shift to the next input/textarea.
-* [Different size key](http://jsfiddle.net/Em8sG/774/) - position the key absolutely/relatively inside the keyset, it is possible to add different shaped keys as well, but you'll have to use a background image, and add a hover state.
+* [Different sized key](http://jsfiddle.net/Em8sG/774/) - position the key absolutely/relatively inside the keyset, it is possible to add different shaped keys as well, but you'll have to use a background image, and add a hover state.
 
 ### **Known Problems**
 
