@@ -18,6 +18,13 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * If true, when the user types or pastes in any keys not found in the virtual keyboard, those characters will be removed.
 * Default is `false`.
 
+### **acceptValid** - [Boolean] Continually check input against validate function
+
+* When true, the current input will be checked using the validate function after each input
+  * If the input is valid, the accept button will be clickable.
+  * If the input is not valid, the accept button is disabled.
+* When false, the input will not be checked until the input is accepted.
+
 ### **tabNavigation** - [Boolean] Allows the use of the tab key to navigate to the next input/textarea.
 
 * When false, tab keys inside of an input will be ignored and the tab key inside of a textarea will add a tab to that area.
