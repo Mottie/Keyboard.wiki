@@ -57,15 +57,51 @@ This function is unlike the other callbacks in that it is only a callback - ther
   * This function is set by default to `function(keyboard, value){ return true; }`.
   * Any other actions can be performed or called from inside of this function. For example, if the value is invalid, and you wish to then clear the keyboard input, do the following:
 
-    ```javascript
-    $('#keyboard').keyboard({
-      validate: function(keyboard, value){
-        // test value to only allow numbers
-        var test = /\d+/.test(value);
-        // if the value is invalid, clear the input
-        if (!test) { keyboard.$preview.val(''); }
-        // return valid test (true or false)
-        return test;
-      }
-    });
-    ```
+```javascript
+$('#keyboard').keyboard({
+  validate: function(keyboard, value, isClosing){
+    // test value to only allow numbers
+    var test = /\d+/.test(value);
+    // if the value is invalid, clear the input
+    if (!test) { keyboard.$preview.val(''); }
+    // return valid test (true or false)
+    return test;
+  }
+});
+```
+
+This example shows how to add a signal/notification that the input is invalid
+
+```javascript
+$('#keyboard').keyboard({
+  acceptValid : true,
+  validate    : function(keyboard, value, isClosing) {
+
+    // only allow a 3-digit number
+    var valid = /^\d{3}$/g.test(value);
+
+    if (isClosing && valid) {
+
+      // *** closing and valid ***
+      return true;
+    } else if (isClosing && !valid) {
+
+      // *** closing and not valid ***
+      // add an indicator/popup here to tell the user the input is not valid
+      keyboard.$preview.addClass('red-border') // needs css: .red-border { border: #f00 1px solid; }
+      // remove indicator after 5 seconds
+      setTimeout(function(){
+        keyboard.$preview.removeClass('red-border'); // no more red border
+      }, 5000);
+      // fire off a canceled event
+      keyboard.$el.trigger('canceled', [ keyboard, keyboard.el ]  );
+      return false;
+    }
+
+    // *** not closing ***
+    // continuous checking during input, so don't go nuts here
+    // accept button is enabled/disabled automatically if "acceptValid" is true
+    return valid;
+  }
+});
+```
