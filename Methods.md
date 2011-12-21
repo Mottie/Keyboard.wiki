@@ -22,7 +22,9 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
     ```javascript
     // Using Callbacks
     $('#keyboard').keyboard({
-      accepted : function(e, keyboard, el){ alert('The content "' + el.value + '" was accepted!'); }
+      accepted : function(e, keyboard, el){
+        alert('The content "' + el.value + '" was accepted!');
+      }
     });
     ```
 
@@ -42,5 +44,28 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
       txt += '. Current content = ' + el.value;
       txt += '. Original content = ' + keyboard.originalContent;
       alert(txt);
+    });
+    ```
+
+### **validate** - [Function] callback function called
+
+This function is unlike the other callbacks in that it is only a callback - there is no triggered event, so you can not use `bind('validate')` because this function needs to return a flag to the plugin to indicate if the keyboard should continue or abort the closing function.
+
+  * This function is called just before the `beforeClose` event to check the validity of the value.
+  * If the function returns true, the keyboard will continue on, accept the content and close (if not always open).
+  * If this function returns false, then a "canceled" event will fire and the keyboard will abort the close.
+  * This function is set by default to `function(keyboard, value){ return true; }`.
+  * Any other actions can be performed or called from inside of this function. For example, if the value is invalid, and you wish to then clear the keyboard input, do the following:
+
+    ```javascript
+    $('#keyboard').keyboard({
+      validate: function(keyboard, value){
+        // test value to only allow numbers
+        var test = /\d+/.test(value);
+        // if the value is invalid, clear the input
+        if (!test) { keyboard.$preview.val(''); }
+        // return valid test (true or false)
+        return test;
+      }
     });
     ```
