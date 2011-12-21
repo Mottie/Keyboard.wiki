@@ -123,14 +123,21 @@ $('#keyboard').keyboard({
   // Prevent keys not in the displayed keyboard from being typed in
   restrictInput: false,
 
+  // Check input against validate function, if valid the accept button is clickable;
+  // if invalid, the accept button is disabled.
+  acceptValid  : true,
+
   // Use tab to navigate between input fields
   tabNavigation: false,
 
   // press enter (shift-enter in textarea) to go to the next input field
   enterNavigation : true,
+  // mod key options: 'ctrlKey', 'shiftKey', 'altKey', 'metaKey' (MAC only)
+  enterMod : 'altKey', // alt-enter to go to previous; shift-alt-enter to accept & go to previous
 
-  // Set this to append the keyboard immediately after the input/textarea it is attached to. This option
-  // works best when the input container doesn't have a set width and when the "tabNavigation" option is true
+  // Set this to append the keyboard immediately after the input/textarea it is attached to.
+  // This option works best when the input container doesn't have a set width and when the
+  // "tabNavigation" option is true
   appendLocally: false,
 
   // If false, the shift key will remain active until the next key is (mouse) clicked on;
@@ -172,6 +179,17 @@ $('#keyboard').keyboard({
   visible     : function(e, keyboard, el) {},
   beforeClose : function(e, keyboard, el, accepted) {}
 
+  switchInput : null, // called instead of base.switchInput
+
+  // this callback is called just before the "beforeClose" to check the value
+  // if the value is valid, return true and the keyboard will continue as it should
+  // (close if not always open, etc)
+  // if the value is not value, return false and the clear the keyboard value
+  // ( like this "keyboard.$preview.val('');" ), if desired
+  // The validate function is called after each input, the "isClosing" value will be false;
+  // when the accept button is clicked, "isClosing" is true
+  validate    : function(keyboard, value, isClosing) { return true; }
+
 });
 ```
 
@@ -184,7 +202,7 @@ $('#keyboard').keyboard({
 $('#keyboard1')
   // keyboard plugin - see the full list of options above.
   .keyboard(options1)
-  // jQuery UI autocomplete - go to http://jqueryui.com/demos/autocomplete/ for a complete list of options.
+  // jQuery UI autocomplete - go to http://jqueryui.com/demos/autocomplete/ for a complete list of options
   .autocomplete(options2) 
   // keyboard autocomplete extension, there are no options.
   .addAutoComplete();
