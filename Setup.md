@@ -38,6 +38,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 .ui-keyboard-input-placeholder { color: #888; }
 /* disabled or readonly inputs, or use input[disabled='disabled'] { color: #f00; } */
 .ui-keyboard-nokeyboard { color: #888; border-color: #888; }
+.ui-keyboard-button.disabled { opacity: 0.5; filter: alpha(opacity=50); } /* used by the acceptValid option to make the accept button appear faded */
 
 /* combo key styling - toggles diacritics on/off */
 .ui-keyboard-button.ui-keyboard-combo.ui-state-default { border-color: #ffaf0f; }
