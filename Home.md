@@ -44,7 +44,7 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
 
 * [Select Text](http://jsfiddle.net/Mottie/Em8sG/625/) - Select all text when keyboard opens
 * [Restricted input](http://jsfiddle.net/Mottie/Em8sG/610/) - A demo with long words, restricted input and no pasting allowed.
-* [Multiple inputs](http://jsfiddle.net/Mottie/Em8sG/381/) - Stacking keyboards to make it appear there is one keyboard.
+* [Multiple inputs](http://jsfiddle.net/Em8sG/921/) - Stacking keyboards to make it appear there is one keyboard.
 * [Reset keyset](http://jsfiddle.net/Mottie/Em8sG/486/) - Make sure the default keyset is showing when the keyboard opens.
 * [Add class to input when keyboard opens](http://jsfiddle.net/Mottie/Em8sG/616/) - Ohh pretty red input!
 * [Auto close after input](http://jsfiddle.net/Mottie/Em8sG/626/) - Only one state can be entered
