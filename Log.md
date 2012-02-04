@@ -1,12 +1,12 @@
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
 ## **Changelog**
 
-###Version 1.9.4 (12/9/2011)
+### Version 1.9.4 (12/9/2011)
 
 * Modified to prevent the keyboard from being added multiple times to a single element. Previously, calling the keyboard on an element a second time would add a second keyboard and detach the first one from the plugin.
 
-###Version 1.9.3 (11/25/2011)
+### Version 1.9.3 (11/25/2011)
 
 * Added `switchInput` callback to the options; it replaces the default switching input code if added.
 * Fixed Navigation extension to not repeat keys. Fix for [issue #36](https://github.com/Mottie/Keyboard/issues/36).
@@ -17,7 +17,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * Opera should now also give the input/textarea focus when the keyboard opens. Reported by Attila.
 * Main demo page will now dynamically adjust in width, except in older IE.
 
-###Version 1.9.2 (10/28/2011)
+### Version 1.9.2 (10/28/2011)
 
 * Added "ui-keyboard-input-current" to the input that has a keyboard open - useful for highlighting the input when `usePreview` is `false`.
 * Added `enterNavigation` option:
@@ -26,13 +26,13 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * Fixed the mouse repeat code to not repeat action keys. Fix for <a href="https://github.com/Mottie/Keyboard/issues/32">issue #32</a>.
 * Fixed space bar title from the mousewheel message to the space bar message.
 
-###Version 1.9.1 (10/15/2011)
+### Version 1.9.1 (10/15/2011)
 
 * Keyboard not closing properly... blond moment alert!
  * Apparently I forgot that the body doesn't always fill up the browser window. So on the basic demo, you have to click above the input to close the keyboard.
  * Changed "body" back to document, so ummm ignore that comment about clicking on the scroll bar not closing the keyboard anymore.
 
-###Version 1.9 (10/15/2011)
+### Version 1.9 (10/15/2011)
 
 * Fixed caret positioning issues in IE9 introduced in v1.8.12:
  * IE9 caret position is now saved so if the input loses focus, the caret position is restored. Fix for [issue #24](https://github.com/Mottie/Keyboard/issues/24).
@@ -83,7 +83,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
    * The "Active Buttons" setting is limited in that if the swatch letter of the Regular buttons is greater than the swatch letter of the Active Buttons, the theme doesn't apply properly. For example, Regular button swatch B with Active Button swatch A won't work because of the way the css is set up.
    * When the jQuery Mobile Theme Roller become available, I will add it to the demo page.
 
-####Version 1.8.17 (10/6/2011)
+#### Version 1.8.17 (10/6/2011)
 * Changed the license to a [MIT License](http://www.opensource.org/licenses/mit-license.php).
  * Previous versions will be retroactively converted from a [Creative Commons Attribution-Share Alike 3.0 Unported License](http://creativecommons.org/licenses/by-sa/3.0/) to a [MIT License](http://www.opensource.org/licenses/mit-license.php).
  * I have spoken with the original author, Jeremy Satterfield, and he has agreed to this change.
@@ -91,7 +91,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
  * Hopefully these changes will make it easier for everyone to use this plugin!
 * The layout files will remain under [WTFPL](http://sam.zoy.org/wtfpl/).
 
-####Version 1.8.16 (10/5/2011)
+#### Version 1.8.16 (10/5/2011)
 * Added `tabNavigation` option:
   * Setting this option to `true` allows the tab key (on the real keyboard) to tab into the next input/textarea.
   * When true, this option works best when the `usePreview` option is `false`.
@@ -100,7 +100,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
   * The advantage of doing this allows for setting the `tabNavigation` option to `true` and tab to the next input area. Otherwise, the keyboard is appended to the body of the page and the next tab will switch the focus to the browser location window.
   * The disadvantage of setting this option to `true` is that the keyboard width will be limited by the width of the input container. If you set this option to true on the main demo page (index.html), all keyboard widths will be limited to the width of the `.block` class which groups each demo - it's not pretty.
 
-####Version 1.8.15 (10/3/2011)
+#### Version 1.8.15 (10/3/2011)
 * Fixed `restrictInput` to better work with multiple length keys
  * It is now designed to remove any non-matching characters or letter groups. For example, if you clicked a key to enter "Hello" then hit the backspace, what would be left is "Hell" which doesn't match any keys, so "Hell" will also be removed.
  * One issue I noticed is with entering numbers, as mentioned in [issue #28](https://github.com/Mottie/Keyboard/issues/28). Say you enter "3131" then hit the backspace, the plugin would see "313". Well there is no lone "3", but there is a "13" and because it starts from the left side of the string, it decides to remove the "3" and you end up with "13".
@@ -108,17 +108,17 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
  * Each language layout now includes the display options to modify the keyboard language (alt, accept, cancel, shift, etc).
  * Since I'm a silly American that isn't fluent in any other language, I've only attempted (and poorly at that) to change the Albanian display language. All other layout languages still have English as the display language, so please feel free to share any corrections.
 
-####Version 1.8.14.2 (9/16/2011)
+#### Version 1.8.14.2 (9/16/2011)
 * Added options to the Navigation extension
  * `position : [0,0]` - This sets the current highlighted key position. The array contains the row number and the key index (zero based index).
  * `toggleMode : false` - Sets the focus of the navigation keys. When true, the focus is the virtual keyboard and when false the input/textarea gets focus.
  * `toggleKey  : 112` - This sets which key is used to toggle the navigation focus. The function 1 (F1) key has an `event.which` key value of 112.
  * `focusClass : 'hasFocus'` - This sets the css class to add to the virtual keyboard to indicate that it has focus (toggleMode is true).
 
-###Version 1.8.14.1 (9/6/2011)
+### Version 1.8.14.1 (9/6/2011)
 * Fixed the navigation extension to not include a return key to the input area unintentionally.
 
-###Version 1.8.14 (9/5/2011)
+### Version 1.8.14 (9/5/2011)
 * Changed some of the data attributes for each virtual keyboard key
   * Added `data-pos` which contains the button's row and row-index - used by the navigation extension.
   * Removed the data that is now in `data-pos` from the button name attribute.
@@ -132,20 +132,20 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
   * The disadvantage is that now you will need to use the mouse to position the caret inside of the input or textarea.
   * Pressing enter will trigger the key - same as mouse clicking on it.
 
-###Version 1.8.13 (9/2/2011)
+### Version 1.8.13 (9/2/2011)
 * Updates for changes brought up in [issue #20](https://github.com/Mottie/Keyboard/issues/20):
   * Fixed the ability to switch to the base meta keyset if the meta set doesn't have a shift or alt key. Previously, it would just ignore the keyset change.
   * When the `stickyShift` is `false`, switching to any meta key set will now release the shift key.
   * Thanks for the suggestions Pascal-bach!
 
-###Version 1.8.12 (8/30/2011)
+### Version 1.8.12 (8/30/2011)
 * Updated the caret script
  * It will now differentiate IE9 from older versions, as IE9 behaves like the other modern browsers.
  * There are still problems with Opera, IE7 and IE8 in textareas with multiple carriage returns; but it's a little bit easier to deal with.
  * Safari still does not return the correct caret position in the [QWERTY Text Area](http://mottie.github.com/Keyboard/) demo with locked input (readonly is applied to the textarea). So any entered text will always be positioned at the start of the text area. I'll try to figure out a work around for this.
 * Ctrl (or Command) Y and Z are now allowed keys to enable use of the redo and undo keyboard shortcuts.
 
-###Version 1.8.11 (8/25/2011)
+### Version 1.8.11 (8/25/2011)
 * Added `{lock}` action toggle key.
  * This key will act like a caps lock key, but as described in the last update, its status does not always match the actual caps lock key
  * This behaviour could be very confusing to users, so I decided not to include the caps lock key in any of the default keyboards. But it is available.
@@ -161,7 +161,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
  * a + e = æ, A + E = Æ
  * o + e = œ, O + E = Œ
 
-###Version 1.8.10 (8/18/2011)
+### Version 1.8.10 (8/18/2011)
 * Added caps lock key functionality
  * No caps lock key was added to the keyboard. The existing shift key should show the status of the caps lock (inconsistently).
  * There is no reliable method to detect the state of the caps lock key, except while typing the normal alphabet.
@@ -169,29 +169,29 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
  * Pressing the shift key on the keyboard will override the key set shown; but if the caps lock is enabled, the shift state will correct itself when typing is resumed.
  * Using a mouse still functions as before - clicking the shift key toggles its state.
 
-###Version 1.8.9 (8/12/2011)
+### Version 1.8.9 (8/12/2011)
 * Added shift, alt and shift-alt keysets to meta keysets.
  * When adding these keysets to the layout, use `meta#`, `meta#-shift`, `meta#-alt` and `meta#-alt-shift`.
  * Enhancement request from [pascal-bach](https://github.com/pascal-bach) in [issue #17](https://github.com/Mottie/Keyboard/issues/17), thanks for the suggestion!
  * Updated the [Custom: Meta Sets](http://mottie.github.com/Keyboard/) demo to reflect these enhancements. 
 
-###Version 1.8.8 (8/11/2011)
+### Version 1.8.8 (8/11/2011)
 * Fixed a bug where multiple "alwaysOpen" keyboards would not switch focus.
 
-###Version 1.8.7 (8/8/2011)
+### Version 1.8.7 (8/8/2011)
 * Fixed a bug that expanded the keyboard/moved it each time it is opened - one pixel at a time.
 
-###Version 1.8.6a (7/27/2011)
+### Version 1.8.6a (7/27/2011)
 * Added a Danish keyboard layout, thanks to Torben Junker Kjær!
 * Changed the name of the Scandinavian keyboard layout to Swedish. Also thanks to Torben.
 
-###Version 1.8.6 (7/6/2011)
+### Version 1.8.6 (7/6/2011)
 * Added `ui-keyboard-has-focus`
  * This class is added to the keyboard when it opens
  * If the keyboard has `alwaysOpen` set to `true`, the currently focused keyboard will have this class applied.
  * In the base css, the z-index of this class is slightly bigger than the open keyboard.
 
-###Version 1.8.5 (7/5/2011)
+### Version 1.8.5 (7/5/2011)
 * Added Russian layout - thanks to [Yury Kotlyarov](https://github.com/yura).
 * Added `alwaysOpen` option
   * Setting this option to `true` will keep the keyboard open at all times.
@@ -200,10 +200,10 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
   * See the Layout demo page to see this option in action!
 * Renamed `placeholder` class to `ui-keyboard-placeholder`.
 
-###Version 1.8.4 (6/10/2011)
+### Version 1.8.4 (6/10/2011)
 * Fixed lockedInput causing errors in Firefox - fix for [issue #12](https://github.com/Mottie/Keyboard/issues/12).
 
-###Version 1.8.3 (6/4/2011)
+### Version 1.8.3 (6/4/2011)
 * Replaced all the keyboard keys with `<buttons>` instead of `<input>` to allow adding of an image overlay.
 * Removed all keyrow wrappers, so now every key is floating inside the keyset. This allows you to make different sized keys and position them however you want with the CSS.
 * *NOTE* Changed the order of parameters in every event!
@@ -231,25 +231,25 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 * Moved demo files into a separate directory.
 * Updated all demo pages to HTML5 formatting.
 
-###Version 1.8.2 (5/11/2011)
+### Version 1.8.2 (5/11/2011)
 * Fixed a problem with decimals not working in Eurpoean format when `restrictedInput` is `true`.
 * Fixed code that allows adding custom action keys. It now works properly when adding a corresponding display option. Examples added to the [[Actions]] wiki page.
 
-###Version 1.8.1 (5/11/2011)
+### Version 1.8.1 (5/11/2011)
 * Added `beforeClose` trigger and callback which is called just before the contents are accepted/canceled.
 * Fixed keyboard positioning to now include `offset` options... opps!
 
-###Version 1.8 (4/21/2011)
+### Version 1.8 (4/21/2011)
 * This version is **NOT BACKWARDS COMPATABLE!**
 * Added event namespacing
     * If you used any custom binding events (i.e. keyboard 'visible', 'hidden' or content 'accepted', etc.), then just add '.keyboard' to the end of the event to make your script compatable with this version. Example:
 
         ```javascript
-$('.ui-keyboard-input').bind('accepted.keyboard canceled.keyboard', function(event, elemnt){
-  // event.type will contain "accepted" or "canceled" as before, event.namespace will contain "keyboard"
-  var txt = $(elemnt).attr('name') + ' keyboard was closed and its content was ' + event.type;
-});
-```
+        $('.ui-keyboard-input').bind('accepted.keyboard canceled.keyboard', function(event, elemnt){
+          // event.type will contain "accepted" or "canceled" as before, event.namespace will contain "keyboard"
+          var txt = $(elemnt).attr('name') + ' keyboard was closed and its content was ' + event.type;
+        });
+        ```
 
     * Namespacing was added because of the addition of multiple new keyboard layouts. Use the destroy method when switching layouts (see the layouts.html source for an example).
     * Because of the namespacing, this version now requires **a minimum of jQuery 1.4.3+**
@@ -283,18 +283,19 @@ $('.ui-keyboard-input').bind('accepted.keyboard canceled.keyboard', function(eve
     * To use a keyboard layout, include the file in the page header
 
         ```html
-<script src="layouts/albanian.js" type="text/javascript"></script>
-```
+        <script src="layouts/albanian.js" type="text/javascript"></script>
+        ```
 
     * Then initialize the keyboard using the appropriate layout name (found inside the file).
 
         ```html
-$('input').keyboard({ layout: 'qwertz-albanian' });
-```
+        $('input').keyboard({ layout: 'qwertz-albanian' });
+        ```
 
     * See the "layouts.htm" page source
 
-###Version 1.7.7 (4/7/2011)
+### Version 1.7.7 (4/7/2011)
+
 * Added `usePreview` option
     * When true will add a preview window above the virtual keyboard (same as in previous versions).
     * If set to false, the actual input/textarea will be used.
@@ -314,60 +315,60 @@ $('input').keyboard({ layout: 'qwertz-albanian' });
     * At this time, this functionality is limited to the default and shifted key sets. If alt or meta key sets are added, these keysets will be ignored; but only when direct typing on the keyboard (the virtual keyboard will still work as usual).
     * See the "Mapped keys" demo for a full example and code.
 
-###Version 1.7.6 (4/6/2011)
+### Version 1.7.6 (4/6/2011)
 
 * Pressing the tab or enter key inside of an input will now be ignored. Previously it added a "\t" or "\r\n" respectively which sometimes appeared to be adding a space.
 * Made keyactions into a public method to make it easier to modify. For example, to make the enter key inside an input to automattically submit the form, do something like this:
 
     ```javascript
-$.keyboard.keyaction.enter = function(base){
-  if (base.el.tagName === "input") {
-    base.accept();      // accept the content
-    $('form').submit(); // submit form on enter
-  } else {
-    base.insertText('\r\n'); // textarea
-  }
-};
-```
+    $.keyboard.keyaction.enter = function(base){
+      if (base.el.tagName === "input") {
+        base.accept();      // accept the content
+        $('form').submit(); // submit form on enter
+      } else {
+        base.insertText('\r\n'); // textarea
+      }
+    };
+    ```
 
 * Updated the typing keyboard extension to work properly with the public keyactions
 * The "change" event now provides the event object from the change. To use it, bind to the keyboard change event as follows:
 
     ```javascript
-$('.ui-keyboard-input').bind('change', function(event, elemnt, keyEvent){
-  var txt = event.type + ' event triggered on ' + $(elemnt).attr('name') +
-    '; key code = ' + (keyEvent.which !== 1 ? keyEvent.which : keyEvent.text); 
-  console.debug(txt);
-});
-```
+    $('.ui-keyboard-input').bind('change', function(event, elemnt, keyEvent){
+      var txt = event.type + ' event triggered on ' + $(elemnt).attr('name') +
+        '; key code = ' + (keyEvent.which !== 1 ? keyEvent.which : keyEvent.text); 
+      console.debug(txt);
+    });
+    ```
 
  * When using the virtual keyboard, keyEvent.text contains the actual text (keyEvent.which == 1).
  * When typing on a real keyboard, keyEvent.text doesn't exist and keyEvent.which contains the key code.
  * Maybe there is a better method for this.
 
-###Version 1.7.5 (4/2/2011)
+### Version 1.7.5 (4/2/2011)
 
 * Keyboards in IE should no longer continue to expand with each opening of the keyboard - Fix for issue #6. 
 
-###Version 1.7.4 (3/24/2011)
+### Version 1.7.4 (3/24/2011)
 
 * Fixed issue #4, no more inifintie loop in IE. Thanks pgambling!
 
-###Version 1.7.3 (3/20/2011)
+### Version 1.7.3 (3/20/2011)
 
 * Fixed a bug introduced with the watermark/placeholder script that clears out existing values.
 
-###Version 1.7.2 (3/2/2011)
+### Version 1.7.2 (3/2/2011)
 
 * Fixed a problem with tabbing into an input. When the keyboard opened, the tab would be added (when the keyup event fired) into the keyboard preview area. It will still do it if you keep holding down the tab key because of the auto-repeat. Opera still doesn't add a tab to the area, but instead continues to cycle through the keyboard keys - already a known issue =(.
 * Changed some more code around to make JSLint happy, it sure is grouchy around this time of month.
 
-###Version 1.7.1 (3/1/2011)
+### Version 1.7.1 (3/1/2011)
 
 * Password type inputs will now have virtual keyboards with no key hover effects. Hopefully this will increase password security.
 * Some code rearrangment.
 
-###Version 1.7 (2/25/2011)
+### Version 1.7 (2/25/2011)
 
 * Added `autoAccept` option which, if true, will automatically accept the preview window content when clicking outside the keyboard popup. 
 * Added `change` callback/event which fires when the input has been changed (key clicked or manually added to the keyboard window).
@@ -379,67 +380,67 @@ $('.ui-keyboard-input').bind('change', function(event, elemnt, keyEvent){
 * Made some functions chainable to allow the following code:
 
     ```javascript
-  // $('#example').getkeyboard() returns keyboard data object, same as $('#example').data('keyboard')
-  var example = $('#example').getkeyboard();
-  example
-   .reveal()                   // opens the virtual keyboard (chainable)
-   .insertText('Hello World'); // instantly enters "Hello World" into the input area 
-  // do something else here
-  // when done you can 
-  example.accept();            // accepts the content & closes the keyboard
-```
+      // $('#example').getkeyboard() returns keyboard data object, same as $('#example').data('keyboard')
+      var example = $('#example').getkeyboard();
+      example
+       .reveal()                   // opens the virtual keyboard (chainable)
+       .insertText('Hello World'); // instantly enters "Hello World" into the input area 
+      // do something else here
+      // when done you can 
+      example.accept();            // accepts the content & closes the keyboard
+    ```
 
 * Added an extension which will simulate typing on the keyboard for tutorials, etc. Please read the documentation for more details.
     * Setup:
 
         ```javascript
-  // all keyboards
-  $('.ui-keyboard-input')
-   .keyboard(options)
-   .typing();
-  // or if targeting a specific keyboard
-  $('#keyboard1')
-   .keyboard(options)
-   .typing();
-```
+        // all keyboards
+        $('.ui-keyboard-input')
+         .keyboard(options)
+         .typing();
+        // or if targeting a specific keyboard
+        $('#keyboard1')
+         .keyboard(options)
+         .typing();
+        ```
 
     * Basic Usage:
 
         ```javascript
-  // get keyboard object, open it, then start typing simulation
-  $('#keyboard-input').getkeyboard()
-   .reveal()
-   .typeIn('Hello World', 700); // types in the text with a 700ms delay between letters. No callback included.
-  // get keyboard object, open it, type in "This is a test" with 700ms delay between types, then the callback function will accept & close the keyboard.
-  var kb = $('#keyboard-input').getkeyboard();
-  kb
-   .reveal()
-   .typeIn('This is a test', 500, function(){ kb.accept(); }); // types in the text with a 500ms delay, then accepts the content when done.
-```
+        // get keyboard object, open it, then start typing simulation
+        $('#keyboard-input').getkeyboard()
+         .reveal()
+         .typeIn('Hello World', 700); // types in the text with a 700ms delay between letters. No callback included.
+        // get keyboard object, open it, type in "This is a test" with 700ms delay between types, then the callback function will accept & close the keyboard.
+        var kb = $('#keyboard-input').getkeyboard();
+        kb
+         .reveal()
+         .typeIn('This is a test', 500, function(){ kb.accept(); }); // types in the text with a 500ms delay, then accepts the content when done.
+      ```
 
 * Added an extension which integrates the keyboard with jQuery UI's autocomplete widget. Please read the documentation for more details.
 
     * Setup:
 
         ```javascript
-  // target a specific keyboard, or use $('.ui-keyboard-input') to target all
-  $('#keyboard1')
-   .keyboard(options)     // keyboard plugin
-   .autocomplete(options) // jQuery UI autocomplete
-   .addAutoComplete();    // keyboard autocomplete extension, there are no options
-```
+        // target a specific keyboard, or use $('.ui-keyboard-input') to target all
+        $('#keyboard1')
+         .keyboard(options)     // keyboard plugin
+         .autocomplete(options) // jQuery UI autocomplete
+         .addAutoComplete();    // keyboard autocomplete extension, there are no options
+      ```
 
-###Version 1.6.2 (2/18/2011)
+### Version 1.6.2 (2/18/2011)
 
 * Prevent keyboard below the accept key from opening (stopped the event propogation) - fixed issue #2.
 
-###Version 1.6.1 (2/13/2011)
+### Version 1.6.1 (2/13/2011)
 
 * Setting `restrictInput` to true now prevents showing invalid keys in the input/textarea while typing.
 * Added `preventPaste`. When true, it prevents pasting content into the input/textarea by either (ctrl-v) or the right-click menu.
 * Fixed issue #1 to prevent potential problems with prototype.
 
-###Version 1.6 (2/11/2011)
+### Version 1.6 (2/11/2011)
 
 * Numerous problems were introduced with the release of jQuery 1.5 and jQuery UI 1.8.9, so the core code no longer uses the jQuery UI widget factory, but still needs jQuery UI. There were no changes to the way this plugin is called or modified with options.
 * Cleaned up code and made some parts more readable.
@@ -468,22 +469,25 @@ $('.ui-keyboard-input').bind('change', function(event, elemnt, keyEvent){
     * Keys defined in the `display` option follow this format "Key Name:Key's Label". The "Key Name" is what is actually shown on the virtual keyboard, while "Key's Label" is added to the key's title attribute. The "Key's Label" can include spaces.
 
         ```javascript
-  display: {
-    'accept' : 'Accept:Accept the Content',
-    'meta1'  : '\u2666:Alternate character set',  // Diamond
-    'meta2'  : '\u2665:Some other character set', // Heart
-  }
-```
+        display: {
+          'accept' : 'Accept:Accept the Content',
+          'meta1'  : '\u2666:Alternate character set',  // Diamond
+          'meta2'  : '\u2665:Some other character set', // Heart
+        }
+      ```
+
     * The key names defined in the `customLayout` cannot include spaces, the script will assume you want a new key. So only in the `customLayout` follow this format "key:Key_Label" - replace all spaces with an underscore. Here is an example (view demo.js for another example - Meta):
 
         ```javascript
-  customLayout: {
-    'default' : [
-      '! @:this_is_an_at_symbol # $ % ^ & *:this_is_an_asterisk ( ) - + {bksp}'
-    ]
-  }
-```
+        customLayout: {
+          'default' : [
+            '! @:this_is_an_at_symbol # $ % ^ & *:this_is_an_asterisk ( ) - + {bksp}'
+          ]
+        }
+      ```
+
     * View demo.js source for more examples.
+
 * Added `dec` to the `display` options for the decimal key (only allows one decimal). It wasn't previously added because the decimal key was just a period; now it can have a label! YAY!
 * Added a+e and o+e ligatures to the combination keys.
 * Replaced Hebrew characters from the Meta Sets Demo - it added characters from right-to-left and mixing them with left-to-right characters would just confuse people too much (as it did to me o.O)
@@ -571,3 +575,5 @@ $('.ui-keyboard-input').bind('change', function(event, elemnt, keyEvent){
 ### Version 1.0 (10/21/2009)
 
 * Initial build by Jeremy Satterfield.
+
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

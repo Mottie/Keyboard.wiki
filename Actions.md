@@ -1,6 +1,6 @@
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
-##Add Action Keys
+## Add Action Keys
 
 * Add a keyaction function (e.g. `$.keyboard.keyaction.test = function(base){};`), or extend the variable to add more than one (e.g. `$.extend( $.keyboard.keyaction, { test : function(base){}, test2 : function(base){} });`)
 * Add a display option name update (optional) into the keyboard initialization options. In the example below, if you don't change the display name, the action key name will be "test"
@@ -29,7 +29,7 @@ $('#junk').keyboard({
 
 * See the [scientific calculator script](https://github.com/Mottie/Keyboard/blob/master/demo/calculator.js) for a lot more examples.
 
-##Modify an Action Key
+## Modify an Action Key
 
 * As described in [this issue](https://github.com/Mottie/Keyboard/issues/7#issuecomment-966476), you could modify the enter key action (both typed and clicked in the virtual keyboard) to submit the form when activated.
 
@@ -44,7 +44,7 @@ $.keyboard.keyaction.enter = function(base){
 };
 ```
 
-##Default Actions
+## Default Actions
 * Any of the following keyaction functions can be modified as desired.
 * I wouldn't recommend modifying the "alt", "shift" or "meta" functions. As they change the visible keyset, but I left it in here to show how to determine which keyset is active or to even switch them.
 
@@ -72,24 +72,46 @@ $.keyboard.keyaction = {
   combo : function(base){
     var c = !base.options.useCombos;
     base.options.useCombos = c;
-    base.$keyboard.find('.ui-keyboard-combo')[(c) ? 'addClass' : 'removeClass'](base.options.actionClass);
+    base.$keyboard.find('.ui-keyboard-combo')[(c) ? 'addClass' : 'removeClass'](base.options.css.buttonAction);
     if (c) { base.checkCombos(); }
     return false;
   },
   dec : function(base){
-    // base.decimal is true when using US "." or false for EU "," format
     base.insertText((base.decimal) ? '.' : ',');
   },
-  enter : function(base) {
-    if (base.el.tagName === 'INPUT') { return; } // ignore enter key in input
-    base.insertText('\r\n');
+  // el is the pressed key (button) object; it is null when the real keyboard enter is pressed
+  enter : function(base, el, e) {
+    var tag = base.el.tagName, o = base.options;
+    // shift-enter in textareas
+    if (e.shiftKey) {
+      if (o.enterNavigation) {
+        // textarea & input - enterMod + shift + enter = accept, then go to prev
+        return base.switchInput(!e[o.enterMod], true); // (goToNext, autoAccept)
+      } else {
+        // textarea & input - shift + enter = accept (no navigation)
+        return base.close(true);
+      }
+    }
+    // input only - enterMod + enter to navigate
+    if (o.enterNavigation && (tag !== 'TEXTAREA' || e[o.enterMod])) {
+      return base.switchInput(!e[o.enterMod], o.autoAccept);
+    }
+    // pressing virtual enter button inside of a textarea - add a carriage return
+    if (tag === 'TEXTAREA' && e.target.parentNode.tagName === 'BUTTON') {
+      base.insertText('\n');
+    }
+  },
+  // caps lock key
+  lock : function(base,el){
+    base.lastKeyset[0] = base.shiftActive = base.capsLock = !base.capsLock;
+    base.showKeySet(el);
   },
   meta : function(base,el){
-    base.metaActive = ($(el).is('.' + base.options.actionClass)) ? false : true;
+    base.metaActive = ($(el).hasClass(base.options.css.buttonAction)) ? false : true;
     base.showKeySet(el);
   },
   shift : function(base,el){
-    base.shiftActive = !base.shiftActive;
+    base.lastKeyset[0] = base.shiftActive = !base.shiftActive;
     base.showKeySet(el);
   },
   sign : function(base){
@@ -101,7 +123,7 @@ $.keyboard.keyaction = {
     base.insertText(' ');
   },
   tab : function(base) {
-    if (base.el.tagName === 'INPUT') { return; } // ignore tab key in input
+    if (base.el.tagName === 'INPUT') { return false; } // ignore tab key in input
     base.insertText('\t');
   }
 };

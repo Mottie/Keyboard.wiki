@@ -1,6 +1,8 @@
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
-##Page Head
+Sections: <a href="#pagehead">Page Head</a> | <a href="#css">CSS</a> | <a href="#html">HTML</a> | <a href="#script">Script</a> | <a href="#extensions">Extensions</a> ( <a href="#autocomplete">Autocomplete</a>, <a href="#typing">Typing</a>, <a href="#mobile">Mobile</a>, <a href="#navigation">Navigation</a> )
+
+## <a name="pagehead">**Page Head**</a>
 
 ```html
 <!-- jQuery & jQueryUI + theme -->
@@ -20,7 +22,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 <script src="js/jquery.keyboard.extension-navigation.js"></script>
 ```
 
-##CSS (from the keyboard.css file)
+## <a name="css">**CSS**</a> (from the keyboard.css file)
 
 ```css
 .ui-keyboard { padding: .3em; position: absolute; left: 0; top: 0; z-index: 16000; }
@@ -46,7 +48,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 /* jQuery Mobile specific definitions & media queries can be found in keyboard.css file, but not included here */
 ```
 
-##HTML
+## <a name="html">**HTML**</a>
 
 ```html
 <!-- placeholder attribute adds a watermark to the input/textarea; if the
@@ -54,7 +56,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 <textarea id="keyboard" placeholder="Enter Text..."></textarea>
 ```
 
-##Script (showing defaults)
+## <a name="script">**Script**</a> (showing defaults)
 
 ```javascript
 $('#keyboard').keyboard({
@@ -174,11 +176,12 @@ $('#keyboard').keyboard({
   // *** Methods ***
   // Callbacks - add code inside any of these callback functions as desired
   initialized : function(e, keyboard, el) {},
+  visible     : function(e, keyboard, el) {},
+  change      : function(e, keyboard, el) {},
+  beforeClose : function(e, keyboard, el, accepted) {},
   accepted    : function(e, keyboard, el) {},
   canceled    : function(e, keyboard, el) {},
   hidden      : function(e, keyboard, el) {},
-  visible     : function(e, keyboard, el) {},
-  beforeClose : function(e, keyboard, el, accepted) {}
 
   switchInput : null, // called instead of base.switchInput
 
@@ -194,9 +197,11 @@ $('#keyboard').keyboard({
 });
 ```
 
-##Extensions - make sure you include the appropriate script in the head (see above)
+## <a name="extensions">**Extensions**</a>
 
-###Autocomplete - integrate with jQuery UI Autocomplete
+Make sure you include the appropriate extension script in the head (see the <a href="#pagehead">page head</a> section above)
+
+### <a name="autocomplete">**Autocomplete**</a> - integrate with jQuery UI Autocomplete
 
 ```javascript
 // target a specific keyboard, or use $('.ui-keyboard-input') to target all
@@ -209,7 +214,7 @@ $('#keyboard1')
   .addAutoComplete();
 ```
 
-###Typing - Simulate typing into the keyboard (tutorials or assist user input)
+### <a name="typing">**Typing**</a> - Simulate typing into the keyboard (tutorials or assist user input)
 
 ```javascript
 // Setup: targeting a specific keyboard, or use $('.ui-keyboard-input') to target all
@@ -229,7 +234,7 @@ kb
   .typeIn('This is a test', 500, function(){ kb.accept(); });
 ```
 
-###Mobile - switch keyboard theme to match jQuery Mobile theme styles
+### <a name="mobile">**Mobile**</a> - switch keyboard theme to match jQuery Mobile theme styles
 
 ```javascript
 // target a specific keyboard, or use $('.ui-keyboard-input') to target all
@@ -265,7 +270,7 @@ $('#keyboard')
   });
 ```
 
-###Navigation - Allows navigating the virtual keyboard using the arrow keys (use F1 to toggle the mode)
+### <a name="navigation">**Navigation**</a> - Allows navigating the virtual keyboard using the arrow keys (use F1 to toggle the mode)
 
 CSS needed to better highlight the action keys (shift, enter, accept, etc)
 
@@ -295,3 +300,5 @@ $('#keyboard')
     focusClass : 'hasFocus' // css class added to the keyboard when toggle mode is on
   });
 ```
+
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

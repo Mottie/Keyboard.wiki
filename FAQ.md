@@ -1,8 +1,8 @@
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
-##Q: Is there an easy way to change the size of the keyboard?
+## **Q: Is there an easy way to change the size of the keyboard?**
 
-###A: Yes! Change the css. In the keyboard.css file look for these lines:
+### A: Yes! Change the css. In the keyboard.css file look for these lines:
 
 ```css
 .ui-keyboard div { font-size: 1.1em; }

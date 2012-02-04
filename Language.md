@@ -1,9 +1,10 @@
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
-### **css** - [Object] Class names used to make the keyboard work with jQuery UI theming.
+## **css** - [Object]
 
-* This variable contains the class names needed to apply a jQuery UI theme to the keyboard.
-* Because of the methods used by the jQuery Mobile theme, it would be best to either clear out all of these class names, or just not load the jQuery UI stylesheet on mobile devices.
+* Class names used for theming.
+* By default, this option contains the class names needed to apply a jQuery UI theme to the keyboard.
+* Because of the methods used by the jQuery Mobile theme, it would be best to either clear out all of these class names, or just not load the jQuery UI stylesheet on mobile devices. Please see the [Mobile extension demo](http://mottie.github.com/Keyboard/mobile.html) source for more details.
 * The default values are as follows:
 
     ```javascript
@@ -23,8 +24,9 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
     },
     ```
 
-### **display** - [Object] Button language / symbol options
+## **display** - [Object]
 
+* Button language / symbol options
 * Change the displayed button text by modifying the value, in the 'key':'value' pair, with the text or symbol you want to use.
 * The value portion can have another colon ":" inside (e.g. `'\u21e5:Tab'`). Anything left of the colon will appear on the virtual keyboard button. Anything to the right will be added to the title and appear while hovering over the button.
 * The default values are shown in the following list. The abbreviated names contain only a symbol so as to fit the layout style as desired:
@@ -49,37 +51,43 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
     * `'t'      : '\u21e5:Tab'` - Alternate tab button - unicode for right arrow to bar (used since only one directional tabs available)
     * `'tab'    : '\u21e5 Tab:Tab'` - Tab button text (Note: \u21b9 is the true tab symbol (left & right arrows) but not used here)
 
-### **alwaysOpen** - [Boolean] Keyboard will always remain visible.
+## **alwaysOpen** - [Boolean]
 
+* Keyboard will always remain visible.
 * When true, the keyboard will automatically open on page load and remain open, even after clicking accept or hitting the escape key.
 * When false, the keyboard will behave as it does normally. It opens when the input/textarea has focus and closes when focus is lost or the escape key, accept or cancel button is pressed.
 * Default is `false`.
 
-### **stayOpen** - [Boolean] Keyboard remains open when input loses focus.
+## **stayOpen** - [Boolean]
 
+* Keyboard remains open when input loses focus.
 * When true, the keyboard will not automatically close when the input loses focus. It will close when another keyboard is opened or if the user presses accept, cancel or escape.
 * If false, the keyboard will automatically close when the input loses focus, or the user presses accept, cancel or escape.
 * Default is `false`.
 
-### **usePreview** - [Boolean] Include a preview input or use the original.
+## **usePreview** - [Boolean]
 
+* Include a preview input or use the original.
 * When true, a preview input (clone of the original input) will be included above the virtual keyboard and the entire keyboard will overlay the original input (if the default position is used).
 * When false, the keyboard will position itself under the original input, if the default positioning is used, so the user is typing directly into the original input.
 * Default is `true`.
 
-### **wheelMessage** - [String] Message to tell users about the hidden feature
+## **wheelMessage** - [String]
 
+* Message to tell users about the hidden feature.
 * This message is only added when a key on the keyboard is hovered over.
 * The text is added to the title attribute of the key, so if you want to have a tooltip attached to it. You will probably need a 'live' tooltip that targets the 'ui-keyboard-button' class.
 * Default message is `'Use mousewheel to see other keys'`.
 
-##Deprecated
+# Deprecated
 
-### **actionClass** - [String] Class name used to make keys a different color
+## **actionClass** - [String]
 
+* Class name used to make keys a different color
 * This variable contains the class that is only added to the Accept and cancel buttons to give them a different color from the normal keys.
 * It was originally set to 'ui-state-highlight' which looks good in some themes, but not others.
 * This class name can also be a custom one that you set up for these keys as well.
 * Default is `'ui-state-active'`.
 * This option has been replaced by `buttonAction` within the `css` option.
 
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

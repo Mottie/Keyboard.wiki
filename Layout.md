@@ -1,17 +1,19 @@
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
-###**layout** - [String] Specify which keyboard layout to use.
+## **layout** - [String]
 
-* 'qwerty' - Standard QWERTY layout (Default).
-* 'international'` - Standard US-international QWERTY layout.
-* 'alpha' - Alphabetical layout.
-* 'dvorak' - Dvorak Simplified layout.
-* 'num' - Numerical (ten-key) layout.
-* 'custom' - Uses a custom layout as defined by the `customLayout` option.
-* Default value is 'qwerty'
+* Specify which keyboard layout to use.
+* `'qwerty'` - Standard QWERTY layout (Default).
+* `'international'` - Standard US-international QWERTY layout.
+* `'alpha'` - Alphabetical layout.
+* `'dvorak'` - Dvorak Simplified layout.
+* `'num'` - Numerical (ten-key) layout.
+* `'custom'` - Uses a custom layout as defined by the `customLayout` option.
+* Default value is `'qwerty'`
 
-###**customLayout** - [Object] Specify a custom layout
+## **customLayout** - [Object]
 
+* Specify a custom layout
 * **This was completely changed in version 1.5.3!**
 * The layout is defined as an object with arrays.
 * The object is set up as a `key : value` pair.
@@ -59,6 +61,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
     * `{combo}` - (optional) Toggle combo (diacritic) key
     * `{dec}` - (optional) Decimal for numeric entry, only allows one decimal point in the window (meant for use in num pad)
     * `{e}`, `{enter}` - (optional) Enter/New Line. {e} is the narrow enter key.
+    * `{lock}` (optional) Adds a cap lock key. The state of this key is not 100% reliable.
     * `{meta1}`, `{meta2}` ... `{meta#}` - meta keys that change the key set (no limit on numbers).
     * `{s}`, `{shift}` - (optional/required) Shift/Capslock. Required to show shifted keysets.
     * `{sign}` - (optional) Change sign of numeric entry (positive or negative)
@@ -117,11 +120,12 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 
     * View demo.js source for more examples.
 
-###**position** [Object] Set keyboard positioning
+## **position** - [Object]
 
-* The portion of the script uses the jQuery UI positioning utility
+* Set keyboard position.
+* The portion of the script uses the jQuery UI positioning utility.
 * Adjust where the keyboard pops up relative to the input area.
-* `of` refers to an object (selector, element or jQuery object) where the keyboard attaches. 
+* `of` refers to an object (selector, element or jQuery object) where the keyboard attaches.
     * The default below is null, but it reverts to the input object. Add a jQuery object (e.g. `$('#keyboard-anchor')`) to attach the keyboard elsewhere. This method works well for a single keyboard target.
     * If there are multiple keyboard targets, `$('.targets')` would not work as the position utility would target the first element in that jQuery object (equivalent to `$('.targets:first')`). So an alternate method was devised where the target object is stored in the element data variable `keyboardPosition`. For example, multiple hidden inputs have a keyboard link:
 
@@ -166,3 +170,5 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Languag
 
 * For more information see the jQuery UI position utility [[documents|http://jqueryui.com/demos/position/]].
 * The default settings are shown above.
+
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

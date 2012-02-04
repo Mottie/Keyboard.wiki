@@ -1,8 +1,8 @@
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
 Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] and on [Snipplr][3].
 
-### **Features** ([Demo][4])
+## **Features** ([Demo][4])
 
 * An on-screen virtual keyboard embedded within the browser window which will popup when a specified entry field is focused.
 * The user can then type and preview their input before Accepting or Canceling.
@@ -32,15 +32,16 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
 * Autocomplete extension will integrate this keyboard plugin with jQuery UI's autocomplete widget.
 * Multiple region specific keyboard layouts included in a separate directory. This is a work in progress and slowly growing.
 
-### **Main Demos**
+## **Main Demos**
 
 * [Main demo](http://mottie.github.com/Keyboard/index.html) - Include demos of almost all of the keyboard features
 * [Basic demo](http://mottie.github.com/Keyboard/basic.html) - Use this as a starter for any project.
 * [Layouts](http://mottie.github.com/Keyboard/layouts.html) - Different language layouts (slowly adding more).
-* [Navigate extension](http://mottie.github.com/Keyboard/navigate.html) - A demo of the navigation extension; press F1 to toggle modes
-* [Calculator](http://mottie.github.com/Keyboard/calculator.html) - My feeble attempt at making a scientific calculator
+* [Navigate extension](http://mottie.github.com/Keyboard/navigate.html) - A demo of the navigation extension; press F1 to toggle modes.
+* [Mobile extension](http://mottie.github.com/Keyboard/mobile.html) - A demo using jQuery mobile and it's themes.
+* [Calculator](http://mottie.github.com/Keyboard/calculator.html) - My feeble attempt at making a scientific calculator.
 
-### **More Demos**
+## **More Demos**
 
 * [Select Text](http://jsfiddle.net/Mottie/Em8sG/625/) - Select all text when keyboard opens
 * [Restricted input](http://jsfiddle.net/Mottie/Em8sG/610/) - A demo with long words, restricted input and no pasting allowed.
@@ -53,14 +54,14 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
 * [Using enterNavigation](http://jsfiddle.net/Mottie/Em8sG/683/) - Use tab or enter to shift to the next input/textarea.
 * [Different sized key](http://jsfiddle.net/Em8sG/774/) - position the key absolutely/relatively inside the keyset, it is possible to add different shaped keys as well, but you'll have to use a background image, and add a hover state.
 
-### **Known Problems**
+## **Known Problems**
 
 * Caps Lock: There is no reliable way to detect the state of the caps lock key. Although the plugin can detect the differences in the characters while actively typing, the shift key on the virtual keyboard may not reliably display this state.
 * Autocomplete: When using the autocomplete extension and the suggestion window is open, pressing the up or down arrow keys too fast will reset the list.
 * IE: In a textarea with multiple (more than three) carriage returns, repositioning the caret near the end of the content will add the following clicked keys at the end.
 * Opera: When pressing the tab key while inside a textarea, all browsers but Opera add the tab to the virtual keyboard input.
 
-### **Licensing**
+## **Licensing**
 
 * Keyboard code & extensions: [MIT License][6]
 * Caret code by C. F., Wong (Cloudgen): [MIT License][6]
