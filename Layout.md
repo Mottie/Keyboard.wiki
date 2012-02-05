@@ -1,6 +1,8 @@
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
-## **layout** - [String]
+Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a> (  <a href="#action">action keys</a> | <a href="#meta">meta Keys</a> | <a href="#spacers">spacers</a> | <a href="#naming">key names</a> ) | <a href="#position">position</a>
+
+## <a name="layout">**layout**</a> - [String]
 
 * Specify which keyboard layout to use.
 * `'qwerty'` - Standard QWERTY layout (Default).
@@ -11,7 +13,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]
 * `'custom'` - Uses a custom layout as defined by the `customLayout` option.
 * Default value is `'qwerty'`
 
-## **customLayout** - [Object]
+## <a name="customLayout">**customLayout**</a> - [Object]
 
 * Specify a custom layout
 * **This was completely changed in version 1.5.3!**
@@ -51,7 +53,8 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]
 
 * In the list below where two special/"Action" keys are shown, both keys have the same action but different appearances.
 * You can define your own key functions by adding the action key name to the `$.keyboard.keyaction` variable.
-* Default special/"Action" keys include:
+
+* <a name="action">Default special/"Action" keys</a> include:
 
     * `{a}`, `{accept}` - (required) Updates element value and closes keyboard.
     * `{alt}`, `{altgr}` - (optional/required) AltGr for International keyboard which switches the key set. Required for alt keysets.
@@ -61,15 +64,15 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]
     * `{combo}` - (optional) Toggle combo (diacritic) key
     * `{dec}` - (optional) Decimal for numeric entry, only allows one decimal point in the window (meant for use in num pad)
     * `{e}`, `{enter}` - (optional) Enter/New Line. {e} is the narrow enter key.
-    * `{lock}` (optional) Adds a cap lock key. The state of this key is not 100% reliable.
-    * `{meta1}`, `{meta2}` ... `{meta#}` - meta keys that change the key set (no limit on numbers).
+    * `{lock}` - (optional) Adds a cap lock key. The state of this key is not 100% reliable.
+    * `{meta1}`, `{meta2}` ... `{meta#}` - (optional/required) meta keys that change the key set (no limit on numbers).
     * `{s}`, `{shift}` - (optional/required) Shift/Capslock. Required to show shifted keysets.
     * `{sign}` - (optional) Change sign of numeric entry (positive or negative)
-    * `{sp:#}` - (optional) Replace # with a numerical value, adds blank space in the keyboard. A value of 1 ~ width of one key (1em).
+    * `{sp:#}` - (optional) Replace # with a numerical value, adds blank space in the keyboard. A value of 1 ~ width of one key (which is actually 2em).
     * `{space}` - (optional) Spacebar
     * `{t}`, `{tab}` - (optional) Tab. {t} is the narrow tab key.
 
-* Meta keys
+* <a name="meta">Meta keys</a>
 
     * These keys are independent of the `{shift}` and `{alt}` keys, but essentially do the same thing - they change the key set.
     * Meta key sets also include `{shift}` and `{alt}` key sets.
@@ -82,20 +85,34 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]
 
         ```javascript
         $('#meta').keyboard({
-          layout: 'custom',
-          display: {
+          layout : 'custom',
+          display : {
             'meta1'  : '\u2666', // Diamond
             'meta2'  : '\u2665'  // Heart
           },
-          customLayout: {
+          customLayout : {
             'default' : [ 'd e f a u l t', '{meta1} {meta2} {accept} {cancel}' ],
-             'meta1'   : [ 'm y m e t a 1', '{meta1} {meta2} {accept} {cancel}' ],
+            'meta1'   : [ 'm y m e t a 1', '{meta1} {meta2} {accept} {cancel}' ],
             'meta2'   : [ 'M Y M E T A 2', '{meta1} {meta2} {accept} {cancel}' ]
           }
         });
         ```
 
-* Key Names:
+* <a name="spacers">Spacers</a> `{sp:#}`:
+
+    * In verisons prior to 1.9.9, a span of zero dimensions with a side margin of #em was added, i.e. `{sp:1}` would add a "margin: 0 1em" which adds 1em to the left and right making it 2em wide.
+    * Because newer versions of Firefox do not seem to render a zero dimension span at all, the plugin now sets the span width.
+    * A `{sp:1}` setting now becomes a span of "2em" width, to keep this consistent with the way this method worked previously.
+    * In case this causes problems, one additional change was made so the space can now be set using pixels: `{sp:20px}` which makes the width 20 pixels.
+    * Additionally, non-western formats are now supported. Using `{sp:1,5}` or `{sp:1,5em}` will set the span to 3em's in width.
+
+        ```javascript
+        // examples supported in version 1.9.9+; showing set widths
+        // 1em     2em    2.2em    2.6em    4em      2.4em      10px
+        '{sp:.5} {sp:1} {sp:1.1} {sp:1,3} {sp:2em} {sp:1,2em} {sp:10px}'
+        ```
+
+* <a name="naming">Key Names</a>:
     * As of version 1.5.4, all keys can be assigned a name (text put into the title attribute).
     * If a tooltip plugin is used on the page, just target '.ui-keyboard-button' and get the tooltip from the title.
     * Keys defined in the `display` option follow this format "Key Name:Key's Label". The "Key Name" is what is actually shown on the virtual keyboard, while "Key's Label" is added to the key's title attribute. The "Key's Label" can include spaces.
@@ -108,7 +125,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]
         }
         ```
 
-    * The key names defined in the `customLayout` cannot include spaces, the script will assume you want a new key. So only in the `customLayout` follow this format "key:Key_Label" - replace all spaces with an underscore. Here is an example (view demo.js for another example - Meta):
+    * The key names defined in the `customLayout` cannot include spaces, the script will assume you want a new key. So only in the `customLayout` follow this format "key:Key_Label" - **replace all spaces with an underscore**. Here is an example:
 
         ```javascript
         customLayout: {
@@ -118,9 +135,9 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]
         }
         ```
 
-    * View demo.js source for more examples.
+    * View demo.js source for more examples; look for it in the Meta demo.
 
-## **position** - [Object]
+## <a name="position">**position**</a> - [Object]
 
 * Set keyboard position.
 * The portion of the script uses the jQuery UI positioning utility.

@@ -2,6 +2,61 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]
 
 ## **Changelog**
 
+### Version 1.9.9 (2/5/2012)
+
+* Fixed an issue with the enter key that was introduced in 1.9.8 - sorry!
+* The way the key spacer `{sp:#}` is added has changed:
+  * Previously, a span of zero dimensions with a side margin of #em was added, i.e. `{sp:1}` would add a "margin: 0 1em" which adds 1em to the left and right.
+  * Now, because Firefox doesn't seem to want to render a zero dimension span at all, I've switched it to settig the span width.
+  * So, `{sp:1}` now becomes a span of "2em" width, to keep this consistent with the way this method worked previously.
+  * If you have issues with this, I made one additional change in that you can now set this space using pixels: `{sp:20px}` which only makes the width 20 pixels.
+  * Additionally, if you can now use a non-western format to set the space: `{sp:1,5}` or `{sp:1,5em}` will now make the span 3em's in width.
+  * This will fix the problem brought up in [issue #48](https://github.com/Mottie/Keyboard/issues/48).
+
+### Version 1.9.8 (2/4/2012)
+
+* Pressing the real keyboard enter key will now use the `$.keyboard.keyaction.enter` function. Discussed in [issue #47](https://github.com/Mottie/Keyboard/issues/47).
+* Updated all demos to use jQuery 1.7+.
+
+### Version 1.9.7 (1/30/2012)
+
+* Fixed a problem with the mouse up event not returning focus to the input, possible fix for [issue #45](https://github.com/Mottie/Keyboard/issues/45).
+* Changed `acceptValid` default value from `true` to `false`.
+* Updated link to jQuery Mobile from 1.0rc1 to 1.0.
+* Added package.json in anticipation of the [jQuery plugin](http://plugins.jquery.com/) site.
+
+### Version 1.9.6 (12/21/2011)
+
+* Added `acceptValid` option
+  * When true, all input is continually checked using the `validate` callback function, if valid, then the accept button is enabled; otherwise it is disabled.
+  * When false, the input is not checked after each input; but the `validate` callback is still called when the input is accepted.
+  * Added a "disabled" class to the css which is applied to the accept button when disabled.
+* Changed the `validate` callback function
+  * It no longer automatically triggers the "canceled" event, you can do that within the callback.
+  * If the input is invalid and the keyboard is closed/canceled, the `validate` callback will no longer abort the close.
+  * Added an `isClosing` variable which is only `true` when the content was accepted. The `isClosing` variable is `false` when the validate callback is called during input.
+
+### Version 1.9.5 (12/20/2011)
+
+* Added a `validate` callback function
+  * This function is called when the keyboard is attempting to close.
+  * If the function returns true, the keyboard will continue on, accept the content and close (if not always open).
+  * If this function returns false, then a "canceled" event will fire and the keyboard will abort the close.
+  * Any other actions can be performed or called from inside of this function. For example, if the value is invalid, you can clear the keyboard input:
+
+    ```javascript
+    $('#keyboard').keyboard({
+      validate: function(keyboard, value){
+        // test value to only allow numbers
+        var test = /\d+/.test(value);
+        // if the value is invalid, clear the input
+        if (!test) { keyboard.$preview.val(''); }
+        // return valid test (true or false)
+        return test;
+      }
+    });
+    ```
+
 ### Version 1.9.4 (12/9/2011)
 
 * Modified to prevent the keyboard from being added multiple times to a single element. Previously, calling the keyboard on an element a second time would add a second keyboard and detach the first one from the plugin.

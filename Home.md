@@ -1,8 +1,8 @@
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
-Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] and on [Snipplr][3].
+Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/2010/01/on-screen-keyboard-widget-using-jquery.html), [jQuery plugins](http://plugins.jquery.com/project/virtual_keyboard) and on [Snipplr](http://snipplr.com/view/21577/virtual-keyboard-widget/).
 
-## **Features** ([Demo][4])
+## **Features** ([Demo](http://mottie.github.com/Keyboard/))
 
 * An on-screen virtual keyboard embedded within the browser window which will popup when a specified entry field is focused.
 * The user can then type and preview their input before Accepting or Canceling.
@@ -63,14 +63,6 @@ Originally posted by Jeremy Satterfield in his [blog][1], [jQuery plugins][2] an
 
 ## **Licensing**
 
-* Keyboard code & extensions: [MIT License][6]
-* Caret code by C. F., Wong (Cloudgen): [MIT License][6]
-* Layout files: Most are under [WTFPL][7], unless the file itself specifies otherwise.
-
-  [1]: http://jsatt.blogspot.com/2010/01/on-screen-keyboard-widget-using-jquery.html
-  [2]: http://plugins.jquery.com/project/virtual_keyboard
-  [3]: http://snipplr.com/view/21577/virtual-keyboard-widget/
-  [4]: http://mottie.github.com/Keyboard/
-  [5]: http://creativecommons.org/licenses/by-sa/3.0/
-  [6]: http://www.opensource.org/licenses/mit-license.php
-  [7]: http://sam.zoy.org/wtfpl/
+* Keyboard code & extensions: [MIT License](http://www.opensource.org/licenses/mit-license.php)
+* Caret code by C. F., Wong (Cloudgen): [MIT License](http://www.opensource.org/licenses/mit-license.php)
+* Layout files: Most are under [WTFPL](http://sam.zoy.org/wtfpl/), unless the file itself specifies otherwise.
