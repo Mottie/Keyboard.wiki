@@ -27,6 +27,48 @@ $('#junk').keyboard({
 });
 ```
 
+*  Here is an example that adds two action keys which add or subtract one from the current value - [demo](http://jsfiddle.net/Em8sG/954/) made in response to [issue #54](https://github.com/Mottie/Keyboard/issues/54). Note the use of jQuery's [extend](http://api.jquery.com/jQuery.extend/) function.
+
+```javascript
+$.extend($.keyboard.keyaction, {
+    plus: function(base){
+        var v = parseFloat(base.$preview.val()) || 0;
+        base.$preview.val(v+1);
+    },
+    minus: function(base){
+        var v = parseFloat(base.$preview.val()) || 0;
+        base.$preview.val(v-1);
+    }
+});
+
+$('#keyboard').keyboard({
+    acceptValid: false,
+    layout: 'custom',
+    display: {
+        'alt'   : '\u2666', // Diamond
+        'plus'  : '+',
+        'minus' : '-'
+    },
+    customLayout: {
+        'default': ['{alt} {accept} {cancel}', '{plus} {minus}'],
+        'alt': ['{alt} {accept} {cancel}', '1 2 3', '4 5 6', '7 8 9', '0 . c']
+    },
+    alwaysOpen: true,
+    visible: function(e, key, el) {
+        key.$preview[0].select();
+    },
+    validate: function(e, key, el) {
+        // Accept only numeric
+        var test = /\d+/.test(key);
+        if (!test) {
+            e.$preview.val('');
+        }
+        return test;
+    }
+
+});
+```
+
 * See the [scientific calculator script](https://github.com/Mottie/Keyboard/blob/master/demo/calculator.js) for a lot more examples.
 
 ## Modify an Action Key
