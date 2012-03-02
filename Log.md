@@ -2,6 +2,27 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]
 
 ## **Changelog**
 
+### Version 1.9.12.1 (3/2/2012)
+
+* Updated jquery.mousewheel.js, as the it was only scrolling in one direction.
+
+### Version 1.9.12 (3/1/2012)
+
+* Fixed an issue with an internal caret positioning flag not being set correctly. This change also fixes [issue #57](https://github.com/Mottie/Keyboard/issues/57).
+
+### Version 1.9.11 (2/23/2012)
+
+* Updated mobile extension
+ * It now works with jQuery Mobile v1.0.1.
+ * The extension no longer uses the mobile buttonMarkup function, it just applies the css class names.
+ * Added a hover button option and theme selector.
+ * I don't think I'll support the Mobile theme selector because it's not a bookmarklet like I thought it would be. But please feel free to point the mobile stylesheet to a custom mobile theme. The extension will support any of the theme letters (A through whatever).
+* Caret position is now saved
+ * This started as a fix for all versions of IE, but now applies to Firefox and Opera. It's not working in Webkit (Chrome &amp; Safari) for some reason.
+ * When clicking in an input, the keyboard will now open with a new preview window showing or with the existing input with the caret in the position where it was clicked in the text.
+ * Hidden inputs will remember the last caret position when revealed.
+ * Fix for the new issue added into [issue #24](https://github.com/Mottie/Keyboard/issues/24).
+
 ### Version 1.9.10 (2/15/2012)
 
 * Fixed an issue with using `jQuery.noConflict()` in older IE. Fix for [issue #55](https://github.com/Mottie/Keyboard/issues/55).
