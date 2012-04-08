@@ -53,6 +53,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Donation Form Demo](http://jsfiddle.net/Mottie/Em8sG/624/) - This demo adds a "next" and "prev" button to allow switching between inputs in a form.
 * [Using enterNavigation](http://jsfiddle.net/Mottie/Em8sG/683/) - Use tab or enter to shift to the next input/textarea.
 * [Different sized key](http://jsfiddle.net/Em8sG/774/) - position the key absolutely/relatively inside the keyset, it is possible to add different shaped keys as well, but you'll have to use a background image, and add a hover state.
+* [Wrap selected text](http://jsfiddle.net/Mottie/Em8sG/1019/) - this demo shows you how to wrap selected input. As if wrapping text with a `<strong>` tag.
 
 ## **Known Problems**
 
