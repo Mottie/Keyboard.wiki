@@ -45,8 +45,8 @@ $('button.open').click(function(){
   var keyboard = $('#keyboard').getkeyboard();
   keyboard
     .reveal()
-    .typeIn('As you wish!', 500, function() {
-      // do something after text is added
+    .typeIn('As you wish!', 500, function(kb) {
+      // do something after text is added (kb = keyboard)
       // kb.accept(); // close keyboard and accept changes
     });
 });
