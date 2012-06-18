@@ -163,6 +163,9 @@ $('#keyboard').keyboard({
   // the keys. And for me, in Firefox, it's around 20.
   repeatRate   : 20,
 
+  // resets the keyboard to the default keyset when visible
+  resetDefault : false,
+
   // Event (namespaced) on the input to reveal the keyboard. To disable it, just set it to ''.
   openOn       : 'focus',
 

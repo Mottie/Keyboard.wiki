@@ -98,6 +98,12 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]
 * This rate is very dependent on the speed of javascript in the particular browser being used. In Firefox, it appears that the upper rate limit is around 20 cps, in that any values above that don't appear to increase the speed of the repeat. I'm sure Chrome will have a much higher rate and older IE will be much lower.
 * The default value is `20` (cps).
 
+## **resetDefault** - [Boolean]
+
+* When `true` the keyboard will reset so that the default keyset is visible when the keyboard opens.
+* Previously, the last keyset the user changes to will reappear.
+* Default value is `false`.
+
 ## **keyBinding** - [String]
 
 * Mouse event used to interact with the key

@@ -29,6 +29,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]
 * `maxLength` - [Boolean/Number] Set a maximum length to the content.
 * `repeatDelay` - [Number] Time in milliseconds to pause before starting key repeat (mouse/touch only).
 * `repeatRate` - [Number] Rate of characters per second to add mouse/touch keys to the input area.
+* `resetDefault` - [Boolean] Resets the visible keyset to the default when the keyboard opens.
 * `keyBinding` - [String] Mouse event used to interact with the key.
 * `useCombos` [Boolean] Allows users to type in key combos to add characters with diacritics.
 * `Combos` [Object] Contains the list of diacritics. Not listed in the options, but you can add more if you wish.
