@@ -2,6 +2,10 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]
 
 ## **Changelog**
 
+### Version 1.9.21 (6/18/2012)
+
+* IE should now behave like other browsers when switching inputs; clicking on another input with a keyboard open will now switch immediately instead of requiring a second click.
+
 ### Version 1.9.20 (6/17/2012)
 
 * Added Latvian layout. Thanks to Ivars via email.
