@@ -43,17 +43,18 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 
 ## **More Demos**
 
-* [Select Text](http://jsfiddle.net/Mottie/Em8sG/625/) - Select all text when keyboard opens
-* [Restricted input](http://jsfiddle.net/Mottie/Em8sG/610/) - A demo with long words, restricted input and no pasting allowed.
-* [Multiple inputs](http://jsfiddle.net/Em8sG/921/) - Stacking keyboards to make it appear there is one keyboard.
-* [Reset keyset](http://jsfiddle.net/Mottie/Em8sG/486/) - Make sure the default keyset is showing when the keyboard opens.
-* [Add class to input when keyboard opens](http://jsfiddle.net/Mottie/Em8sG/616/) - Ohh pretty red input!
-* [Auto close after input](http://jsfiddle.net/Mottie/Em8sG/626/) - Only one state can be entered
-* [Touch key auto-repeat](http://jsfiddle.net/Mottie/Em8sG/629/) - Simulate keydown repeating character with touchstart/mousedown. This is now built into version 1.9+.
+* [Select Text](http://jsfiddle.net/Mottie/Em8sG/1247/) - Select all text when keyboard opens
+* [Capitalizing](http://jsfiddle.net/Mottie/Em8sG/1246/) - Captialize first letter and letters immediately after a '. ' (period + space)
+* [Restricted input](http://jsfiddle.net/Mottie/Em8sG/1248/) - A demo with long words, restricted input and no pasting allowed.
+* [Multiple inputs](http://jsfiddle.net/Mottie/Em8sG/1249/) - Stacking keyboards to make it appear there is one keyboard.
+* [Reset keyset](http://jsfiddle.net/Mottie/Em8sG/1250/) - Make sure the default keyset is showing when the keyboard opens.
+* [Add class to input when keyboard opens](http://jsfiddle.net/Mottie/Em8sG/1251/) - Ohh pretty red input!
+* [Auto close after input](http://jsfiddle.net/Mottie/Em8sG/1252/) - Only one state can be entered
+* [Touch key auto-repeat](http://jsfiddle.net/Mottie/Em8sG/1253/) - Simulate keydown repeating character with touchstart/mousedown. This is now built into version 1.9+.
 * [Donation Form Demo](http://jsfiddle.net/Mottie/Em8sG/624/) - This demo adds a "next" and "prev" button to allow switching between inputs in a form.
-* [Using enterNavigation](http://jsfiddle.net/Mottie/Em8sG/683/) - Use tab or enter to shift to the next input/textarea.
-* [Different sized key](http://jsfiddle.net/Em8sG/774/) - position the key absolutely/relatively inside the keyset, it is possible to add different shaped keys as well, but you'll have to use a background image, and add a hover state.
-* [Wrap selected text](http://jsfiddle.net/Mottie/Em8sG/1019/) - this demo shows you how to wrap selected input. As if wrapping text with a `<strong>` tag.
+* [Using enterNavigation](http://jsfiddle.net/Mottie/Em8sG/1254/) - Use tab or enter to shift to the next input/textarea.
+* [Different sized key](http://jsfiddle.net/Mottie/Em8sG/1255/) - position the key absolutely/relatively inside the keyset, it is possible to add different shaped keys as well, but you'll have to use a background image, and add a hover state.
+* [Wrap selected text](http://jsfiddle.net/Mottie/Em8sG/1256/) - this demo shows you how to wrap selected input. As if wrapping text with a `<strong>` tag.
 
 ## **Known Problems**
 
