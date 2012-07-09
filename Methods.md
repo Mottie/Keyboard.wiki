@@ -182,6 +182,8 @@ Note that if the variable has a `$` in it's name, then it is a jQuery object.
 
 ### States
 
+* `keyboard.isVisible` - `true` when the keyboard is visible; `false` when hidden.
+* `keyboard.isCurrent()` - function returns `true` when the keyboard is the current; Needed to figure out which one has focus when multiple keyboards are open (`alwaysOpen: true`).
 * `keyboard.shiftActive` - `true` when the shift key is active; `false` when not active.
 * `keyboard.altActive` - `true` when the alt key is active; `false` when not active.
 * `keyboard.metaActive` - `false` when the meta key is no active, and contains the meta key name when it is active (e.g. `meta99`)

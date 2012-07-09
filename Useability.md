@@ -43,6 +43,20 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]
 * When true, pressing enter (shift-enter in textarea) on either the real or virtual keyboard will shift focus to the next input with a keyboard attached. I am considering changing this to the next input ( with or without a keyboard attached ).
 * Default is `true`.
 
+## **enterMod** - [String]
+
+* Key pressed to go to the previous input/textarea.
+* Mod key options: 'ctrlKey', 'shiftKey', 'altKey', 'metaKey' (MAC only).
+* For example, if this option is `'altKey'`, "alt-enter" will switch to the previous input/textarea and "shift-alt-enter" will accept &amp; go to previous input/textarea.
+* Default is `'altKey'`
+
+## **stopAtEnd** - [Boolean]
+
+* Toggles wrapping to the first or last element when the default switch input function is used.
+* If true, the next button will stop on the last keyboard input/textarea; prev button stops at first.
+* If false, the next button will wrap to target the first input/textarea; prev will go to the last.
+* Default is `true`
+
 ## **appendLocally** - [Boolean]
 
 * Append the keyboard locally (next to the input), so tabNavigation will work.
@@ -59,13 +73,6 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]
 * When false, the shift key will remain active until the next key is (mouse) clicked on.
 * If true, the shift will stay active until pressed again.
 * Default is `true`.
-
-## **openOn** - [String]
-
-* Event used to open the keyboard.
-* This string contains the event(s) that open the keyboard.
-* To disable this, set this value to an empty string "".
-* Default is `focus`.
 
 ## **preventPaste** - [Boolean]
 
@@ -103,6 +110,13 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]
 * When `true` the keyboard will reset so that the default keyset is visible when the keyboard opens.
 * Previously, the last keyset the user changes to will reappear.
 * Default value is `false`.
+
+## **openOn** - [String]
+
+* Event used to open the keyboard.
+* This string contains the event(s) that open the keyboard.
+* To disable this, set this value to an empty string "".
+* Default is `focus`.
 
 ## **keyBinding** - [String]
 

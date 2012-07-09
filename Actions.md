@@ -5,6 +5,10 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]
 * Add a keyaction function (e.g. `$.keyboard.keyaction.test = function(base){};`), or extend the variable to add more than one (e.g. `$.extend( $.keyboard.keyaction, { test : function(base){}, test2 : function(base){} });`)
 * Add a display option name update (optional) into the keyboard initialization options. In the example below, if you don't change the display name, the action key name will be "test"
 * Add the new action key to your layout by simply wrapping the key name in curly brackets e.g. "{test}"
+* Some action keys can get the button action class applied as follows:
+  * The action class (options.css.buttonAction) is applied and makes the button stand out like the `{accept}`, `{cancel}` & `{enter}` keys.
+  * Add double exclamation point to the custom key name `{custom!!}` or to any built-in action key except: `{accept}`, `{alt}`, `{bksp}`, `{cancel}`, `{combo}`, `{dec}`, `{enter}`, `{meta#}`, `{shift}`, `{sign}`, `{sp:#}`, `{space}` or `{tab}`.
+  * For an example, see ["Custom Action Key"](http://jsfiddle.net/Mottie/MK947/36/) demo.
 
 ```javascript
 // Add a "test" keyaction
@@ -126,21 +130,18 @@ $.keyboard.keyaction = {
     var tag = base.el.tagName, o = base.options;
     // shift-enter in textareas
     if (e.shiftKey) {
-      if (o.enterNavigation) {
-        // textarea & input - enterMod + shift + enter = accept, then go to prev
-        return base.switchInput(!e[o.enterMod], true); // (goToNext, autoAccept)
-      } else {
-        // textarea & input - shift + enter = accept (no navigation)
-        return base.close(true);
-      }
+      // textarea & input - enterMod + shift + enter = accept, then go to prev; base.switchInput(goToNext, autoAccept)
+      // textarea & input - shift + enter = accept (no navigation)
+      return (o.enterNavigation) ? base.switchInput(!e[o.enterMod], true) : base.close(true);
     }
     // input only - enterMod + enter to navigate
     if (o.enterNavigation && (tag !== 'TEXTAREA' || e[o.enterMod])) {
-      return base.switchInput(!e[o.enterMod], o.autoAccept);
+      return base.switchInput(!e[o.enterMod], o.autoAccept ? 'true' : false);
     }
     // pressing virtual enter button inside of a textarea - add a carriage return
-    if (tag === 'TEXTAREA' && e.target.parentNode.tagName === 'BUTTON') {
-      base.insertText('\n');
+    // e.target is span when clicking on text and button at other times
+    if (tag === 'TEXTAREA' && $(e.target).closest('button').length) {
+      base.insertText(' \n'); // IE8 fix (space + \n) - fixes #71 thanks Blookie!
     }
   },
   // caps lock key
@@ -151,6 +152,14 @@ $.keyboard.keyaction = {
   meta : function(base,el){
     base.metaActive = ($(el).hasClass(base.options.css.buttonAction)) ? false : true;
     base.showKeySet(el);
+  },
+  next : function(base) {
+    base.switchInput(true, base.options.autoAccept);
+    return false;
+  },
+  prev : function(base) {
+    base.switchInput(false, base.options.autoAccept);
+    return false;
   },
   shift : function(base,el){
     base.lastKeyset[0] = base.shiftActive = !base.shiftActive;

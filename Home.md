@@ -55,6 +55,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Using enterNavigation](http://jsfiddle.net/Mottie/Em8sG/1254/) - Use tab or enter to shift to the next input/textarea.
 * [Different sized key](http://jsfiddle.net/Mottie/Em8sG/1255/) - position the key absolutely/relatively inside the keyset, it is possible to add different shaped keys as well, but you'll have to use a background image, and add a hover state.
 * [Wrap selected text](http://jsfiddle.net/Mottie/Em8sG/1256/) - this demo shows you how to wrap selected input. As if wrapping text with a `<strong>` tag.
+* [Custom Action Key](http://jsfiddle.net/Mottie/MK947/36/) - Add double exclamation points (`!!`) to the action key name only in the layout to make the key stand out.
 
 ## **Known Problems**
 
