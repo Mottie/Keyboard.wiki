@@ -1,6 +1,6 @@
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
-Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a> (  <a href="#action">action keys</a> | <a href="#meta">meta Keys</a> | <a href="#spacers">spacers</a> | <a href="#naming">key names</a> ) | <a href="#position">position</a>
+Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a> (  <a href="#action">action keys</a> | <a href="#meta">meta Keys</a> | <a href="#spacers">spacers</a> | <a href="#naming">key names</a> ) | <a href="#position">position</a> | <a href="#css">css</a> | <a href="#deprecated">deprecated</a>
 
 ## <a name="layout">**layout**</a> - [String]
 
@@ -189,5 +189,41 @@ Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a
 
 * For more information see the jQuery UI position utility [[documents|http://jqueryui.com/demos/position/]].
 * The default settings are shown above.
+
+## <a name="css">**css**</a> - [Object]
+
+* Class names used for theming.
+* By default, this option contains the class names needed to apply a jQuery UI theme to the keyboard.
+* Because of the methods used by the jQuery Mobile theme, it would be best to either clear out all of these class names, or just not load the jQuery UI stylesheet on mobile devices. Please see the [Mobile extension demo](http://mottie.github.com/Keyboard/mobile.html) source for more details.
+* The default values are as follows:
+
+    ```javascript
+    css : {
+      // input & preview styles
+      input          : 'ui-widget-content ui-corner-all',
+      // keyboard container - this wraps the preview area (if `usePreview` is true) and all keys
+      container      : 'ui-widget-content ui-widget ui-corner-all ui-helper-clearfix',
+      // default keyboard button state, these are applied to all keys, the remaining css options are toggled as needed
+      buttonDefault  : 'ui-state-default ui-corner-all',
+      // hovered button
+      buttonHover    : 'ui-state-hover',
+      // Action keys (e.g. Accept, Cancel, Tab, etc); this replaces the "actionClass" option
+      buttonAction   : 'ui-state-active',
+      // used when disabling the decimal button {dec} when a decimal exists in the input area
+      buttonDisabled : 'ui-state-disabled'
+    },
+    ```
+
+# **<a name="deprecated">Deprecated</a>**
+
+## **actionClass** - [String]
+
+* Class name used to make keys a different color
+* This variable contains the class that is only added to the Accept and cancel buttons to give them a different color from the normal keys.
+* It was originally set to 'ui-state-highlight' which looks good in some themes, but not others.
+* This class name can also be a custom one that you set up for these keys as well.
+* Default is `'ui-state-active'`.
+* This option has been replaced by `buttonAction` within the `css` option.
+
 
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

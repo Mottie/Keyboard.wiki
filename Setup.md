@@ -83,25 +83,27 @@ $('#keyboard').keyboard({
 
   // *** change keyboard language & look ***
   display : {
-    'a'      : '\u2714:Accept',      // check mark - same action as accept
-    'accept' : 'Accept:Accept',
+    'a'      : '\u2714:Accept (Shift-Enter)', // check mark - same action as accept
+    'accept' : 'Accept:Accept (Shift-Enter)',
     'alt'    : 'AltGr:Alternate Graphemes',
-    'b'      : '\u2190:Backspace',   // Left arrow (same as &larr;)
+    'b'      : '\u2190:Backspace',    // Left arrow (same as &larr;)
     'bksp'   : 'Bksp:Backspace',
-    'c'      : '\u2716:Cancel',      // big X, close - same action as cancel
-    'cancel' : 'Cancel:Cancel',
-    'clear'  : 'C:Clear',            // clear num pad
+    'c'      : '\u2716:Cancel (Esc)', // big X, close - same action as cancel
+    'cancel' : 'Cancel:Cancel (Esc)',
+    'clear'  : 'C:Clear',             // clear num pad
     'combo'  : '\u00f6:Toggle Combo Keys',
-    'dec'    : '.:Decimal',          // decimal point for num pad - if used, only one decimal point is allowed
-    'e'      : '\u21b5:Enter',       // down, then left arrow - enter symbol
+    'dec'    : '.:Decimal',           // decimal point for num pad (optional), change '.' to ',' for European format
+    'e'      : '\u21b5:Enter',        // down, then left arrow - enter symbol
     'enter'  : 'Enter:Enter',
     'lock'   : '\u21ea Lock:Caps Lock', // caps lock
-    's'      : '\u21e7:Shift',       // thick hollow up arrow
+    'next'   : 'Next',
+    'prev'   : 'Prev',
+    's'      : '\u21e7:Shift',        // thick hollow up arrow
     'shift'  : 'Shift:Shift',
-    'sign'   : '\u00b1:Change Sign', // +/- sign for num pad
-    'space'  : 'Space:Space',
-    't'      : '\u21e5:Tab',         // right arrow to bar (one directional tabs)
-    'tab'    : '\u21e5 Tab:Tab'      // \u21b9 is the true tab symbol (left & right arrows)
+    'sign'   : '\u00b1:Change Sign',  // +/- sign for num pad
+    'space'  : '&nbsp;:Space',
+    't'      : '\u21e5:Tab',          // right arrow to bar (used since this virtual keyboard works with one directional tabs)
+    'tab'    : '\u21e5 Tab:Tab'       // \u21b9 is the true tab symbol (left & right arrows)
   },
 
   // Message added to the key title while hovering, if the mousewheel plugin exists
@@ -137,6 +139,10 @@ $('#keyboard').keyboard({
   enterNavigation : true,
   // mod key options: 'ctrlKey', 'shiftKey', 'altKey', 'metaKey' (MAC only)
   enterMod : 'altKey', // alt-enter to go to previous; shift-alt-enter to accept & go to previous
+
+  // if true, the next button will stop on the last keyboard input/textarea; prev button stops at first
+  // if false, the next button will wrap to target the first input/textarea; prev will go to the last
+  stopAtEnd : true,
 
   // Set this to append the keyboard immediately after the input/textarea it is attached to.
   // This option works best when the input container doesn't have a set width and when the

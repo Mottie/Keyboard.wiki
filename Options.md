@@ -1,22 +1,22 @@
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
-## [[Layout]]
+## [[Layout & Look|Layout]]
 
 * `layout` - [String] Specify which keyboard layout to use.
 * `customLayout` - [Array] Specify a custom layout.
 * `position` [Object] Set keyboard positioning.
-
-## [[Language & Look|Language]]
-
 * `css` - [Object] Class names used to make the keyboard work with jQuery UI theming.
+
+## [[Language]]
+
 * `display` - [Object] Button language / symbol options.
-* `alwaysOpen` - [Boolean] Keyboard will always remain visible.
-* `stayOpen` - [Boolean] Keyboard remains open when input loses focus.
-* `usePreview` - [Boolean] Include a preview input or use the original.
 * `wheelMessage` - [String] Message to tell users about the hidden feature.
 
 ## [[Useability]]
 
+* `alwaysOpen` - [Boolean] Keyboard will always remain visible.
+* `stayOpen` - [Boolean] Keyboard remains open when input loses focus.
+* `usePreview` - [Boolean] Include a preview input or use the original.
 * `autoAccept` - [Boolean] Auto-accept content when clicking outside the keyboard (popup will close)
 * `lockInput` - [Boolean] Allow access to the preview window from outside the virtual keyboard.
 * `restrictInput` - [Boolean] Prevents keys not in the displayed keyboard from being typed in the input area.
@@ -35,7 +35,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]
 * `openOn` - [String] Event used to open the keyboard.
 * `keyBinding` - [String] Mouse event used to interact with the key.
 * `useCombos` [Boolean] Allows users to type in key combos to add characters with diacritics.
-* `Combos` [Object] Contains the list of diacritics. Not listed in the options, but you can add more if you wish.
+* `combos` [Object] Contains the list of diacritics. Not listed in the options, but you can add more if you wish.
 
 ## Deprecated
 

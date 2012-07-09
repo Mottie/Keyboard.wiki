@@ -19,7 +19,7 @@ The examples below use the following button HTML
 
 Open the keyboard by clicking on a button:
 
-```javascpript
+```javascript
 $('button.open').click(function(){
   $('#keyboard').getkeyboard().reveal();
 });
@@ -27,7 +27,7 @@ $('button.open').click(function(){
 
 ## Open keyboard, then immediately add content
 
-```javascpript
+```javascript
 $('button.open').click(function(){
   var keyboard = $('#keyboard').getkeyboard();
   keyboard
@@ -40,7 +40,7 @@ $('button.open').click(function(){
 
 This needs the typing extension loaded and initialized - see the [[Setup]] page for more details.
 
-```javascpript
+```javascript
 $('button.open').click(function(){
   var keyboard = $('#keyboard').getkeyboard();
   keyboard
