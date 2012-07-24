@@ -125,6 +125,15 @@ $('#keyboard').keyboard({
     return test;
   }
 });
+
+// modify accept keyaction to alert when content has been accepted
+$.extend($.keyboard.keyaction, {
+    accept: function(base) {
+        if (base.accept()) {
+            alert('Accepted!');
+        }
+    }
+});
 ```
 
 This example shows how to add a signal/notification that the input is invalid
