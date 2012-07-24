@@ -21,6 +21,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]
 * `lockInput` - [Boolean] Allow access to the preview window from outside the virtual keyboard.
 * `restrictInput` - [Boolean] Prevents keys not in the displayed keyboard from being typed in the input area.
 * `acceptValid` - [Boolean] Check input against validate function; toggles the accept button (disabled if invalid).
+* `cancelClose` - [Boolean] if acceptValid is true & the validate function returns false, this option will cancel the close by the accept button
 * `tabNavigation` - [Boolean] Allow using the tab key to navigate between other inputs on the page.
 * `enterNavigation` - [Boolean] Press enter (shift-enter in textarea) to go to the next input field.
 * `enterMod` - [String] Key pressed to go to the previous input/textarea.

@@ -100,14 +100,14 @@ This function is unlike the other callbacks in that it is only a callback - ther
 * During user input
   * But only if the `acceptValid` option is true.
   * It will validate the content while the user is typing.
-  * If the function returns `true` because the content is valid, the accept button on the keyboard will be enabled.
-  * If the function returns `false` because the content is invalid the accept button will be disabled.
+  * If the function returns `true` because the content is valid, the accept button will have the class of "ui-keyboard-valid-input".
+  * If the function returns `false` because the content is invalid the accept button will have the class of "ui-keyboard-invalid-input".
   * When adding your own validate function, make sure to use the `isClosing` variable to determine if the check is during active input or before keyboard closing. See the example below.
 
 * Before the `beforeClose` event to check the validity of the content and abort or continue the keyboard closing.
   * The validity function is always run at this point, even if the `acceptValid` option is `false`.
   * If the function returns true, the keyboard will continue on, accept the content and close (if not always open).
-  * If this function returns false and the keyboard will abort the close.
+  * If this function returns false and the keyboard will abort the close, but only if the `cancelClose` option is `true`.
 
 * This function is set by default to `function(keyboard, value, isClosing){ return true; }`.
 * Any other actions can be performed or called from inside of this function. For example, if the value is invalid, and you wish to then clear the keyboard input, do the following:
@@ -115,10 +115,12 @@ This function is unlike the other callbacks in that it is only a callback - ther
 ```javascript
 $('#keyboard').keyboard({
   validate: function(keyboard, value, isClosing){
-    // test value to only allow numbers
-    var test = /\d+/.test(value);
-    // if the value is invalid, clear the input
-    if (!test) { keyboard.$preview.val(''); }
+    // test value for an email address
+    var test = /^\s*[\w\-\+_]+(\.[\w\-\+_]+)*\@[\w\-\+_]+\.[\w\-\+_]+(\.[\w\-\+_]+)*\s*$/.test(value);
+    // if the value is invalid, alert the user
+    if (!test && isClosing) {
+        alert('please enter a valid email address');
+    }
     // return valid test (true or false)
     return test;
   }

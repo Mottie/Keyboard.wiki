@@ -59,6 +59,12 @@ Options:
   * If the input is not valid, the accept button is disabled.
 * When false, the input will not be checked until the input is accepted.
 
+## <a name="cancelclose">**cancelClose**</a> - [Boolean]
+
+* This option only works with <a href="#wiki-acceptvalid">`acceptValid`</a> is `true` and the <a href="Methods#wiki-validate">`validate`</a> function returns `false`.
+* If `true`, this option will cancel the keyboard close initiated by the accept button. The keyboard can still be closed by pressing escape or the cancel button.
+* If `false`, the validate function will ignore the user input, restore the input's previous value, and close the keyboard.
+
 ## <a name="tabnavigation">**tabNavigation**</a> - [Boolean]
 
 * Allows using the tab key to navigate to the next input/textarea.
