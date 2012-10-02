@@ -8,7 +8,7 @@ A normal keyboard and a keyboard for email input fields based on the one from th
 
 	display: {
 		'bksp': '←',
-		'accept': 'Klaar',
+		'accept': 'return',
 		'meta1': 'ABC',
 		'meta2': '⇑',
 		'meta3': '⇑',
@@ -23,78 +23,78 @@ A normal keyboard and a keyboard for email input fields based on the one from th
 		normal: {
 			'default': [
 				'q w e r t y u i o p {bksp}',
-				'a s d f g h j k l',
+				'a s d f g h j k l {accept}',
 				'{meta3} z x c v b n m , .',
-				'{meta4} {space} {accept}'
+				'{meta4} {space}'
 			],
 			'meta1': [
 				'q w e r t y u i o p {bksp}',
-				'a s d f g h j k l',
+				'a s d f g h j k l {accept}',
 				'{meta3} z x c v b n m , .',
-				'{meta4} {space} {accept}'
+				'{meta4} {space}'
 			],
 			'meta2': [
 				'q w e r t y u i o p {bksp}',
-				'a s d f g h j k l',
+				'a s d f g h j k l {accept}',
 				'{meta3} z x c v b n m , .',
-				'{meta4} {space} {accept}'
+				'{meta4} {space}'
 			],
 			'meta3': [
 				'Q W E R T Y U I O P {bksp}',
-				'A S D F G H J K L',
+				'A S D F G H J K L {accept}',
 				'{meta2} Z X C V B N M ! ?',
-				'{meta4} {space} {accept}'
+				'{meta4} {space}'
 			],
 			'meta4': [
 				'1 2 3 4 5 6 7 8 9 0 {bksp}',
-				'- / : ; ( ) € & @',
+				'- / : ; ( ) € & @ {accept}',
 				'{meta5} . , ? ! \' "',
-				'{meta1} {space} {accept}'
+				'{meta1} {space}'
 			],
 			'meta5': [
 				'[ ] { } # % ^ * + = {bksp}',
-				'_ \\ | ~ < > $ £ ¥',
+				'_ \\ | ~ < > $ £ ¥ {accept}',
 				'{meta4} . , ? ! \' "',
-				'{meta1} {space} {accept}'
+				'{meta1} {space}'
 			]
 		},
 
 		email: {
 			'default': [
 				'q w e r t y u i o p {bksp}',
-				'a s d f g h j k l',
+				'a s d f g h j k l {accept}',
 				'{meta3} z x c v b n m @ .',
-				'{meta4} {space} _ - {accept}'
+				'{meta4} {space} _ -'
 			],
 			'meta1': [
 				'q w e r t y u i o p {bksp}',
-				'a s d f g h j k l',
+				'a s d f g h j k l {accept}',
 				'{meta3} z x c v b n m @ .',
-				'{meta4} {space} _ - {accept}'
+				'{meta4} {space} _ -'
 			],
 			'meta2': [
 				'q w e r t y u i o p {bksp}',
-				'a s d f g h j k l',
+				'a s d f g h j k l {accept}',
 				'{meta3} z x c v b n m @ .',
-				'{meta4} {space} _ - {accept}'
+				'{meta4} {space} _ -'
 			],
 			'meta3': [
 				'Q W E R T Y U I O P {bksp}',
-				'A S D F G H J K L',
+				'A S D F G H J K L {accept}',
 				'{meta2} Z X C V B N M @ .',
-				'{meta4} {space} _ - {accept}'
+				'{meta4} {space} _ -'
 			],
 			'meta4': [
 				'1 2 3 4 5 6 7 8 9 0 {bksp}',
-				'` | { } % ^ * / \'',
+				'` | { } % ^ * / \' {accept}',
 				'{meta5} $ & ~ # = + .',
-				'{meta1} {space} ! ? {accept}'
+				'{meta1} {space} ! ?'
 			],
 			'meta5': [
 				'[ ] { } ‹ › ^ * " , {bksp}',
-				'\\ | / < > $ £ ¥ •',
+				'\\ | / < > $ £ ¥ • {accept}',
 				'{meta4} € & ~ # = + .',
-				'{meta1} {space} ! ? {accept}'
+				'{meta1} {space} ! ?'
 			]
 		}
 
