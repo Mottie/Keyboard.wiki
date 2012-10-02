@@ -1,4 +1,22 @@
-Use these layouts for an iPad style keyboard. See the [[Layout]] page how to implement this.
+Here are some custom layout examples. See the CustomLayout section on the [[Layout]] page on how to implement this.
+
+Sections: <a href="#iPadStyle">iPad style</a>
+
+## <a name="iPadStyle">**iPad style**</a>
+
+A normal keyboard and a keyboard for email input fields based on the one from the iPad.
+
+	display: {
+		'bksp': '←',
+		'accept': 'Klaar',
+		'meta1': 'ABC',
+		'meta2': '⇑',
+		'meta3': '⇑',
+		'meta4': '.?123',
+		'meta5': '#+='
+	},
+
+	layout: 'custom',
 
 	customLayout: {
 
