@@ -1,4 +1,4 @@
-Use these layouts for an iPad style keyboard:
+Use these layouts for an iPad style keyboard. See the [[Layout]] page how to implement this.
 
 	customLayout: {
 
