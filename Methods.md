@@ -1,6 +1,6 @@
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
-Sections: <a href="#callbacks">Event Callbacks</a> | <a href="#switchinput">switchInput</a> | <a href="#validate">validate</a> | <a href="#variables">Callback Variables</a> | <a href="#functions">Callback Functions</a>
+Sections: <a href="#callbacks">Event Callbacks</a> | <a href="#switchinput">switchInput</a> | <a href="#validate">validate</a> | <a href="#variables">Callback Variables</a> | <a href="#wiki-functions">Callback Functions</a>
 
 ## <a name="callbacks">**visible**, **hidden**, **change**, **beforeClose**, **canceled** or **accepted** callbacks</a> - [Function]
 
@@ -172,7 +172,7 @@ $('#keyboard').keyboard({
 });
 ```
 
-## <a href="variables">**Callback Variables**</a>
+## <a name="variables">**Callback Variables**</a>
 
 This is a list of variables and functions available during any of the above callback functions
 Note that if the variable has a `$` in it's name, then it is a jQuery object.
@@ -200,7 +200,7 @@ Note that if the variable has a `$` in it's name, then it is a jQuery object.
 * `keyboard.metaActive` - `false` when the meta key is no active, and contains the meta key name when it is active (e.g. `meta99`)
 * `keyboard.capsLock` - `true` when the caps lock key is active; `false` when not active. Please note that this particular value is not 100% reliable as it isn't possible to detect the actual state of this key.
 
-## <a href="functions">**Callback Functions**</a>
+## <a name="functions">**Callback Functions**</a>
 
 Most of these functions are NOT chainable, except for the reveal function (i.e. `keyboard.insertText('hello').close()` will NOT work). See the [[Setup]] page for more examples on how to use the typing extension.
 
@@ -229,7 +229,7 @@ Most of these functions are NOT chainable, except for the reveal function (i.e. 
 ### checkCombos
 
 * Use `keyboard.checkCombos()`
-* This function will check the current keyboard contents for letter combinations and convert them (e.g. ~ + o becomes õ).
+* This function will check the current keyboard contents for letter combinations and convert them (e.g. ~ + o becomes ï¿½).
 
 ### checkMaxLength
 
