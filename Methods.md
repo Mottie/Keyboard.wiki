@@ -276,6 +276,6 @@ Most of these functions are NOT chainable, except for the reveal function (i.e. 
 
    ```javascript
     keyboard=$('#keyboard').keyboard().getkeyboard();
-    keyboard.destroy()
+    keyboard.destroy();
     ```
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
