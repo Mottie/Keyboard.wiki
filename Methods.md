@@ -273,4 +273,9 @@ Most of these functions are NOT chainable, except for the reveal function (i.e. 
 * This function completely removes the keyboard and events from the input.
 * This function is needed if you plan to change the keyboard layout when using the same input. See the [layout demo](http://mottie.github.com/Keyboard/layouts.html).
 
+
+   ```javascript
+    keyboard=$('#keyboard').keyboard().getkeyboard();
+    keyboard.destroy()
+    ```
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
