@@ -12,7 +12,7 @@ Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]
 * `display` - [Object] Button language / symbol options.
 * `wheelMessage` - [String] Message to tell users about the hidden feature.
 
-## [[Useability]]
+## [[Usability]]
 
 * `alwaysOpen` - [Boolean] Keyboard will always remain visible.
 * `stayOpen` - [Boolean] Keyboard remains open when input loses focus.
