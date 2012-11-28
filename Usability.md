@@ -1,0 +1,228 @@
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
+
+Options:
+<a href="#alwaysopen">alwaysOpen</a> | <a href="#stayopen">stayOpen</a> | <a href="#usepreview">usePreview</a> | 
+<a href="#autoaccept">autoAccept</a> | <a href="#lockinput">lockInput</a> | <a href="#restrictinput">restrictInput</a> | 
+<a href="#acceptvalid">acceptValid</a> | <a href="#tabnavigation">tabNavigation</a> | <a href="#enternavigation">enterNavigation</a> | 
+<a href="#entermod">enterMod</a> | <a href="#stopatend">stopAtEnd</a> | <a href="#appendlocally">appendLocally</a> | 
+<a href="#stickyshift">stickyShift</a> | <a href="#preventpaste">preventPaste</a> | <a href="#maxlength">maxLength</a> | 
+<a href="#repeatdelay">repeatDelay</a> | <a href="#repeatrate">repeatRate</a> | <a href="#resetdefault">resetDefault</a> | 
+<a href="#openon">openOn</a> | <a href="#keybinding">keyBinding</a> | <a href="#usecombos">useCombos</a> | <a href="#combos">combos</a>
+
+## <a name="alwaysopen">**alwaysOpen**</a> - [Boolean]
+
+* Keyboard will always remain visible.
+* When true, the keyboard will automatically open on page load and remain open, even after clicking accept or hitting the escape key.
+* When false, the keyboard will behave as it does normally. It opens when the input/textarea has focus and closes when focus is lost or the escape key, accept or cancel button is pressed.
+* Default is `false`.
+
+## <a name="stayopen">**stayOpen**</a> - [Boolean]
+
+* Keyboard remains open when input loses focus.
+* When true, the keyboard will not automatically close when the input loses focus. It will close when another keyboard is opened or if the user presses accept, cancel or escape.
+* If false, the keyboard will automatically close when the input loses focus, or the user presses accept, cancel or escape.
+* Default is `false`.
+
+## <a name="usepreview">**usePreview**</a> - [Boolean]
+
+* Include a preview input or use the original.
+* When true, a preview input (clone of the original input) will be included above the virtual keyboard and the entire keyboard will overlay the original input (if the default position is used).
+* When false, the keyboard will position itself under the original input, if the default positioning is used, so the user is typing directly into the original input.
+* Default is `true`.
+
+## <a name="autoaccept">**autoAccept**</a> - [Boolean]
+
+* Auto-accept content when clicking outside the keyboard (popup will close).
+* When set to false, clicking outside the keyboard will close and ignore the content in the preview window.
+* If true, clicking outside the keyboard or pressing escape will close the keyboard and accept the content from the preview window.
+* Default is `false`.
+
+## <a name="lockinput">**lockInput**</a> - [Boolean]
+
+* Allow access to the preview window from outside the virtual keyboard.
+* When set to false, the user can type and edit in the preview window.
+* If true, the user will only be able to add characters to the preview window using the virtual keyboard.
+* Default is `false`.
+
+## <a name="restrictinput">**restrictInput**</a> - [Boolean]
+
+* Prevents keys not in the displayed keyboard from being typed in the input area.
+* When set to false, the user can click inside the input area and type or paste in any text.
+* If true, when the user types or pastes in any keys not found in the virtual keyboard, those characters will be removed.
+* Default is `false`.
+
+## <a name="acceptvalid">**acceptValid**</a> - [Boolean]
+
+* Continually check input against the validate function.
+* When true, the current input will be checked using the validate function after each input
+  * If the input is valid, the accept button will be clickable.
+  * If the input is not valid, the accept button is disabled.
+* When false, the input will not be checked until the input is accepted.
+
+## <a name="cancelclose">**cancelClose**</a> - [Boolean]
+
+* This option only works with <a href="#wiki-acceptvalid">`acceptValid`</a> is `true` and the <a href="Methods#wiki-validate">`validate`</a> function returns `false`.
+* If `true`, this option will cancel the keyboard close initiated by the accept button. The keyboard can still be closed by pressing escape or the cancel button.
+* If `false`, the validate function will ignore the user input, restore the input's previous value, and close the keyboard.
+
+## <a name="tabnavigation">**tabNavigation**</a> - [Boolean]
+
+* Allows using the tab key to navigate to the next input/textarea.
+* When false, tab keys inside of an input will be ignored and the tab key inside of a textarea will add a tab to that area.
+* When true, using the tab key inside of an input will shift focus from the current input to the next input/textarea. Or previous input/textarea if you use Shift-Tab. The tab inside of a textarea should still add a tab inside of the area.
+* Default is `false`.
+
+## <a name="enternavigation">**enterNavigation**</a> - [Boolean]
+
+* Press enter (shift-enter in textarea) to go to the next input field.
+* When false, pressing enter do nothing in an input and shift to the next line in a textarea.
+* When true, pressing enter (shift-enter in textarea) on either the real or virtual keyboard will shift focus to the next input with a keyboard attached. I am considering changing this to the next input ( with or without a keyboard attached ).
+* Default is `true`.
+
+## <a name="entermod">**enterMod**</a> - [String]
+
+* Key pressed to go to the previous input/textarea.
+* Mod key options: 'ctrlKey', 'shiftKey', 'altKey', 'metaKey' (MAC only).
+* For example, if this option is `'altKey'`, "alt-enter" will switch to the previous input/textarea and "shift-alt-enter" will accept &amp; go to previous input/textarea.
+* Default is `'altKey'`
+
+## <a name="stopatend">**stopAtEnd**</a> - [Boolean]
+
+* Toggles wrapping to the first or last element when the default switch input function is used.
+* If true, the next button will stop on the last keyboard input/textarea; prev button stops at first.
+* If false, the next button will wrap to target the first input/textarea; prev will go to the last.
+* Default is `true`
+
+## <a name="appendlocally">**appendLocally**</a> - [Boolean]
+
+* Append the keyboard locally (next to the input), so tabNavigation will work.
+* When false, the virtual keyboard is appended to the body of the page. This allows it to be free of any constraints placed on the input.
+* When true, the virtual keyboard is added after the input it is applied to. This has the following consequences:
+  * An advantage of this would be that the virtual keyboard's preview input is kept in line with the input it is attached to, so setting `tabNavigation` to true, allows you to press tab and get to the next input/textarea. If the keyboard was appended to the body of the page, pressing tab would move the focus up to the browser location window.
+  * Another advantage would be that the styling of a keyboard attached locally could be changed, using css, to appear different from other keyboards. This doesn't work so well if you want to use completely different jQuery UI themes, but you can target the virtual keyboard uniquely using css.
+  * A disadvantage of this setting would be that any layout restrictions applied to the original input's container would be applied to the virtual keyboard. For example, the index.html demo page has each example wrapped in a div with a width of 262 pixels. The keyboard that is appended locally will also have it's width limited to this value and as Mr. Horse would say, "No sir, I don't like it".
+* Default is `false`.
+
+## <a name="stickyshift">**stickyShift**</a> - [Boolean]
+
+* Shift key stays active until it is clicked again.
+* When false, the shift key will remain active until the next key is (mouse) clicked on.
+* If true, the shift will stay active until pressed again.
+* Default is `true`.
+
+## <a name="preventpaste">**preventPaste**</a> - [Boolean]
+
+* Prevents pasting content into the input/textarea by either (ctrl-v) or the right-click menu
+* When set to false, the user can paste content into the input/textarea. 
+* If true, then the user can not right click or open the context menu on the input/textarea, nor can they type in Ctrl-V to paste content into the area.
+* Default is `false`.
+
+## <a name="maxlength">**maxLength**</a> - [Boolean/Number]
+
+* Set a maximum length to the content
+* When set to false, there is no maximum length to the input.
+* If `maxLength` is a number, then the content is limited to that length.
+* Default is `false`.
+
+## <a name="repeatdelay">**repeatDelay**</a> - [Number]
+
+* Time to pause before starting key repeat.
+* The value is the time in milliseconds to pause before starting a key repeat.
+* This repeat was added to the virtual keyboard to emulate a real keyboard key repeat. When clicking down or touching (touch devices) a virtual keyboard button the key will repeat.
+* Without this ability, each click or touch on the virtual keyboard would only add one character to the input.
+* The default value is `500` (milliseconds).
+
+## <a name="repeatrate">**repeatRate**</a> - [Number]
+
+* Rate (characters per second) at which to repeat keys.
+* Setting this value to `0` (zero) will disable the key repeat that occurs only while clicking on a virtual keyboard key.
+* This value, represented as characters per second (cps), is the rate at which characters are added to the input area while holding down a virtual keyboard button.
+* The repeated keys starts after the initial `repeatDelay`.
+* This rate is very dependent on the speed of javascript in the particular browser being used. In Firefox, it appears that the upper rate limit is around 20 cps, in that any values above that don't appear to increase the speed of the repeat. I'm sure Chrome will have a much higher rate and older IE will be much lower.
+* The default value is `20` (cps).
+
+## <a name="resetdefault">**resetDefault**</a> - [Boolean]
+
+* When `true` the keyboard will reset so that the default keyset is visible when the keyboard opens.
+* Previously, the last keyset the user changes to will reappear.
+* Default value is `false`.
+
+## <a name="openon">**openOn**</a> - [String]
+
+* Event used to open the keyboard.
+* This string contains the event(s) that open the keyboard.
+* To disable this, set this value to an empty string "".
+* Default is `focus`.
+
+## <a name="keybinding">**keyBinding**</a> - [String]
+
+* Mouse event used to interact with the key
+* This is the event type that the script binds to the key.
+* Possible options include 'mouseup', 'mousedown' and 'click'. Using an event like 'mouseenter' may get a little messy.
+* Default is `'mousedown'`.
+
+## <a name="usecombos">**useCombos**</a> [Boolean]
+
+* Allows users to type in key combos to add characters with diacritics
+* If true, the script will automatically convert key combinations into diacritics characters.
+* If false, the script will ignore the triggering key combinations.
+* This is an automatic feature on international keyboards ([dead keys][6]), so the script is only emulating the same function.
+
+## <a name="combos">**combos**</a> [Object]
+
+* Not listed in the above options, but you can add more if you wish
+* The full set of combinations are not intended to be changed so they were not listed in the options above.
+* But you can add more key combinations as desired by using this format (try it in any of the demos, except the Custom: Hex - we don't want have ligatures there).
+
+    ```javascript
+    combos : {
+      'a' : { e: '\u00e6' },
+      'A' : { E: '\u00c6' }
+    }
+    ```
+
+* In the default settings the root key is a diacritic ( \`, ', ", ^, ~ ) and the script is only setup to accept these. And also the 'a' so the example above will work if you try it.
+* To use different diacritics the regex in the `$.keyboard.comboRegex` variable will need to be modified. If you don't know how to do this, then please add an issue and we will look into adding it.
+* Note that even though these special characters are included in this plugin they may not be visible in all browsers. They may need to be set to the proper encoding (e.g. UTF-8, ISO-8859, etc).
+* Here is an example on now to change `<3` into a heart.
+    * There are two ways to modify the regex:
+        * You can change $.keyboard.comboRegex BEFORE initializing the keyboard because it stores the current regex. All subsequent keyboards will be effected by this change.
+
+            ```javascript
+            // "<" added to the beginning of the default regex
+            $.keyboard.comboRegex = /([<`\'~\^\"ao])([a-z])/mig;
+            ```
+
+        * If you only want the regex applied to this particular keyboard, then change the regex afterwards in the `initialization` callback
+
+            ```javascript
+            $('#keyboard').keyboard({
+              initialized : function(e, keyboard, el){
+                // "<" added to the beginning of the default regex
+                keyboard.regex = /([<`\'~\^\"ao])([a-z3])/mig;
+              },
+              combos : {
+                '<' : { 3:"\u2665" } // turn <3 into a heart
+              }
+            });
+            ```
+
+        * If you look close at the regex definitions above, the `<` was added to the beginning of the first portion of the regex and a `3` was added to the second portion:
+
+            ```javascript
+            //                       ([first part])([2nd])
+            $.keyboard.comboRegex = /([`\'~\^\"ao])([a-z])/mig;  // original regex
+            // the first part is ([`\'~\^\"ao]), add any new accents or characters inside of the square brackets
+            // the second part is ([a-z]), add any new characters inside the square brackets;
+            // to include all numbers add `\d` inside the square brackets.
+            ```
+
+    * Then you just need to define the combo `'<' : { 3:"\u2665" }` in the combos option when initializing the plugin (see above).
+
+## **visible**, **hidden**, **canceled** or **accepted** [Function]
+
+* Callback function called.
+* See the Methods section for more details.
+
+***
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
