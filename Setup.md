@@ -220,7 +220,7 @@ $('#keyboard1')
   // jQuery UI autocomplete - go to http://jqueryui.com/demos/autocomplete/ for a complete list of options
   .autocomplete(options2) 
   // keyboard autocomplete extension, there are no options.
-  .addAutoComplete();
+  .addAutocomplete();
 ```
 
 ### <a name="typing">**Typing**</a> - Simulate typing into the keyboard (tutorials or assist user input)
