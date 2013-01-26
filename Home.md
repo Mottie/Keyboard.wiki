@@ -56,6 +56,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Different sized key](http://jsfiddle.net/Mottie/Em8sG/1255/) - position the key absolutely/relatively inside the keyset, it is possible to add different shaped keys as well, but you'll have to use a background image, and add a hover state.
 * [Wrap selected text](http://jsfiddle.net/Mottie/Em8sG/1256/) - this demo shows you how to wrap selected input. As if wrapping text with a `<strong>` tag.
 * [Custom Action Key](http://jsfiddle.net/Mottie/MK947/36/) - Add double exclamation points (`!!`) to the action key name only in the layout to make the key stand out.
+* [Add clicky noise](http://jsfiddle.net/Mottie/MK947/722/) - This only adds a click sound while clicking or touching the virtual keyboard keys. See [issue #135](https://github.com/Mottie/Keyboard/issues/135).
 
 ## **Known Problems**
 
