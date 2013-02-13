@@ -1,5 +1,3 @@
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
-
 Sections: <a href="#pagehead">Page Head</a> | <a href="#css">CSS</a> | <a href="#html">HTML</a> | <a href="#script">Script</a> | <a href="#extensions">Extensions</a> ( <a href="#autocomplete">Autocomplete</a>, <a href="#typing">Typing</a>, <a href="#mobile">Mobile</a>, <a href="#navigation">Navigation</a> )
 
 ## <a name="pagehead">**Page Head**</a>
@@ -310,4 +308,5 @@ $('#keyboard')
   });
 ```
 
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
+***
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

@@ -1,4 +1,3 @@
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
 
 ## **Q: Is there an easy way to change the size of the keyboard?**
 

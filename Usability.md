@@ -1,5 +1,3 @@
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
-
 Options:
 <a href="#alwaysopen">alwaysOpen</a> | <a href="#stayopen">stayOpen</a> | <a href="#usepreview">usePreview</a> | 
 <a href="#autoaccept">autoAccept</a> | <a href="#lockinput">lockInput</a> | <a href="#restrictinput">restrictInput</a> | 
@@ -193,6 +191,8 @@ Options:
             $.keyboard.comboRegex = /([<`\'~\^\"ao])([a-z])/mig;
             ```
 
+          ( Note: the formatting of the above regex may be malformed, you should see <code>$.keyboard.comboRegex = /([<`\\'~\^\"ao])([a-z])/mig;</code> )
+
         * If you only want the regex applied to this particular keyboard, then change the regex afterwards in the `initialization` callback
 
             ```javascript
@@ -207,6 +207,8 @@ Options:
             });
             ```
 
+          ( Note: the formatting of the above regex may be malformed, you should see <code>keyboard.regex = /([<`\'~\^\"ao])([a-z3])/mig;</code> )
+
         * If you look close at the regex definitions above, the `<` was added to the beginning of the first portion of the regex and a `3` was added to the second portion:
 
             ```javascript
@@ -217,6 +219,9 @@ Options:
             // to include all numbers add `\d` inside the square brackets.
             ```
 
+          ( Note: the formatting of the above regex may be malformed, you should see <code>$.keyboard.comboRegex = /([`\'~\^\"ao])([a-z])/mig;  // original regex</code> )
+
+
     * Then you just need to define the combo `'<' : { 3:"\u2665" }` in the combos option when initializing the plugin (see above).
 
 ## **visible**, **hidden**, **canceled** or **accepted** [Function]
@@ -225,4 +230,4 @@ Options:
 * See the Methods section for more details.
 
 ***
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

@@ -1,5 +1,4 @@
-﻿Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
-
+﻿
 ## Get the keyboard object
 
 The following methods are equivalent:

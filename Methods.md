@@ -1,5 +1,3 @@
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
-
 Sections: <a href="#callbacks">Event Callbacks</a> | <a href="#switchinput">switchInput</a> | <a href="#validate">validate</a> | <a href="#variables">Callback Variables</a> | <a href="#wiki-functions">Callback Functions</a>
 
 ## <a name="callbacks">**visible**, **hidden**, **change**, **beforeClose**, **canceled** or **accepted** callbacks</a> - [Function]
@@ -278,4 +276,6 @@ Most of these functions are NOT chainable, except for the reveal function (i.e. 
     keyboard=$('#keyboard').keyboard().getkeyboard();
     keyboard.destroy();
     ```
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Useability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
+
+***
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
