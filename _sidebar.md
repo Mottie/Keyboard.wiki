@@ -10,4 +10,4 @@
   * [[Usability]]
   * [[Actions]]
 * [[Theme]]
-* [Log]]
+* [[Log]]
