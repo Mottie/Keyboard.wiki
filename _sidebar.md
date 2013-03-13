@@ -9,6 +9,6 @@
   * [[Language]]
   * [[Usability]]
   * [[Actions]]
-* [Callbacks/Methods](Methods.md)
+* [Callbacks/Methods](Methods)
 * [[Theme]]
 * [[Log]]
