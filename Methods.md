@@ -227,7 +227,7 @@ Most of these functions are NOT chainable, except for the reveal function (i.e. 
 ### checkCombos
 
 * Use `keyboard.checkCombos()`
-* This function will check the current keyboard contents for letter combinations and convert them (e.g. ~ + o becomes �).
+* This function will check the current keyboard contents for letter combinations and convert them (e.g. ~ + o becomes &#x00f5;).
 
 ### checkMaxLength
 
@@ -270,7 +270,6 @@ Most of these functions are NOT chainable, except for the reveal function (i.e. 
 * Use `keyboard.destroy()`
 * This function completely removes the keyboard and events from the input.
 * This function is needed if you plan to change the keyboard layout when using the same input. See the [layout demo](http://mottie.github.com/Keyboard/layouts.html).
-
 
    ```javascript
     keyboard=$('#keyboard').keyboard().getkeyboard();
