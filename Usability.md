@@ -14,6 +14,11 @@ Options:
 * When false, the keyboard will behave as it does normally. It opens when the input/textarea has focus and closes when focus is lost or the escape key, accept or cancel button is pressed.
 * Default is `false`.
 
+## <a name="initialfocus">**initialFocus**</a> - [Boolean]
+
+* When a keyboard is initially open, the input will get focus when this option is set to `true`.
+* If set to `false`, focus will not be applied to the input. The user will need to manually click inside the input to begin manual typing; but clicking on the virtual keyboard will enter and give focus to the input.
+
 ## <a name="stayopen">**stayOpen**</a> - [Boolean]
 
 * Keyboard remains open when input loses focus.
