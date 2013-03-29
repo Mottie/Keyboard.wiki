@@ -14,6 +14,7 @@
 ## [[Usability]]
 
 * `alwaysOpen` - [Boolean] Keyboard will always remain visible.
+* `initialFocus` [Boolean] Give the preview initial focus when the keyboard becomes visible
 * `stayOpen` - [Boolean] Keyboard remains open when input loses focus.
 * `usePreview` - [Boolean] Include a preview input or use the original.
 * `autoAccept` - [Boolean] Auto-accept content when clicking outside the keyboard (popup will close)

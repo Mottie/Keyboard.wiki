@@ -76,6 +76,9 @@ $('#keyboard').keyboard({
   // if true, the keyboard will always be visible
   alwaysOpen   : false,
 
+  // give the preview initial focus when the keyboard becomes visible
+  initialFocus : true,
+
   // if true, keyboard will remain open even if the input loses focus.
   stayOpen     : false,
 
