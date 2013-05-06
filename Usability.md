@@ -196,7 +196,7 @@ Options:
             $.keyboard.comboRegex = /([<`\'~\^\"ao])([a-z])/mig;
             ```
 
-          ( Note: the formatting of the above regex may be malformed, you should see <code>$.keyboard.comboRegex = /([<`\\'~\^\"ao])([a-z])/mig;</code> )
+          ( Note: the formatting of the above regex may be malformed by the syntax highlighter, you should see <code>$.keyboard.comboRegex = /([<`\\'~\^\"ao])([a-z])/mig;</code> )
 
         * If you only want the regex applied to this particular keyboard, then change the regex afterwards in the `initialization` callback
 
@@ -212,7 +212,7 @@ Options:
             });
             ```
 
-          ( Note: the formatting of the above regex may be malformed, you should see <code>keyboard.regex = /([<`\'~\^\"ao])([a-z3])/mig;</code> )
+          ( Note: the formatting of the above regex may be malformed by the syntax highlighter, you should see <code>keyboard.regex = /([<`\'~\^\"ao])([a-z3])/mig;</code> )
 
         * If you look close at the regex definitions above, the `<` was added to the beginning of the first portion of the regex and a `3` was added to the second portion:
 
@@ -224,10 +224,26 @@ Options:
             // to include all numbers add `\d` inside the square brackets.
             ```
 
-          ( Note: the formatting of the above regex may be malformed, you should see <code>$.keyboard.comboRegex = /([`\'~\^\"ao])([a-z])/mig;  // original regex</code> )
+          ( Note: the formatting of the above regex may be malformed by the syntax highlighter, you should see <code>$.keyboard.comboRegex = /([`\'~\^\"ao])([a-z])/mig;  // original regex</code> )
 
 
     * Then you just need to define the combo `'<' : { 3:"\u2665" }` in the combos option when initializing the plugin (see above).
+
+* Here is another example on how to replace the apostrophe (`'`) with an acute accent (`´`) - see [issue #133](https://github.com/Mottie/Keyboard/issues/133).
+
+    ```javascript
+    // Add acute accent combos
+    $.extend(true, $.keyboard.defaultOptions.combos, {
+      "\u00b4" : { a:"\u00e1", A:"\u00c1", e:"\u00e9", E:"\u00c9", i:"\u00ed", I:"\u00cd", o:"\u00f3", O:"\u00d3", u:"\u00fa", U:"\u00da", y:"\u00fd", Y:"\u00dd" } // acute
+    });
+    // update the accent regex to remove the apostrophe and add the acute accent
+    $.keyboard.comboRegex = /([`~\^\"ao\u00b4])([a-z])/mig;
+    // remove the apostrophe combos - this isn't really needed because the apostrophe isn't
+    // in the regex anymore, but added here for completeness
+    delete $.keyboard.defaultOptions.combos["'"];
+    ```
+
+    ( Note: the formatting of the above regex may be malformed by the syntax highlighter, you should see <code>$.keyboard.comboRegex = /([`~\^\"ao\u00b4])([a-z])/mig;</code> )
 
 ## **visible**, **hidden**, **canceled** or **accepted** [Function]
 

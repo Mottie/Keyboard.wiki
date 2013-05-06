@@ -1,6 +1,37 @@
 
 ## **Changelog**
 
+### Version 1.17.5 (5/6/2013)
+
+* Keyboard visible callback now triggered after the preview gets focus. Fixes [issue #147](https://github.com/Mottie/Keyboard/issues/147).
+
+### Version 1.17.4 (4/14/2013)
+
+* Fixed an issue with IE not giving the preview window focus.
+  * Thanks to [@semmelbroesel](https://github.com/semmelbroesel) for the suggestion.
+  * Fixes [issue #160](https://github.com/Mottie/Keyboard/issues/160).
+
+### Version 1.17.3 (4/4/2013)
+
+* The `change` callback function assigned in the options now contains proper keyboard parameters
+  * Previously, the change callback function was bound to the change event so that it would be called at the same time as any externally bound event listeners.
+  * Now the change callback is called slightly before the namespaced change event is triggered.
+  * The change callback is not called after the keyboard closes, when the non-namespaced change event is triggered.
+  * This fixes [issue #157](https://github.com/Mottie/Keyboard/issues/157).
+* Virtual keyboard keys should now ignore externally triggered events when the keyboard is hidden
+  * Previously, externally triggered events on the hidden keys would cause a javascript error.
+  * This fixes the problem brought up in [issue #158](https://github.com/Mottie/Keyboard/issues/158).
+
+### Version 1.17.2 (3/29/2013)
+
+* After the content is accepted or canceled, a non-namespaced `change` event will now be triggered. This fixes [issue #146](https://github.com/Mottie/keyboard/issues/146).
+* Added French Bépo keyboard layout. Thanks to [utilisezlinux](https://github.com/utilisezlinux)! See [pull request #152](https://github.com/Mottie/Keyboard/pull/152).
+* Added Vietnamese layout with Telex combinations. Thanks to [tbvinh](https://github.com/tbvinh)! See [pull request #136](https://github.com/Mottie/Keyboard/pull/136).
+* Added `initialFocus` option:
+  * When `true` (default), the preview input will be focused when the keyboard becomes visible.
+  * If `false`, no focus will be set.
+  * Thanks to [anthonynoisestreet](https://github.com/anthonynoisestreet) for the feature request in [issue #150](https://github.com/Mottie/Keyboard/issues/150).
+
 ### Version 1.17.1 (2/12/2013)
 
 * Version bump to add plugin to [jQuery plugin registry](http://plugins.jquery.com/keyboard/).
