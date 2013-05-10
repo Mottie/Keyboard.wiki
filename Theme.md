@@ -16,6 +16,24 @@
     * `'ui-keyboard-keyset-meta#-alt'`  - Meta alt key set.
     * `'ui-keyboard-keyset-meta#-alt-shift'`  - Meta alt plus shift key set
 
+* If you would like an "x" within the input to clear the text input field, please use the input search type ([demo](http://jsfiddle.net/Mottie/MK947/1020/)). Older browsers will not support this type of input, and there is no plan to include more code to provide this functionality.
+
+    ```js
+    <input id="keyboard" type="search">
+    ```
+
+* Not included in the `keyboard.css` file is the styling of a browser supported placeholder. Use the following to style the placeholder text (each entry must be on a separate line):
+
+    ```css
+    ::-webkit-input-placeholder { color: #aaa; }
+    :-moz-placeholder { color: #aaa; }
+    ::-moz-placeholder { color: #aaa; }
+    :-ms-input-placeholder { color: #aaa; }
+    /* plugin placeholder; not used if browser supported */
+    .ui-keyboard-placeholder { color: #aaa; }
+    ```
+
+
 * The basic keyboard markup is as follows, using the basic QWERTY layout (**Note** this format was changed in version 1.8.3):
 
 ```html
