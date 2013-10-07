@@ -9,6 +9,6 @@
   * [[Language]]
   * [[Usability]]
   * [[Actions]]
-* [Callbacks/Methods](wiki/Methods)
+* [[Methods]]
 * [[Theme]]
 * [[Log]]

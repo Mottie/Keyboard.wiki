@@ -148,6 +148,13 @@ $.keyboard.keyaction = {
     base.lastKeyset[0] = base.shiftActive = base.capsLock = !base.capsLock;
     base.showKeySet(el);
   },
+  left : function(base){
+    var p = base.$preview.caret();
+    if (p.start - 1 >= 0) {
+      // move both start and end of caret (prevents text selection) & save caret position
+      base.lastCaret = { start: p.start - 1, end: p.start - 1 };
+    }
+  },
   meta : function(base,el){
     base.metaActive = ($(el).hasClass(base.options.css.buttonAction)) ? false : true;
     base.showKeySet(el);
@@ -159,6 +166,13 @@ $.keyboard.keyaction = {
   prev : function(base) {
     base.switchInput(false, base.options.autoAccept);
     return false;
+  },
+  right : function(base){
+    var p = base.$preview.caret();
+    if (p.start + 1 <= base.$preview.val().length) {
+      // move both start and end of caret (prevents text selection) && save caret position
+      base.lastCaret = { start: p.start + 1, end: p.start + 1 };
+    }
   },
   shift : function(base,el){
     base.lastKeyset[0] = base.shiftActive = !base.shiftActive;

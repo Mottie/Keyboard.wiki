@@ -63,10 +63,12 @@ Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a
     * `{dec}` - (optional) Decimal for numeric entry, only allows one decimal point in the window (meant for use in num pad)
     * `{e}`, `{enter}` - (optional) Enter/New Line. {e} is the narrow enter key.
     * `{empty}` - (optional) empty (blank) key.
+    * `{left}` - (optional) Adds a left arrow key which moves the caret left within the input.
     * `{lock}` - (optional) Adds a cap lock key. The state of this key is not 100% reliable.
     * `{meta1}`, `{meta2}` ... `{meta#}` - (optional/required) meta keys that change the key set (no limit on numbers).
     * `{next}` - (optional) Switch to next keyboard input/textarea.
     * `{prev}` - (optional) Switch to previous keyboard input/textarea.
+    * `{right} - (optional) Adds a right arrow key which move the caret right within the input.
     * `{s}`, `{shift}` - (optional/required) Shift/Capslock. Required to show shifted keysets.
     * `{sign}` - (optional) Change sign of numeric entry (positive or negative)
     * `{sp:#}` - (optional) Replace # with a numerical value, adds blank space in the keyboard. A value of 1 ~ width of one key (which is actually 2em).

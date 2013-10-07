@@ -96,9 +96,11 @@ $('#keyboard').keyboard({
     'dec'    : '.:Decimal',           // decimal point for num pad (optional), change '.' to ',' for European format
     'e'      : '\u21b5:Enter',        // down, then left arrow - enter symbol
     'enter'  : 'Enter:Enter',
+    'left'   : '\u2190',              // left arrow (move caret)
     'lock'   : '\u21ea Lock:Caps Lock', // caps lock
     'next'   : 'Next',
     'prev'   : 'Prev',
+    'right'  : '\u2192',              // right arrow (move caret)
     's'      : '\u21e7:Shift',        // thick hollow up arrow
     'shift'  : 'Shift:Shift',
     'sign'   : '\u00b1:Change Sign',  // +/- sign for num pad

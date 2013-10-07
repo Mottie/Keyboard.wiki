@@ -57,6 +57,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Add clicky noise](http://jsfiddle.net/Mottie/MK947/722/) - This only adds a click sound while clicking or touching the virtual keyboard keys. See [issue #135](https://github.com/Mottie/Keyboard/issues/135).
 * [Lock/unlock physical keyboard input](http://jsfiddle.net/Mottie/MK947/1011/) - see [issue #144](https://github.com/Mottie/Keyboard/issues/144).
 * [Enter serial number in sequence](http://jsfiddle.net/MK947/1030/) - see [issue #172](https://github.com/Mottie/Keyboard/issues/172).
+* [Move caret with virtual arrow keys](http://jsfiddle.net/MK947/1351/) - Action keys added in version 1.17.10.
 
 ## **Known Problems**
 
