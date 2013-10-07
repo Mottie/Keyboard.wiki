@@ -1,6 +1,11 @@
 
 ## **Changelog**
 
+### Version 1.17.9 (10/7/2013)
+
+* Fixed download links in demos.
+* Bumped version number because of some weirdness.
+
 ### Version 1.17.8 (10/7/2013)
 
 * Fixed mousewheel message to now only show up if a key has differing multiple keysets.
