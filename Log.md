@@ -1,6 +1,3 @@
-
-## **Changelog**
-
 ### Version 1.17.12 (10/22/2013)
 
 * Fixed `stayOpen` to again work properly. Fixes [issue #211](https://github.com/Mottie/Keyboard/issues/211).
@@ -140,38 +137,38 @@
   * Removed the `toggleKey` option.
   * Custom key codes can be assigned to any of the navigation keys within the new `$.keyboard.navigationKeys` object. Extend it as follows:
 
-    ```javascript
-    // change default navigation keys
-    $.extend($.keyboard.navigationKeys, {
-      toggle     : 112, // toggle key; F1 = 112 (event.which value for function 1 key)
-      enter      : 13,  // Enter
-      pageup     : 33,  // PageUp key
-      pagedown   : 34,  // PageDown key
-      end        : 35,  // End key
-      home       : 36,  // Home key
-      left       : 37,  // Left arrow key
-      up         : 38,  // Up arrow key
-      right      : 39,  // Right arrow key
-      down       : 40   // Down arrow key
-    });
-    ```
+      ```js
+      // change default navigation keys
+      $.extend($.keyboard.navigationKeys, {
+        toggle     : 112, // toggle key; F1 = 112 (event.which value for function 1 key)
+        enter      : 13,  // Enter
+        pageup     : 33,  // PageUp key
+        pagedown   : 34,  // PageDown key
+        end        : 35,  // End key
+        home       : 36,  // Home key
+        left       : 37,  // Left arrow key
+        up         : 38,  // Up arrow key
+        right      : 39,  // Right arrow key
+        down       : 40   // Down arrow key
+      });
+      ```
 
    Enhancement request from [issue #90](https://github.com/Mottie/Keyboard/issues/90). Thanks [faboudib](https://github.com/faboudib)!
 
   * Movement of the highlighted navigation key can now be triggered using `navigate` for predefined movement; see the [updated demo](http://mottie.github.com/Keyboard/navigate.html)
 
-    ```javascript
-    // navkey contains the name of the key: e.g. "home", "right", "pageup", etc
-    var navkey = "pageup";
-    $('#keyboard').trigger('navigate', navkey);
-    ```
+	    ```js
+	    // navkey contains the name of the key: e.g. "home", "right", "pageup", etc
+	    var navkey = "pageup";
+	    $('#keyboard').trigger('navigate', navkey);
+	    ```
 
-    Or, highlight a specific navigation key using the `navigateTo` trigger:
-
-    ```javascript
-    // navigate to the third row and fourth key (zero-based indexes) - [ row, index ]
-    $('#keyboard').trigger('navigateTo', [2,3]);
-    ```
+	    Or, highlight a specific navigation key using the `navigateTo` trigger:
+	
+	    ```js
+	    // navigate to the third row and fourth key (zero-based indexes) - [ row, index ]
+	    $('#keyboard').trigger('navigateTo', [2,3]);
+	    ```
 
 ### Version 1.12 (7/24/2012)
 
@@ -328,18 +325,18 @@
   * If this function returns false, then a "canceled" event will fire and the keyboard will abort the close.
   * Any other actions can be performed or called from inside of this function. For example, if the value is invalid, you can clear the keyboard input:
 
-    ```javascript
-    $('#keyboard').keyboard({
-      validate: function(keyboard, value){
-        // test value to only allow numbers
-        var test = /\d+/.test(value);
-        // if the value is invalid, clear the input
-        if (!test) { keyboard.$preview.val(''); }
-        // return valid test (true or false)
-        return test;
-      }
-    });
-    ```
+	    ```js
+	    $('#keyboard').keyboard({
+	      validate: function(keyboard, value){
+	        // test value to only allow numbers
+	        var test = /\d+/.test(value);
+	        // if the value is invalid, clear the input
+	        if (!test) { keyboard.$preview.val(''); }
+	        // return valid test (true or false)
+	        return test;
+	      }
+	    });
+	    ```
 
 ### Version 1.9.4 (12/9/2011)
 
@@ -400,7 +397,7 @@
  * The css option include css for the major elements ("input" and "container") and the different button states ("buttonDefault", "buttonHover", "buttonActive" and "buttonDisabled").
  * I was going to try to replace these classes to make the keyboard work with jQuery Mobile themes, but that theming system is a bit more convoluted, so I made a mobile extension instead (see below).
 
-        ```javascript
+        ```js
         css : {
           input          : 'ui-widget-content ui-corner-all', // input & preview
           container      : 'ui-widget-content ui-widget ui-corner-all ui-helper-clearfix', // keyboard container
@@ -549,19 +546,22 @@
     * Sorry if this breaks any extra coding you may have added, but I did it to provide a keyboard object with every event and make everything more consistent.
     * Previously you had to use "$(el).getkeyboard()" function inside of the event function to get the keyboard object.
     * In the event callback, the order is now (event, keyboard, elem). Where "event" is the event object, "keyboard" is the keyboard object and "elem" is the input element (non jQuery).
-    * The only event function that is different from the above order is the "beforeClose" event! The old order was (event, element, accepted). The new order is now as in this example:
+    * The only event function that is different from the above order is the "beforeClose" event! The old order was (event, element, accepted). 
+    * The new order is now as in this example:
 
-        ```javascript
-    // Binding to the "beforeClose" event - it has an extra parameter ("accepted")
-    $('.ui-keyboard-input').bind('beforeClose.keyboard', function(event, keyboard, elem, accepted){
-      var txt = "Virtual Keyboard for " + elem.id + " is about to close, and it's contents were ";
-      txt += (accepted ? 'accepted' : 'ignored');
-      txt += '. Current content = ' + elem.value;
-      txt += '. Original content = ' + keyboard.originalContent;
-      alert(txt);
-    });
-    ```
+        ```js
+        // Binding to the "beforeClose" event - it has an extra parameter ("accepted")
+        $('.ui-keyboard-input').bind('beforeClose.keyboard', function(event, keyboard, elem, accepted){
+          var txt = "Virtual Keyboard for " + elem.id + " is about to close, and it's contents were ";
+          txt += (accepted ? 'accepted' : 'ignored');
+          txt += '. Current content = ' + elem.value;
+          txt += '. Original content = ' + keyboard.originalContent;
+          alert(txt);
+        });
+        ```
+
     * see the <a href="https://github.com/Mottie/Keyboard/wiki/Methods">Methods</a> wiki documents page for more details.
+
 * Fixed an issue in Chrome where the caret would go out of view while typing on the virtual keyboard (horizontal scrolling of inputs).
 * Fixed the typing extension not highlighting the tab or backspace while typing.
 * Added "initialized" event which is triggered when the keyboard script has completed initialization.
@@ -583,7 +583,7 @@
 * Added event namespacing
     * If you used any custom binding events (i.e. keyboard 'visible', 'hidden' or content 'accepted', etc.), then just add '.keyboard' to the end of the event to make your script compatable with this version. Example:
 
-        ```javascript
+        ```js
         $('.ui-keyboard-input').bind('accepted.keyboard canceled.keyboard', function(event, elemnt){
           // event.type will contain "accepted" or "canceled" as before, event.namespace will contain "keyboard"
           var txt = $(elemnt).attr('name') + ' keyboard was closed and its content was ' + event.type;
@@ -627,7 +627,7 @@
 
     * Then initialize the keyboard using the appropriate layout name (found inside the file).
 
-        ```html
+        ```js
         $('input').keyboard({ layout: 'qwertz-albanian' });
         ```
 
@@ -659,7 +659,7 @@
 * Pressing the tab or enter key inside of an input will now be ignored. Previously it added a "\t" or "\r\n" respectively which sometimes appeared to be adding a space.
 * Made keyactions into a public method to make it easier to modify. For example, to make the enter key inside an input to automattically submit the form, do something like this:
 
-    ```javascript
+    ```js
     $.keyboard.keyaction.enter = function(base){
       if (base.el.tagName === "input") {
         base.accept();      // accept the content
@@ -673,7 +673,7 @@
 * Updated the typing keyboard extension to work properly with the public keyactions
 * The "change" event now provides the event object from the change. To use it, bind to the keyboard change event as follows:
 
-    ```javascript
+    ```js
     $('.ui-keyboard-input').bind('change', function(event, elemnt, keyEvent){
       var txt = event.type + ' event triggered on ' + $(elemnt).attr('name') +
         '; key code = ' + (keyEvent.which !== 1 ? keyEvent.which : keyEvent.text); 
@@ -718,7 +718,7 @@
 * Renamed "kbHide" function to `close`. This function will close the keyboard and ignore the contents.
 * Made some functions chainable to allow the following code:
 
-    ```javascript
+    ```js
       // $('#example').getkeyboard() returns keyboard data object, same as $('#example').data('keyboard')
       var example = $('#example').getkeyboard();
       example
@@ -732,7 +732,7 @@
 * Added an extension which will simulate typing on the keyboard for tutorials, etc. Please read the documentation for more details.
     * Setup:
 
-        ```javascript
+        ```js
         // all keyboards
         $('.ui-keyboard-input')
          .keyboard(options)
@@ -745,7 +745,7 @@
 
     * Basic Usage:
 
-        ```javascript
+        ```js
         // get keyboard object, open it, then start typing simulation
         $('#keyboard-input').getkeyboard()
          .reveal()
@@ -755,19 +755,19 @@
         kb
          .reveal()
          .typeIn('This is a test', 500, function(){ kb.accept(); }); // types in the text with a 500ms delay, then accepts the content when done.
-      ```
+        ```
 
 * Added an extension which integrates the keyboard with jQuery UI's autocomplete widget. Please read the documentation for more details.
 
     * Setup:
 
-        ```javascript
+        ```js
         // target a specific keyboard, or use $('.ui-keyboard-input') to target all
         $('#keyboard1')
          .keyboard(options)     // keyboard plugin
          .autocomplete(options) // jQuery UI autocomplete
          .addAutoComplete();    // keyboard autocomplete extension, there are no options
-      ```
+        ```
 
 ### Version 1.6.2 (2/18/2011)
 
@@ -807,23 +807,23 @@
 * Added a way to name keys, these names are added to the key's title attribute. If a tooltip plugin is used on the page, just target '.ui-keyboard-button' and get the tooltip from the title.
     * Keys defined in the `display` option follow this format "Key Name:Key's Label". The "Key Name" is what is actually shown on the virtual keyboard, while "Key's Label" is added to the key's title attribute. The "Key's Label" can include spaces.
 
-        ```javascript
+        ```js
         display: {
           'accept' : 'Accept:Accept the Content',
           'meta1'  : '\u2666:Alternate character set',  // Diamond
           'meta2'  : '\u2665:Some other character set', // Heart
         }
-      ```
+        ```
 
     * The key names defined in the `customLayout` cannot include spaces, the script will assume you want a new key. So only in the `customLayout` follow this format "key:Key_Label" - replace all spaces with an underscore. Here is an example (view demo.js for another example - Meta):
 
-        ```javascript
+        ```js
         customLayout: {
           'default' : [
             '! @:this_is_an_at_symbol # $ % ^ & *:this_is_an_asterisk ( ) - + {bksp}'
           ]
         }
-      ```
+        ```
 
     * View demo.js source for more examples.
 
@@ -877,7 +877,7 @@
 
 ### Version 1.4.2 (11/26/2010)
 
-* Made a copy of the code and documentation hosted at [snipplr][3] on github.
+* Made a copy of the code and documentation hosted at [snipplr](http://snipplr.com/view/21577/virtual-keyboard-widget/) on github.
 * Slightly modified the code to correct JSLint nags. All except functions in a loop and adding conditions inside for in loop - will be fixed in next version.
 * Had to fix the keyboard positioning so it would work in IE properly
     * Using jQuery UI position utility was causing a bug where opening the keyboard popup more than once would move the popup down and left
