@@ -18,6 +18,7 @@ Sections: <a href="#pagehead">Page Head</a> | <a href="#css">CSS</a> | <a href="
 <script src="js/jquery.keyboard.extension-typing.js"></script>
 <script src="js/jquery.keyboard.extension-mobile.js"></script>
 <script src="js/jquery.keyboard.extension-navigation.js"></script>
+<script src="js/jquery.keyboard.extension-scramble.js"></script>
 ```
 
 ## <a name="css">**CSS**</a> (from the keyboard.css file)
