@@ -217,7 +217,7 @@ Make sure you include the appropriate extension script in the head (see the <a h
 
 ```javascript
 // target a specific keyboard, or use $('.ui-keyboard-input') to target all
-$('#keyboard1')
+$('#keyboard')
   // keyboard plugin - see the full list of options above.
   .keyboard(options1)
   // jQuery UI autocomplete - go to http://jqueryui.com/demos/autocomplete/ for a complete list of options
@@ -230,7 +230,7 @@ $('#keyboard1')
 
 ```javascript
 // Setup: targeting a specific keyboard, or use $('.ui-keyboard-input') to target all
-$('#keyboard1')
+$('#keyboard')
   .keyboard(options)
   .addTyping();
 ```
@@ -310,6 +310,22 @@ $('#keyboard')
     toggleMode : false,     // true = navigate the virtual keyboard, false = navigate in input/textarea
     toggleKey  : 112,       // toggle key; F1 = 112 (event.which value for function 1 key)
     focusClass : 'hasFocus' // css class added to the keyboard when toggle mode is on
+  });
+```
+
+### <a name="scramble">**Scramble**</a>
+
+Scramble targeted keyboard keys by row or entire keyset.
+
+```javascript
+// target a specific keyboard, or use $('.ui-keyboard-input') to target all
+$('#keyboard')
+  // keyboard plugin - see the full list of options above.
+  .keyboard(options1)
+  .addScramble({
+    targetKeys    : /[a-z\d]/i, // keys to randomize
+    byRow         : true,       // randomize by row, otherwise randomize all keys
+    randomizeOnce : true        // if true, randomize only once on keyboard visible
   });
 ```
 
