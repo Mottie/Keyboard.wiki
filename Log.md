@@ -1,3 +1,7 @@
+### Version 1.17.17 (11/23/2013)
+
+* Tab navigation now works properly when `usePreview` is `false`. Fixes [issue #221](https://github.com/Mottie/Keyboard/issues/221).
+
 ### Version 1.17.16 (11/23/2013)
 
 * Position collison options are no longer overridden, if already set
