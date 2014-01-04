@@ -1,3 +1,10 @@
+### Version 1.17.18 (1/4/2014)
+
+* Merge fixes to Tamil layout
+* Add minified extensions:
+  * Includes a file with all extensions with mousewheel plugin both minified &amp; unminified.
+  * Fixes [issue #223](https://github.com/Mottie/Keyboard/issues/223).
+
 ### Version 1.17.17 (11/23/2013)
 
 * Tab navigation now works properly when `usePreview` is `false`. Fixes [issue #221](https://github.com/Mottie/Keyboard/issues/221).
