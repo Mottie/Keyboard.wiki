@@ -1,3 +1,11 @@
+### Version 1.17.19 (2/4/2014)
+
+* Bower correction
+  * Merge update to bower registered name
+  * Add instructions to install using bower in the readme
+  * Thanks to [lorenzo-stoakes](https://github.com/lorenzo-stoakes)!
+* Add support for jQuery Mobile 1.4 button styles. Thanks [BrandonLWhite](https://github.com/BrandonLWhite)!
+
 ### Version 1.17.18 (1/4/2014)
 
 * Merge fixes to Tamil layout
