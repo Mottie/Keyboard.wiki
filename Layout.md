@@ -18,6 +18,7 @@ Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a
 * The layout is defined as an object with arrays.
 * The object is set up as a `key : value` pair.
 * The key is the name of the key set: `'default'` (no modifier), `'shift'`, `'alt'`, `'alt-shift'`, `'meta#'`.
+* **Please note that `default` (without quotes) is a [reserved javascript word](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Reserved_Words), so make sure to INCLUDE quotes (`'default'`)**
 * The value is an array containing blocks of strings that represent a keyboard row.
 * Inside each block are the defined keys, which must be separated from each other with a space.
 * The keys are added from top to bottom and left to right, so set it up appropriately.

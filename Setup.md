@@ -62,7 +62,7 @@ $('#keyboard').keyboard({
 
   // *** choose layout ***
   layout       : 'qwerty',
-  customLayout : { default: ['{cancel}'] },
+  customLayout : { 'default': ['{cancel}'] },
 
   position     : {
     of : null, // optional - null (attach to input/textarea) or a jQuery object (attach elsewhere)
