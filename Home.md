@@ -59,6 +59,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Enter serial number in sequence](http://jsfiddle.net/MK947/1030/) - see [issue #172](https://github.com/Mottie/Keyboard/issues/172).
 * [Move caret with virtual arrow keys](http://jsfiddle.net/MK947/1351/) - Action keys added in version 1.17.10.
 * [Numpad with fractional value keys](http://jsfiddle.net/MK947/1825/) - Include a toggle button to add or subtract fractional values from the current (see [issue #237](https://github.com/Mottie/Keyboard/issues/237)).
+* [Bootstrap theme](http://jsfiddle.net/Mottie/MK947/1837/) - This demo shows how you can use Bootstrap class names to style your keyboard.
 
 ## **Known Problems**
 
