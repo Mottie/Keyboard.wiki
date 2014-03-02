@@ -1,3 +1,19 @@
+### Version 1.18.2 (3/1/2014)
+
+* Add `type` attribute to virtual keyboard buttons
+* Scramble extension no longer ignores spacers. Fixes [issue #240](https://github.com/Mottie/Keyboard/issues/240)
+* Fix initial focus - when a preview input is used, the focus is again transferred to it upon keyboard opening.
+* Fix remember caret position in preview input after reveal (except in IE; not sure why)
+* Caret plugin now accepts an object
+* Updated all extensions to work with v1.18+
+  * Previously, extensions assumed that a built keyboard would always exist in memory
+  * Extensions are now reapplied when a "new" keyboard is revealed.
+
+### Version 1.18.1 (2/19/2014)
+
+* Custom layouts are now stored using a unique hash; this fixes the broken main demo page with lots of custom layouts.
+* Attempt to fix external links on the mobile demo pages... grrrr.
+
 ### Version 1.18.0 (2/18/2014)
 
 * Modified script so only one keyboard is built per layout
@@ -972,3 +988,6 @@
 ### Version 1.0 (10/21/2009)
 
 * Initial build by Jeremy Satterfield.
+
+***
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
