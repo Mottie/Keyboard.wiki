@@ -1,4 +1,4 @@
-Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a> (  <a href="#action">action keys</a> | <a href="#meta">meta Keys</a> | <a href="#spacers">spacers</a> | <a href="#naming">key names</a> ) | <a href="#position">position</a> | <a href="#css">css</a> | <a href="#deprecated">deprecated</a>
+Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a> (  <a href="#action">action keys</a> | <a href="#meta">meta Keys</a> | <a href="#spacers">spacers</a> | <a href="#naming">key names</a> ) | <a href="#position">position</a> | <a href="#css">css</a> | <a href="#deprecated">deprecated</a> | <a href="#contribute">contribute a layout</a>
 
 ## <a name="layout">**layout**</a> - [String]
 
@@ -63,7 +63,7 @@ Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a
     * `{combo}` - (optional) Toggle combo (diacritic) key
     * `{dec}` - (optional) Decimal for numeric entry, only allows one decimal point in the window (meant for use in num pad)
     * `{e}`, `{enter}` - (optional) Enter/New Line. {e} is the narrow enter key.
-    * `{empty}` - (optional) empty (blank) key.
+    * `{empty}`, `{empty:#}` - (optional) empty (blank) key. Include a numerical value to set the width of the key (behaves the same as `{sp:#}`)
     * `{left}` - (optional) Adds a left arrow key which moves the caret left within the input.
     * `{lock}` - (optional) Adds a cap lock key. The state of this key is not 100% reliable.
     * `{meta1}`, `{meta2}` ... `{meta#}` - (optional/required) meta keys that change the key set (no limit on numbers).
@@ -109,14 +109,20 @@ Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a
         * A `{sp:1}` setting now becomes a span of "2em" width, to keep this consistent with the way this method worked previously.
         * In case this causes problems, one additional change was made so the space can now be set using pixels: `{sp:20px}` which makes the width 20 pixels.
         * Additionally, non-western formats are now supported. Using `{sp:1,5}` or `{sp:1,5em}` will set the span to 3em's in width.
+
             ```javascript
             // examples supported in version 1.9.9+; showing set widths
             // 1em     2em    2.2em    2.6em    4em      2.4em      10px
             '{sp:.5} {sp:1} {sp:1.1} {sp:1,3} {sp:2em} {sp:1,2em} {sp:10px}'
             ```
+
     * `{empty}`:
         * This `{empty}` special key inserts a blank unclickable key into the keyboard. Using `{sp:1}` does not add a key, but a blank space between keys.
         * Added in version 1.17.0.
+
+    * `{empty:#}`
+        * The empty can also include a width using the same method as the `{sp:#}` settings.
+        * Added in v1.18.3.
 
 * <a name="naming">Key Names</a>:
     * As of version 1.5.4, all keys can be assigned a name (text put into the title attribute).
@@ -228,6 +234,10 @@ Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a
 * This class name can also be a custom one that you set up for these keys as well.
 * Default is `'ui-state-active'`.
 * This option has been replaced by `buttonAction` within the `css` option.
+
+# **<a name="contribute">Contribute a layout</a>**
+
+If you would like to contribute a layout to this project, please check out the [[Contributing]] page for more details.
 
 ***
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

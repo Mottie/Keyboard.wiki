@@ -1,4 +1,3 @@
-﻿
 ## Get the keyboard object
 
 The following methods are equivalent:
@@ -50,3 +49,6 @@ $('button.open').click(function(){
     });
 });
 ```
+
+***
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

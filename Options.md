@@ -41,3 +41,6 @@
 ## Deprecated
 
 * `actionClass` - [String] Class name used to make keys a different color. Replaced by `buttonAction` within the `css` option.
+
+***
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
