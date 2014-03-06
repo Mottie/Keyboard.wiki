@@ -60,6 +60,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Move caret with virtual arrow keys](http://jsfiddle.net/MK947/1351/) - Action keys added in version 1.17.10.
 * [Numpad with fractional value keys](http://jsfiddle.net/MK947/1825/) ([limited use version](http://jsfiddle.net/Mottie/MK947/1875/)) - Include a toggle button to add or subtract fractional values from the current (see [issue #237](https://github.com/Mottie/Keyboard/issues/237)).
 * [Numpad limits to two decimal places](http://jsfiddle.net/Mottie/MK947/1874/) - Allow the user to enter any numbers, but limit to two decimal places - see [issue #243](https://github.com/Mottie/Keyboard/issues/243).
+* [Bootstrap theme](http://jsfiddle.net/Mottie/MK947/1837/) - This demo shows how you can use Bootstrap class names to style your keyboard.
 
 ## **Known Problems**
 
