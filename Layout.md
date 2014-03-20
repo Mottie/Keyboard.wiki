@@ -28,8 +28,10 @@ Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a
 
     ```javascript
     // two row keyboard
+    layout : 'custom',
     customLayout: { 'default': ['r o w 1 {c}', 'r o w 2 {a}'] }
     // example: four rows; no shift/alt key sets
+    layout : 'custom',
     customLayout: { 'default': ['r o w 1', 'r o w 2', 'r o w 3', '{accept} {cancel}'] }
     ```
 
@@ -38,12 +40,14 @@ Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a
 
     ```javascript
     // two rows; each row has four key sets. An {accept} or {check}, {shift} and {alt} key are required.
+    layout : 'custom',
     customLayout: { 
       'default': ['r o w 1 {shift}', 'r o w 2 {a} {c}'],
       'shift'  : ['R O W 1 {shift}', 'R O W 2 {a} {c}']
     }
     // example: three rows and three key sets - shift & meta1 keyset rows included
     // note: the {shift} needs to be included in both the default and shifted keysets, that's why there are two
+    layout : 'custom',
     customLayout: {
       'default': ['a b c d e', 'f g h i j', '{shift} {meta1} {a} {c}'],
       'shift'  : ['A B C D E', 'F G H I J', '{shift} {meta1} {a} {c}'],
