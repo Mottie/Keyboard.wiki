@@ -153,6 +153,9 @@ $('#keyboard').keyboard({
   // "tabNavigation" option is true
   appendLocally: false,
 
+  // Append the keyboard to a desired element. This can be a jQuery selector string or object
+  appendTo: 'body',
+
   // If false, the shift key will remain active until the next key is (mouse) clicked on;
   // if true it will stay active until pressed again
   stickyShift  : true,

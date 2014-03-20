@@ -7,6 +7,7 @@ Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a
 * `'international'` - Standard US-international QWERTY layout.
 * `'alpha'` - Alphabetical layout.
 * `'dvorak'` - Dvorak Simplified layout.
+* `'colemak'` - Colemak layout.
 * `'num'` - Numerical (ten-key) layout.
 * `'custom'` - Uses a custom layout as defined by the `customLayout` option.
 * Default value is `'qwerty'`

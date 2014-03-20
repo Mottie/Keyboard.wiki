@@ -27,6 +27,7 @@
 * `enterMod` - [String] Key pressed to go to the previous input/textarea.
 * `stopAtEnd` - [Boolean] Toggles wrapping to the first or last element when the default switch input function is used.
 * `appendLocally` - [Boolean] Append the keyboard locally (next to the input), so tabNavigation will work
+* `appendTo` - [String] or [Object] jQuery selector string or object pointing to where you want the keyboard to be appended.
 * `stickyShift` - [Boolean] Shift key stays active until it is clicked again
 * `preventPaste` - [Boolean] Prevents pasting content into the input/textarea by either (ctrl-v) or the right-click menu.
 * `maxLength` - [Boolean/Number] Set a maximum length to the content.

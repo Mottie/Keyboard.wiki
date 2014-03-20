@@ -3,9 +3,10 @@ Options:
 <a href="#autoaccept">autoAccept</a> | <a href="#lockinput">lockInput</a> | <a href="#restrictinput">restrictInput</a> | 
 <a href="#acceptvalid">acceptValid</a> | <a href="#tabnavigation">tabNavigation</a> | <a href="#enternavigation">enterNavigation</a> | 
 <a href="#entermod">enterMod</a> | <a href="#stopatend">stopAtEnd</a> | <a href="#appendlocally">appendLocally</a> | 
-<a href="#stickyshift">stickyShift</a> | <a href="#preventpaste">preventPaste</a> | <a href="#maxlength">maxLength</a> | 
-<a href="#repeatdelay">repeatDelay</a> | <a href="#repeatrate">repeatRate</a> | <a href="#resetdefault">resetDefault</a> | 
-<a href="#openon">openOn</a> | <a href="#keybinding">keyBinding</a> | <a href="#usecombos">useCombos</a> | <a href="#combos">combos</a>
+<a href="#appendto">appendTo</a> | <a href="#stickyshift">stickyShift</a> | <a href="#preventpaste">preventPaste</a> | 
+<a href="#maxlength">maxLength</a> | <a href="#repeatdelay">repeatDelay</a> | <a href="#repeatrate">repeatRate</a> | 
+<a href="#resetdefault">resetDefault</a> | <a href="#openon">openOn</a> | <a href="#keybinding">keyBinding</a> | 
+<a href="#usecombos">useCombos</a> | <a href="#combos">combos</a>
 
 ## <a name="alwaysopen">**alwaysOpen**</a> - [Boolean]
 
@@ -99,12 +100,19 @@ Options:
 ## <a name="appendlocally">**appendLocally**</a> - [Boolean]
 
 * Append the keyboard locally (next to the input), so tabNavigation will work.
-* When false, the virtual keyboard is appended to the body of the page. This allows it to be free of any constraints placed on the input.
+* When false, the virtual keyboard is appended to the the target of the `appendTo` option (default is the body of the page). This allows it to be free of any constraints placed on the input.
 * When true, the virtual keyboard is added after the input it is applied to. This has the following consequences:
   * An advantage of this would be that the virtual keyboard's preview input is kept in line with the input it is attached to, so setting `tabNavigation` to true, allows you to press tab and get to the next input/textarea. If the keyboard was appended to the body of the page, pressing tab would move the focus up to the browser location window.
   * Another advantage would be that the styling of a keyboard attached locally could be changed, using css, to appear different from other keyboards. This doesn't work so well if you want to use completely different jQuery UI themes, but you can target the virtual keyboard uniquely using css.
   * A disadvantage of this setting would be that any layout restrictions applied to the original input's container would be applied to the virtual keyboard. For example, the index.html demo page has each example wrapped in a div with a width of 262 pixels. The keyboard that is appended locally will also have it's width limited to this value and as Mr. Horse would say, "No sir, I don't like it".
 * Default is `false`.
+
+## <a name="appendto">**appendTo**</a> - [String] or [Object]
+
+* Append the keyboard to whatever element you want.
+* When the `appendLocally` option is `false`, the virtual keyboard is appended to the body of the page by default.
+* Set this option to use a jQuery string selector (`"body"`) or jQuery object (`$("body")`) as desired.
+* Default is `"body"`.
 
 ## <a name="stickyshift">**stickyShift**</a> - [Boolean]
 
