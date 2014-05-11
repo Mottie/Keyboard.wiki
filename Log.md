@@ -1,3 +1,27 @@
+### Version 1.18.7 (5/10/2014)
+
+* Fixed switchInput to ignore validation.
+  * Thanks [ags131](https://github.com/ags131)!
+  * Fixes [issue #265](https://github.com/Mottie/Keyboard/issues/265).
+* Keyboard event namespacing fixes
+* Action key display option can now include HTML. Fixes [issue #266](https://github.com/Mottie/Keyboard/issues/266).
+* The `appendLocally` &amp; `appendTo` options now assume the developer's desire for a static keyboard position.
+  * Restore the original behavior by adding back the following css:
+
+     ```css
+     .ui-keyboard {
+       position: absolute;
+       left: 0;
+       top: 0;
+     }
+     ```
+
+### Version 1.18.6 (3/27/2014)
+
+* Fix Colemak demo; contenteditable not yet supported.
+* Check for jQuery UI before checking for position utility. Fixes [issue #263](https://github.com/Mottie/Keyboard/issues/263).
+* Colon key now works without mousewheel script. Fixes [issue #264](https://github.com/Mottie/Keyboard/issues/264).
+
 ### Version 1.18.5 (3/20/2014)
 
 * Add [Colemak](http://en.wikipedia.org/wiki/Colemak#Colemak) keyboard to the build-in layouts.

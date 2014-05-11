@@ -207,6 +207,12 @@ Most of these functions are NOT chainable, except for the reveal function (i.e. 
 * Use `keyboard.reveal()`
 * Opens the keyboard.
 * This function is chainable, i.e. `keyboard.reveal().insertText('hello')` will work.
+* Added in v2.0, to change the current layout, call this function with a `true` flag:
+
+    ```js
+    keyboard.options.layout = 'french-azerty-1';
+    keyboard.reveal(true);
+    ```
 
 ### accept
 
