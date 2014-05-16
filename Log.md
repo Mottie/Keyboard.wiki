@@ -1,3 +1,11 @@
+### Version 1.18.8 (5/16/2014)
+
+* Fix position option
+  * When setting the `usePreview` option to `false`, the collision setting would changed to `"flip flip"` internally and was not behaving as intended.
+  * This option now always defaults to `"fit fit"` unless set to a different setting in the options.
+  * Updated documentation &amp; lined out the `position.offset` note as it is no longer supported in jQuery UI's position utility.
+  * Thanks to Alex W. for reporting this issue via email.
+
 ### Version 1.18.7 (5/10/2014)
 
 * Fixed switchInput to ignore validation.
