@@ -195,7 +195,8 @@ Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a
       of : null, // null (attach to input/textarea) or a jQuery object (attach elsewhere)
       my : 'center top',
       at : 'center top',
-      at2: 'center bottom' // used when "usePreview" is false (centers keyboard at the bottom of the input/textarea)
+      at2: 'center bottom', // used when "usePreview" is false (centers keyboard at the bottom of the input/textarea)
+      collision: 'fit fit'
     }
     ```
 
