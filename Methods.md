@@ -5,6 +5,7 @@ Sections: <a href="#callbacks">Event Callbacks</a> | <a href="#switchinput">swit
 * Callbacks / Triggered Events:
 
     * `initialized` - Event called immediately after the keyboard has been initialized for the first time.
+    * `beforeVisible` - Event called before the keyboard is made visible, and before being positioned by the position utility (if used)
     * `visible` - Event called when the virtual keyboard is visible.
     * `change` - Event called when there is a change in the virtual keyboard input (key clicked or manual input).
     * `beforeClose` - Event called when the keyboard is about to close
