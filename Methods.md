@@ -4,16 +4,17 @@ Sections: <a href="#callbacks">Event Callbacks</a> | <a href="#switchinput">swit
 
 * Callbacks / Triggered Events:
 
-    * `initialized` - Event called immediately after the keyboard has been initialized for the first time.
-    * `beforeVisible` - Event called before the keyboard is made visible, and before being positioned by the position utility (if used)
-    * `visible` - Event called when the virtual keyboard is visible.
-    * `change` - Event called when there is a change in the virtual keyboard input (key clicked or manual input).
-    * `beforeClose` - Event called when the keyboard is about to close
+    * `initialized.keyboard` - Event called immediately after the keyboard has been initialized for the first time.
+    * `beforeVisible.keyboard` - Event called before the keyboard is made visible, and before being positioned by the position utility (if used)
+    * `visible.keyboard` - Event called when the virtual keyboard is visible.
+    * `change` - Event called **after** the virtual keyboard content has been accepted or canceled (non-namespaced event).
+    * `change.keyboard` - Event called with **every** change in the virtual keyboard input (key clicked or manual input).
+    * `beforeClose.keyboard` - Event called when the keyboard is about to close
       * This event has an additional variable which indicates if the content was accepted or ignored. Example added below.
       * This event occurs before the accept or cancelled events, but after the content has been validated.
-    * `accepted` - Event called when the accept button on the virtual keyboard is pressed.
-    * `canceled` - Event called when the virtual keyboard was closed without accepting any changes.
-    * `hidden` - Event called when the virtual keyboard is hidden.
+    * `accepted.keyboard` - Event called when the accept button on the virtual keyboard is pressed.
+    * `canceled.keyboard` - Event called when the virtual keyboard was closed without accepting any changes.
+    * `hidden.keyboard` - Event called when the virtual keyboard is hidden.
 
 * Add a function to any or all of these callbacks in the initialization code as seen in the example below.
 * When binding to an event, make sure you include the namespace '.keyboard' (e.g. "accepted.keyboard")
