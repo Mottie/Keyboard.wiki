@@ -1,3 +1,13 @@
+### Version 1.18.9 (6/1/2014)
+
+* Change keyboard collison fallback to "flipfit flipfit".
+* Caret: prevent errors when input doesn't support caret positioning.
+* Fix js error when base.$keyboard is removed.
+* Scramble: now applied when keyboard is alwaysOpen. Fixes [issue #276](https://github.com/Mottie/Keyboard/issues/276).
+* Ignore position utility if position option is empty.
+* Set preview value before triggering accept event.
+* Update Mobile extension &amp; demos.
+
 ### Version 1.18.8 (5/16/2014)
 
 * Fix position option

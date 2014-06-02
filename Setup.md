@@ -57,7 +57,7 @@ Sections: <a href="#pagehead">Page Head</a> | <a href="#css">CSS</a> | <a href="
 
 ## <a name="script">**Script**</a> (showing defaults)
 
-```javascript
+```js
 $('#keyboard').keyboard({
 
   // *** choose layout ***
@@ -219,7 +219,7 @@ Make sure you include the appropriate extension script in the head (see the <a h
 
 ### <a name="autocomplete">**Autocomplete**</a> - integrate with jQuery UI Autocomplete
 
-```javascript
+```js
 // target a specific keyboard, or use $('.ui-keyboard-input') to target all
 $('#keyboard')
   // keyboard plugin - see the full list of options above.
@@ -232,14 +232,14 @@ $('#keyboard')
 
 ### <a name="typing">**Typing**</a> - Simulate typing into the keyboard (tutorials or assist user input)
 
-```javascript
+```js
 // Setup: targeting a specific keyboard, or use $('.ui-keyboard-input') to target all
 $('#keyboard')
   .keyboard(options)
   .addTyping();
 ```
 
-```javascript
+```js
 // Usage: el.reveal().typeIn('text', time, callback);
 // 'text' will be entered into the keyboard, time is the time in milliseconds between
 // key strokes, the callback is called when completed.
@@ -252,37 +252,31 @@ kb
 
 ### <a name="mobile">**Mobile**</a> - switch keyboard theme to match jQuery Mobile theme styles
 
-```javascript
+```js
 // target a specific keyboard, or use $('.ui-keyboard-input') to target all
 $('#keyboard')
   .keyboard({
     keyBinding : 'mousedown touchstart',
-    alwaysOpen : true,
-    // make sure jQuery UI styles aren't applied even if the stylesheet has loaded
-    // the Mobile UI theme will still over-ride the jQuery UI theme
-    css : {
-      input          : '',
-      container      : '',
-      buttonDefault  : '',
-      buttonHover    : '',
-      buttonActive   : '',
-      buttonDisabled : ''
-    }
+    alwaysOpen : true
   })
   // For a better idea of what the theme letters represent, try out the mobile demo, or
   // go directly to the jQuery Mobile theming overview page:
   // http://jquerymobile.com/demos/1.0rc1/docs/api/themes.html
   .addMobile({
     // keyboard wrapper theme
-    container    : { theme:'a' },
+    container    : { theme:'b', cssClass:'ui-body' },
+    // keyboard duplicate input
+    input        : { theme:'b', cssClass:'' },
     // theme added to all regular buttons
-    buttonMarkup : { theme:'a', shadow:'true', inline:'true', corners:'false' },
+    buttonMarkup : { theme:'b', cssClass:'ui-btn', shadow:'true', corners:'true' },
+    // theme added to all buttons when they are being hovered
+    buttonHover  : { theme:'b', cssClass:'ui-btn-hover' },
     // theme added to action buttons (e.g. tab, shift, accept, cancel);
     // parameters here will override the settings in the buttonMarkup
-    buttonAction : { theme:'b' },
+    buttonAction : { theme:'b', cssClass:'ui-btn-active' },
     // theme added to button when it is active (e.g. shift is down)
     // All extra parameters will be ignored
-    buttonActive : { theme:'e' }
+    buttonActive : { theme:'b', cssClass:'ui-btn-active' }
   });
 ```
 
@@ -306,7 +300,7 @@ CSS needed to better highlight the action keys (shift, enter, accept, etc)
 
 Javascript
 
-```javascript
+```js
 $('#keyboard')
   .keyboard(options)
   .addNavigation({
@@ -321,7 +315,7 @@ $('#keyboard')
 
 Scramble targeted keyboard keys by row or entire keyset.
 
-```javascript
+```js
 // target a specific keyboard, or use $('.ui-keyboard-input') to target all
 $('#keyboard')
   // keyboard plugin - see the full list of options above.
