@@ -45,28 +45,38 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 
 ## **More Demos**
 
+### Layout
+* [Donation Form Demo](http://jsfiddle.net/Mottie/Em8sG/624/) - This demo adds a "next" and "prev" button to allow switching between inputs in a form.
+* [Different sized key](http://jsfiddle.net/Mottie/Em8sG/1255/) - position the key absolutely/relatively inside the keyset, it is possible to add different shaped keys as well, but you'll have to use a background image, and add a hover state.
+* [Enter serial number in sequence](http://jsfiddle.net/MK947/1030/) - see [issue #172](https://github.com/Mottie/Keyboard/issues/172).
+* [Bootstrap theme](http://jsfiddle.net/Mottie/MK947/1837/) - This demo shows how you can use Bootstrap class names to style your keyboard.
+* [Make keyboard draggable](http://jsfiddle.net/Mottie/MK947/2383/) - add a bar across the top of the keyboard and use that as a handle to make the keyboard draggable.
+
+### Custom keys
+* [Custom Action Key](http://jsfiddle.net/Mottie/MK947/36/) - Add double exclamation points (`!!`) to the action key name only in the layout to make the key stand out.
+* [Lock/unlock physical keyboard input](http://jsfiddle.net/Mottie/MK947/1011/) - see [issue #144](https://github.com/Mottie/Keyboard/issues/144).
+* [Lock/unlock keyboard](http://jsfiddle.net/Mottie/MK947/)
+
+### Manipulating text
 * [Select Text](http://jsfiddle.net/Mottie/Em8sG/1247/) - Select all text when keyboard opens
 * [Capitalizing](http://jsfiddle.net/Mottie/Em8sG/1246/) - Captialize first letter and letters immediately after a '. ' (period + space)
-* [Restricted input](http://jsfiddle.net/Mottie/Em8sG/1248/) - A demo with long words, restricted input and no pasting allowed.
-* [Multiple inputs](http://jsfiddle.net/Mottie/Em8sG/1249/) - Stacking keyboards to make it appear there is one keyboard.
-* [Reset keyset](http://jsfiddle.net/Mottie/Em8sG/1250/) - Make sure the default keyset is showing when the keyboard opens.
-* [Add class to input when keyboard opens](http://jsfiddle.net/Mottie/Em8sG/1251/) - Ohh pretty red input!
-* [Auto close after input](http://jsfiddle.net/Mottie/Em8sG/1252/) - Only one state can be entered
-* [Touch key auto-repeat](http://jsfiddle.net/Mottie/Em8sG/1253/) - Simulate keydown repeating character with touchstart/mousedown. This is now built into version 1.9+.
-* [Donation Form Demo](http://jsfiddle.net/Mottie/Em8sG/624/) - This demo adds a "next" and "prev" button to allow switching between inputs in a form.
-* [Using enterNavigation](http://jsfiddle.net/Mottie/Em8sG/2792/) - Use tab or enter to shift to the next input/textarea.
-* [Different sized key](http://jsfiddle.net/Mottie/Em8sG/1255/) - position the key absolutely/relatively inside the keyset, it is possible to add different shaped keys as well, but you'll have to use a background image, and add a hover state.
 * [Wrap selected text](http://jsfiddle.net/Mottie/Em8sG/1256/) - this demo shows you how to wrap selected input. As if wrapping text with a `<strong>` tag.
-* [Custom Action Key](http://jsfiddle.net/Mottie/MK947/36/) - Add double exclamation points (`!!`) to the action key name only in the layout to make the key stand out.
-* [Add clicky noise](http://jsfiddle.net/Mottie/MK947/722/) - This only adds a click sound while clicking or touching the virtual keyboard keys. See [issue #135](https://github.com/Mottie/Keyboard/issues/135).
-* [Lock/unlock physical keyboard input](http://jsfiddle.net/Mottie/MK947/1011/) - see [issue #144](https://github.com/Mottie/Keyboard/issues/144).
-* [Enter serial number in sequence](http://jsfiddle.net/MK947/1030/) - see [issue #172](https://github.com/Mottie/Keyboard/issues/172).
-* [Move caret with virtual arrow keys](http://jsfiddle.net/MK947/1351/) - Action keys added in version 1.17.10.
 * [Numpad with fractional value keys](http://jsfiddle.net/MK947/1825/) ([limited use version](http://jsfiddle.net/Mottie/MK947/1875/)) - Include a toggle button to add or subtract fractional values from the current (see [issue #237](https://github.com/Mottie/Keyboard/issues/237)).
 * [Numpad limits to two decimal places](http://jsfiddle.net/Mottie/MK947/1874/) - Allow the user to enter any numbers, but limit to two decimal places - see [issue #243](https://github.com/Mottie/Keyboard/issues/243).
-* [Bootstrap theme](http://jsfiddle.net/Mottie/MK947/1837/) - This demo shows how you can use Bootstrap class names to style your keyboard.
 * [Include units](http://jsfiddle.net/Mottie/MK947/2289/) - This demo automatically adds &amp; removes any units in the input (e.g. "100 km"). See [issue #270](https://github.com/Mottie/Keyboard/issues/270).
-* [Make keyboard draggable](http://jsfiddle.net/Mottie/MK947/2383/) - add a bar across the top of the keyboard and use that as a handle to make the keyboard draggable.
+
+### How-to
+* [Multiple inputs](http://jsfiddle.net/Mottie/Em8sG/1249/) - Stacking keyboards to make it appear there is one keyboard.
+* [Auto close after input](http://jsfiddle.net/Mottie/Em8sG/1252/) - Only one state can be entered
+* [Restricted input](http://jsfiddle.net/Mottie/Em8sG/1248/) - A demo with long words, restricted input and no pasting allowed.
+* [Reset keyset](http://jsfiddle.net/Mottie/Em8sG/1250/) - Make sure the default keyset is showing when the keyboard opens.
+* [Add class to input when keyboard opens](http://jsfiddle.net/Mottie/Em8sG/1251/) - Ohh pretty red input!
+* [Using enterNavigation](http://jsfiddle.net/Mottie/Em8sG/2792/) - Use tab or enter to shift to the next input/textarea.
+* [Add clicky noise](http://jsfiddle.net/Mottie/MK947/722/) - This only adds a click sound while clicking or touching the virtual keyboard keys. See [issue #135](https://github.com/Mottie/Keyboard/issues/135).
+
+### Implemented
+* [Touch key auto-repeat](http://jsfiddle.net/Mottie/Em8sG/1253/) - Simulate keydown repeating character with touchstart/mousedown. This is now built into version 1.9+.
+* [Move caret with virtual arrow keys](http://jsfiddle.net/MK947/1351/) - Action keys added in version 1.17.10.
 
 ## **Known Problems**
 

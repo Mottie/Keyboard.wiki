@@ -74,7 +74,7 @@ Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a
     * `{meta1}`, `{meta2}` ... `{meta#}` - (optional/required) meta keys that change the key set (no limit on numbers).
     * `{next}` - (optional) Switch to next keyboard input/textarea.
     * `{prev}` - (optional) Switch to previous keyboard input/textarea.
-    * `{right} - (optional) Adds a right arrow key which move the caret right within the input.
+    * `{right}` - (optional) Adds a right arrow key which move the caret right within the input.
     * `{s}`, `{shift}` - (optional/required) Shift/Capslock. Required to show shifted keysets.
     * `{sign}` - (optional) Change sign of numeric entry (positive or negative)
     * `{sp:#}` - (optional) Replace # with a numerical value, adds blank space in the keyboard. A value of 1 ~ width of one key (which is actually 2em).
