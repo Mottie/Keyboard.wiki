@@ -1,3 +1,13 @@
+### Version 1.18.12 (7/18/2014)
+
+* Added an internal version number. Access it as follows: `$('#keyboard').data('keyboard').version`
+* Updated mousewheel plugin &amp; made code backwards compatible.
+* Added `byKeySet` to scramble extension to allow scrambling of just one keyset, then making all other keysets match it. Fixes [issue #288](https://github.com/Mottie/Keyboard/issues/288).
+
+### Version 1.18.11 (7/16/2014)
+
+* Scramble extension no longer breaks layout when initialized twice. Fixes [issue #283](https://github.com/Mottie/Keyboard/issues/283).
+
 ### Version 1.18.10 (7/8/2014)
 
 * Add Romanian keyboard layout. Thanks to [aflorea](https://github.com/aflorea) for all the work! See [pull request #285](https://github.com/Mottie/Keyboard/issues/285).
