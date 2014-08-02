@@ -1,4 +1,3 @@
-
 ## Add Action Keys
 
 * Add a keyaction function (e.g. `$.keyboard.keyaction.test = function(base){};`), or extend the variable to add more than one (e.g. `$.extend( $.keyboard.keyaction, { test : function(base){}, test2 : function(base){} });`)
@@ -80,7 +79,7 @@ $('#keyboard').keyboard({
 
 ```javascript
 $.keyboard.keyaction.enter = function(base){
-  if (base.el.tagName === "input") {
+  if (base.el.tagName === "INPUT") {
     base.accept();      // accept the content
     $('form').submit(); // submit form on enter
   } else {
