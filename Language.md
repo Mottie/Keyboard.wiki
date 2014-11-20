@@ -1,3 +1,15 @@
+The language definition within each layout file is set to the target the [ISO 639-1 code](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) for the language. For example, for the albanian language, the code is "sq".
+
+Each block within this language definition is described in more detail below.
+
+```js
+jQuery.keyboard.language.sq = {
+	display      : [Object],
+	wheelMessage : [String],
+	comboRegex   : [RegExp],
+	combos       : [Object],
+	rtl          : [Boolean]
+```
 
 ## **display** - [Object]
 
@@ -31,7 +43,7 @@
 * Message to tell users about the hidden feature.
 * This message is only added when a key on the keyboard is hovered over.
 * The text is added to the title attribute of the key, so if you want to have a tooltip attached to it. You will probably need a 'live' tooltip that targets the 'ui-keyboard-button' class.
-* Default message is `'Use mousewheel to see other keys'`.
+* The default (English) message is `'Use mousewheel to see other keys'`.
 
 
 ## **comboRegex** - [RegExp]
@@ -89,6 +101,8 @@
  http://ascii-table.com/keyboard.php/448 & http://www.google.com/webelements/ */
 
 jQuery.keyboard.layouts['albanian-qwertz'] = {
+	'name' : 'Albanian-qwertz',
+	'lang' : ['sq'],
 	'default' : [
 		"\\ 1 2 3 4 5 6 7 8 9 0 - = {bksp}",
 		"{tab} q w e r t z u i o p \u00e7 '",
@@ -114,6 +128,8 @@ jQuery.keyboard.layouts['albanian-qwertz'] = {
 
 /* based on http://ascii-table.com/keyboard.php/452 */
 jQuery.keyboard.layouts['albanian-qwerty'] = {
+	'name' : 'Albanian-qwerty',
+	'lang' : ['sq'],
 	'default' : [
 		"` 1 2 3 4 5 6 7 8 9 0 - = {bksp}",
 		"{tab} q w e r t y u i o p \u00eb '",
@@ -145,9 +161,9 @@ jQuery.keyboard.layouts['albanian-qwerty'] = {
 
 // Keyboard Language
 // please update this section to match this language and email me with corrections!
+// sq = ISO 639-1 code for Albanian
 // ***********************
-if (typeof(jQuery.keyboard.language) === 'undefined') { jQuery.keyboard.language = {}; }
-jQuery.keyboard.language.albanian = {
+jQuery.keyboard.language.sq = {
 	display : {
 		'a'      : '\u2714:Prano (Shift-Enter)', // check mark - same action as accept
 		'accept' : 'Prano:Prano (Shift-Enter)',

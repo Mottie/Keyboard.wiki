@@ -1,3 +1,43 @@
+### Version 1.19.0 (11/19/2014)
+
+* Core
+  * Check for jQuery UI before checking for the position utility. Fixes [issue #263](https://github.com/Mottie/Keyboard/issues/263).
+  * Add `maxInsert` option; when `true` it allows inserting characters at the caret when the max length is set. Fixes [issue #289](https://github.com/Mottie/Keyboard/issues/289).
+  * Fix tab navigation when `openOn` option is empty. Fixes [issue #275](https://github.com/Mottie/Keyboard/issues/275).
+  * Allow inline renaming of action keys; it works the same as the other non-action keys
+  * Remove mousewheel scrolling through keyset text for action keys
+  * Build will now ignore layout keys `name`, `lang` and `rtl`.
+  * Add `restricted` callback function. Fixes [issue #305](https://github.com/Mottie/Keyboard/issues/305).
+  * Add `reposition` option to automatically reposition the keyboard on window resize.
+  * Modified `reposition` option to ignore repositioning when the keyboard is not attached to the page 'body'. See [pull request #317](https://github.com/Mottie/Keyboard/pull/317). Thanks [eugenius](https://github.com/eugenius)!
+  * The `change` callback no longer keeps the last keyboard open. Fixes [issue #311](https://github.com/Mottie/Keyboard/issues/311) and [issue #308](https://github.com/Mottie/Keyboard/issues/308).
+  * Ensure preview variable is updated & keyboard is positioned properly when `usePreview` is `false`.
+  * Switching inputs (tab/enter navigation) now ignores disabled elements.
+  * Page no longer scrolls in Firefox upon initialization. Fixes [issue #213](https://github.com/Mottie/Keyboard/issues/213).
+  * Fix initial positioning when `usePreview` is `false`.
+
+* Caret
+  * Fix js error when using email/number inputs. Fixes [issue #309](https://github.com/Mottie/Keyboard/issues/309).
+  * Caret detect `selectionStart` in Firefox using alternate method. Fixes [issue #311](https://github.com/Mottie/Keyboard/issues/311).
+  * Caret position can again be set to zero. Fixes [issue #315](https://github.com/Mottie/Keyboard/issues/315).
+
+* Demo
+  * Fix Colemak demo; contenteditable not yet supported.
+  * Changed International demo to use a Bootstrap theme.
+  * Changed syntax highlighting script to prettify.
+
+* Layouts
+  * Updated all layouts to include an internal language definition.
+  * The language used in virtual keyboard keys now automatically switches to the layout set language; this can be overridden by the core `language` setting.
+  * Updated Russian layout. Thanks to James Newton via email.
+  * Add Serbian layout. Thanks to James Newton via email.
+  * Add an example template file (`_template.js`) for use as a starting template to add more language layouts.
+
+* Extensions
+  * Autocomplete extension: now works with jQuery v2.1+. Fixes [issue #291](https://github.com/Mottie/Keyboard/issues/291).
+  * Typing extension: add `lockTypeIn` option & fix javascript error while user types.
+  * Scramble extension: Keyboard no longer disappears when scramble initializes more than once. Fixes [issue #283](https://github.com/Mottie/Keyboard/issues/283).
+
 ### Version 1.18.12 (7/18/2014)
 
 * Added an internal version number. Access it as follows: `$('#keyboard').data('keyboard').version`
@@ -316,7 +356,7 @@
 	    ```
 
 	    Or, highlight a specific navigation key using the `navigateTo` trigger:
-	
+
 	    ```js
 	    // navigate to the third row and fourth key (zero-based indexes) - [ row, index ]
 	    $('#keyboard').trigger('navigateTo', [2,3]);
@@ -661,7 +701,7 @@
 * Added shift, alt and shift-alt keysets to meta keysets.
  * When adding these keysets to the layout, use `meta#`, `meta#-shift`, `meta#-alt` and `meta#-alt-shift`.
  * Enhancement request from [pascal-bach](https://github.com/pascal-bach) in [issue #17](https://github.com/Mottie/Keyboard/issues/17), thanks for the suggestion!
- * Updated the [Custom: Meta Sets](http://mottie.github.com/Keyboard/) demo to reflect these enhancements. 
+ * Updated the [Custom: Meta Sets](http://mottie.github.com/Keyboard/) demo to reflect these enhancements.
 
 ### Version 1.8.8 (8/11/2011)
 * Fixed a bug where multiple "alwaysOpen" keyboards would not switch focus.
@@ -698,7 +738,7 @@
     * Sorry if this breaks any extra coding you may have added, but I did it to provide a keyboard object with every event and make everything more consistent.
     * Previously you had to use "$(el).getkeyboard()" function inside of the event function to get the keyboard object.
     * In the event callback, the order is now (event, keyboard, elem). Where "event" is the event object, "keyboard" is the keyboard object and "elem" is the input element (non jQuery).
-    * The only event function that is different from the above order is the "beforeClose" event! The old order was (event, element, accepted). 
+    * The only event function that is different from the above order is the "beforeClose" event! The old order was (event, element, accepted).
     * The new order is now as in this example:
 
         ```js
@@ -800,7 +840,7 @@
             "k(m):title/tooltip \u03b5(69):lower_case_epsilon_(type_e) \u0395(69s):upper_case_epsilon_(type_E)"
 
     * `k` is the key value (\u03b5 in the example).
-    * `(m)` is the keyboard character code (69 from event.which value for "e" on the keyboard). 
+    * `(m)` is the keyboard character code (69 from event.which value for "e" on the keyboard).
     * `(ms)` is needed for shifted keys because the mapped numbers need to be unique. So shifted keysets must have a character code followed by an "s" (for shift).
     * `:title/tooltip` is the title/tooltip added to the key's title attribute and pops up when hovering over the key.
     * At this time, this functionality is limited to the default and shifted key sets. If alt or meta key sets are added, these keysets will be ignored; but only when direct typing on the keyboard (the virtual keyboard will still work as usual).
@@ -828,7 +868,7 @@
     ```js
     $('.ui-keyboard-input').bind('change', function(event, elemnt, keyEvent){
       var txt = event.type + ' event triggered on ' + $(elemnt).attr('name') +
-        '; key code = ' + (keyEvent.which !== 1 ? keyEvent.which : keyEvent.text); 
+        '; key code = ' + (keyEvent.which !== 1 ? keyEvent.which : keyEvent.text);
       console.debug(txt);
     });
     ```
@@ -839,7 +879,7 @@
 
 ### Version 1.7.5 (4/2/2011)
 
-* Keyboards in IE should no longer continue to expand with each opening of the keyboard - Fix for issue #6. 
+* Keyboards in IE should no longer continue to expand with each opening of the keyboard - Fix for issue #6.
 
 ### Version 1.7.4 (3/24/2011)
 
@@ -861,7 +901,7 @@
 
 ### Version 1.7 (2/25/2011)
 
-* Added `autoAccept` option which, if true, will automatically accept the preview window content when clicking outside the keyboard popup. 
+* Added `autoAccept` option which, if true, will automatically accept the preview window content when clicking outside the keyboard popup.
 * Added `change` callback/event which fires when the input has been changed (key clicked or manually added to the keyboard window).
 * Added input watermarks. Use HTML5 placeholder attribute, the script will emulate it if the browser doesn't support it.
 * Changed accepting content in input boxes from pressing enter to shift-enter (now the same as the textareas). This was changed to allow selecting items in the autocomplete popup when using the extension.
@@ -875,9 +915,9 @@
       var example = $('#example').getkeyboard();
       example
        .reveal()                   // opens the virtual keyboard (chainable)
-       .insertText('Hello World'); // instantly enters "Hello World" into the input area 
+       .insertText('Hello World'); // instantly enters "Hello World" into the input area
       // do something else here
-      // when done you can 
+      // when done you can
       example.accept();            // accepts the content & closes the keyboard
     ```
 

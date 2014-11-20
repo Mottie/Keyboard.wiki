@@ -60,9 +60,15 @@ Sections: <a href="#pagehead">Page Head</a> | <a href="#css">CSS</a> | <a href="
 ```js
 $('#keyboard').keyboard({
 
+  // set this to ISO 639-1 language code to override language set by the layout
+  // http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
+  // language defaults to "en" if not found
+  language     : null,
+  rtl          : false,
+
   // *** choose layout ***
   layout       : 'qwerty',
-  customLayout : { 'default': ['{cancel}'] },
+  customLayout : { 'normal': ['{cancel}'] },
 
   position     : {
     of : null, // optional - null (attach to input/textarea) or a jQuery object (attach elsewhere)
@@ -70,6 +76,9 @@ $('#keyboard').keyboard({
     at : 'center top',
     at2: 'center bottom' // used when "usePreview" is false (centers keyboard at bottom of the input/textarea)
   },
+
+  // allow jQuery position utility to reposition the keyboard on window resize
+  reposition   : true,
 
   // preview added above keyboard if true, original input/textarea used if false
   usePreview   : true,
@@ -119,7 +128,8 @@ $('#keyboard').keyboard({
     buttonDefault  : 'ui-state-default ui-corner-all', // default state
     buttonHover    : 'ui-state-hover',  // hovered button
     buttonAction   : 'ui-state-active', // Action keys (e.g. Accept, Cancel, Tab, etc); replaces "actionClass"
-    buttonDisabled : 'ui-state-disabled' // used when disabling the decimal button {dec}
+    buttonDisabled : 'ui-state-disabled', // used when disabling the decimal button {dec}
+    buttonEmpty    : 'ui-keyboard-empty' // empty button class name {empty}
   },
 
   // *** Useability ***
@@ -135,6 +145,10 @@ $('#keyboard').keyboard({
   // Check input against validate function, if valid the accept button is clickable;
   // if invalid, the accept button is disabled.
   acceptValid  : true,
+
+  // if acceptValid is true & the validate function returns a false, this option will cancel
+  // a keyboard close only after the accept button is pressed
+  cancelClose  : true,
 
   // Use tab to navigate between input fields
   tabNavigation: false,
@@ -160,11 +174,17 @@ $('#keyboard').keyboard({
   // if true it will stay active until pressed again
   stickyShift  : true,
 
+  // caret places at the end of any text
+  caretToEnd   : false,
+
   // Prevent pasting content into the area
   preventPaste : false,
 
   // Set the max number of characters allowed in the input, setting it to false disables this option
   maxLength    : false,
+
+  // allow inserting characters @ caret when maxLength is set
+  maxInsert    : true,
 
   // Mouse repeat delay - when clicking/touching a virtual keyboard key, after this delay the key
   // will start repeating
@@ -225,7 +245,7 @@ $('#keyboard')
   // keyboard plugin - see the full list of options above.
   .keyboard(options1)
   // jQuery UI autocomplete - go to http://jqueryui.com/demos/autocomplete/ for a complete list of options
-  .autocomplete(options2) 
+  .autocomplete(options2)
   // keyboard autocomplete extension, there are no options.
   .addAutocomplete();
 ```
@@ -236,7 +256,11 @@ $('#keyboard')
 // Setup: targeting a specific keyboard, or use $('.ui-keyboard-input') to target all
 $('#keyboard')
   .keyboard(options)
-  .addTyping();
+  .addTyping({
+    showTyping : true,  // if true, typing on the real keyboard will not highlight keys on the virtual keyboard
+    lockTypeIn : false, // prevent user typing WHILE using the typing simulator `.typeIn('foobar')`
+    delay      : 250    // change default simulated typing delay
+  });
 ```
 
 ```js
