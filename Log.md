@@ -1,3 +1,21 @@
+### Version 1.19.2 (12/26/2014)
+
+* Core
+  * Update keyboard languages before building.
+  * Reset active keysets when switching layouts.
+  * Restore contents of preview when swapping layouts.
+  * Fix clicking on mousewheel altered keys; empty keys are now ignored.
+* Layouts
+  * Fix mislabeled languages.
+  * Make corrections to Hindi layout. See [issue #323](https://github.com/Mottie/Keyboard/issues/323).
+  * Add Persian (Farsi) layout. Thanks to Majid R via email.
+  * Add layouts generated & modified from the [greywyvern virtual keyboard](http://www.greywyvern.com/code/javascript/keyboard).
+
+### Version 1.19.1 (11/20/2014)
+
+* Num layout now uses `{dec}` instead of a decimal point. Fixes [issue #318](https://github.com/Mottie/Keyboard/issues/318).
+* Save original settings, so scramble extension works properly. Fixes [issue #276](https://github.com/Mottie/Keyboard/issues/276).
+
 ### Version 1.19.0 (11/19/2014)
 
 * Core
