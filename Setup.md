@@ -1,6 +1,7 @@
-Sections: <a href="#pagehead">Page Head</a> | <a href="#css">CSS</a> | <a href="#html">HTML</a> | <a href="#script">Script</a> | <a href="#extensions">Extensions</a> ( <a href="#autocomplete">Autocomplete</a>, <a href="#typing">Typing</a>, <a href="#mobile">Mobile</a>, <a href="#navigation">Navigation</a>, <a href="#scramble">Scramble</a> )
+Sections: <a href="#pagehead">Page Head</a> | <a href="#css">CSS</a> | <a href="#html">HTML</a> | <a href="#script">Script</a> | <a href="#extensions">Extensions</a> ( <a href="#autocomplete">Autocomplete</a>, <a href="#typing">Typing</a>, <a href="#mobile">Mobile</a>, <a href="#navigation">Navigation</a>, <a href="#previewkeyset">Preview Keyset</a>, <a href="#scramble">Scramble</a> )
 
-## <a name="pagehead">**Page Head**</a>
+<a name="pagehead"></a>
+## **Page Head**
 
 ```html
 <!-- jQuery & jQueryUI + theme -->
@@ -12,42 +13,57 @@ Sections: <a href="#pagehead">Page Head</a> | <a href="#css">CSS</a> | <a href="
 <link href="css/keyboard.css" rel="stylesheet">
 <script src="js/jquery.keyboard.js"></script>
 
-<!-- keyboard optional extensions -->
+<!-- css for the preview keyset extension -->
+<link href="css/keyboard-previewkeyset.css" rel="stylesheet">
+
+<!-- keyboard optional extensions - include ALL (includes mousewheel) -->
+<script src="js/jquery.keyboard.extension-all.js"></script>
+<!-- or include individual extensions, as desired -->
+<!--
 <script src="js/jquery.mousewheel.js"></script>
 <script src="js/jquery.keyboard.extension-autocomplete.js"></script>
 <script src="js/jquery.keyboard.extension-typing.js"></script>
 <script src="js/jquery.keyboard.extension-mobile.js"></script>
 <script src="js/jquery.keyboard.extension-navigation.js"></script>
+<script src="js/jquery.keyboard.extension-previewkeyset.js"></script>
 <script src="js/jquery.keyboard.extension-scramble.js"></script>
+-->
 ```
 
-## <a name="css">**CSS**</a> (from the keyboard.css file)
+<a name="css"></a>
+## **CSS**
+
+Snippet from the keyboard.css file
 
 ```css
+/* keyboard - jQuery UI Widget */
 .ui-keyboard { padding: .3em; position: absolute; left: 0; top: 0; z-index: 16000; }
+.ui-keyboard-has-focus { z-index: 16001; }
 .ui-keyboard div { font-size: 1.1em; }
-.ui-keyboard-button { height: 2em; width: 2em; margin: .1em; cursor: pointer; overflow: hidden; }
-.ui-keyboard-button span { padding: 0; margin: 0; white-space:nowrap; }
+.ui-keyboard-button { height: 2em; min-width: 2em; margin: .1em; cursor: pointer; overflow: hidden; line-height: 2em; -moz-user-focus: ignore; }
+.ui-keyboard-button span { padding: 0; margin: 0; white-space:nowrap; display: inline-block; }
 .ui-keyboard-button-endrow { clear: left; }
-.ui-keyboard-widekey { width: 4em; }
-.ui-keyboard-space { width: 15em; text-indent: -999em; }
-/* width is calculated in IE, since 99% = 99% full browser width =( */
-.ui-keyboard-preview { text-align: left; margin: 0 0 3px 0; display: inline; width: 99%; }
-.ui-keyboard-keyset { text-align: center; }
+.ui-keyboard-space { width: 15em; }
+.ui-keyboard-space span, .ui-keyboard-empty span { font: 0/0 a; text-shadow: none; color: transparent; } /* see http://nicolasgallagher.com/another-css-image-replacement-technique/ */
+.ui-keyboard-preview-wrapper { text-align: center; }
+.ui-keyboard-preview { text-align: left; margin: 0 0 3px 0; display: inline; width: 99%;} /* width is calculated in IE, since 99% = 99% full browser width =( */
+.ui-keyboard-keyset { text-align: center; white-space: nowrap; }
 .ui-keyboard-input { text-align: left; }
 .ui-keyboard-input-current { -moz-box-shadow: 1px 1px 10px #00f; -webkit-box-shadow: 1px 1px 10px #00f; box-shadow: 1px 1px 10px #00f; }
-.ui-keyboard-input-placeholder { color: #888; }
-/* disabled or readonly inputs, or use input[disabled='disabled'] { color: #f00; } */
-.ui-keyboard-nokeyboard { color: #888; border-color: #888; }
-.ui-keyboard-button.disabled { opacity: 0.5; filter: alpha(opacity=50); } /* used by the acceptValid option to make the accept button appear faded */
+.ui-keyboard-placeholder { color: #888; }
+.ui-keyboard-nokeyboard { color: #888; border-color: #888; } /* disabled or readonly inputs, or use input[disabled='disabled'] { color: #f00; } */
+.ui-keyboard-spacer { display: inline-block; width: 1px; height: 0; }
+.ui-keyboard-input.light, .ui-keyboard-preview.light { color: #222; background: #ddd; }
+.ui-keyboard-input.dark, .ui-keyboard-preview.dark { color: #ddd; background: #222; }
 
 /* combo key styling - toggles diacritics on/off */
 .ui-keyboard-button.ui-keyboard-combo.ui-state-default { border-color: #ffaf0f; }
 
-/* jQuery Mobile specific definitions & media queries can be found in keyboard.css file, but not included here */
+/* jQuery Mobile specific definitions & media queries can be found in the keyboard.css file, but are not included here */
 ```
 
-## <a name="html">**HTML**</a>
+<a name="html"></a>
+## **HTML**
 
 ```html
 <!-- placeholder attribute adds a watermark to the input/textarea; if the
@@ -55,7 +71,10 @@ Sections: <a href="#pagehead">Page Head</a> | <a href="#css">CSS</a> | <a href="
 <textarea id="keyboard" placeholder="Enter Text..."></textarea>
 ```
 
-## <a name="script">**Script**</a> (showing defaults)
+<a name="script"></a>
+## **Script**
+
+Showing defaults
 
 ```js
 $('#keyboard').keyboard({
@@ -233,11 +252,15 @@ $('#keyboard').keyboard({
 });
 ```
 
-## <a name="extensions">**Extensions**</a>
+<a name="extensions"></a>
+# **Extensions**
 
 Make sure you include the appropriate extension script in the head (see the <a href="#pagehead">page head</a> section above)
 
-### <a name="autocomplete">**Autocomplete**</a> - integrate with jQuery UI Autocomplete
+<a name="autocomplete"></a>
+## **Autocomplete**
+
+Integrate with jQuery UI Autocomplete
 
 ```js
 // target a specific keyboard, or use $('.ui-keyboard-input') to target all
@@ -250,7 +273,10 @@ $('#keyboard')
   .addAutocomplete();
 ```
 
-### <a name="typing">**Typing**</a> - Simulate typing into the keyboard (tutorials or assist user input)
+<a name="typing"></a>
+## **Typing**
+
+Simulate typing into the keyboard (tutorials or assist user input)
 
 ```js
 // Setup: targeting a specific keyboard, or use $('.ui-keyboard-input') to target all
@@ -274,7 +300,10 @@ kb
   .typeIn('This is a test', 500, function(){ kb.accept(); });
 ```
 
-### <a name="mobile">**Mobile**</a> - switch keyboard theme to match jQuery Mobile theme styles
+<a name="mobile"></a>
+## **Mobile**
+
+Switch keyboard theme to match jQuery Mobile theme styles
 
 ```js
 // target a specific keyboard, or use $('.ui-keyboard-input') to target all
@@ -304,7 +333,10 @@ $('#keyboard')
   });
 ```
 
-### <a name="navigation">**Navigation**</a> - Allows navigating the virtual keyboard using the arrow keys (use F1 to toggle the mode)
+<a name="navigation"></a>
+## **Navigation**
+
+Allows navigating the virtual keyboard using the arrow keys (use F1 to toggle the mode).
 
 CSS needed to better highlight the action keys (shift, enter, accept, etc)
 
@@ -335,7 +367,56 @@ $('#keyboard')
   });
 ```
 
-### <a name="scramble">**Scramble**</a>
+<a name="previewkeyset"></a>
+## **Preview Keyset**
+
+Preview keyset adds data-attributes from selected keysets to every selected keyset.
+
+Include css from the included stylesheet (add to page head):
+
+```html
+<link href="../css/keyboard-previewkeyset.css" rel="stylesheet">
+```
+
+Javascript
+
+```js
+$('#keyboard')
+  .keyboard({
+    layout: 'international'
+  })
+  .previewKeyset({
+    sets : [ 'normal', 'shift', 'alt', 'alt-shift' ]
+  });
+```
+
+For the above example, the "a" key would have the following additional data-attributes included:
+
+```html
+<button class="ui-keyboard-button ui-keyboard-97" data-normal="a" data-shift="A" data-alt="á" data-alt-shift="Ä">
+  <span class="ui-keyboard-text">a</span>
+</button>
+```
+
+The preview is added using pure css via a content attribute setting. So all styling is controlled by the css.
+
+Note: The data-attribute for the keyset is *only* added if the keyset is included in the extension `sets` option.
+
+```css
+/* show mini-shift keyset with normal keyset */
+.ui-keyboard-keyset-normal .ui-keyboard-button::after {
+  content: attr(data-shift);
+  font-size: 0.6em;
+  color: #999;
+  position: absolute;
+  top: -1em;
+  left: 2px;
+  z-index: 200;
+}
+```
+
+<a name="scramble"></a>
+## **Scramble**
 
 Scramble targeted keyboard keys by row or entire keyset.
 
