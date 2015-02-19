@@ -41,7 +41,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Navigate extension](http://mottie.github.com/Keyboard/navigate.html) - A demo of the navigation extension; press F1 to toggle modes.
 * [Calculator](http://mottie.github.com/Keyboard/calculator.html) - My feeble attempt at making a scientific calculator.
 
-* [Keyboard Playground](http://jsfiddle.net/Mottie/MK947/)
+* [Keyboard Playground](http://jsfiddle.net/Mottie/egb3a1sk/)
 
 ## **More Demos**
 
@@ -55,7 +55,6 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 ### Custom keys
 * [Custom Action Key](http://jsfiddle.net/Mottie/MK947/36/) - Add double exclamation points (`!!`) to the action key name only in the layout to make the key stand out.
 * [Lock/unlock physical keyboard input](http://jsfiddle.net/Mottie/MK947/1011/) - see [issue #144](https://github.com/Mottie/Keyboard/issues/144).
-* [Lock/unlock keyboard](http://jsfiddle.net/Mottie/MK947/)
 
 ### Manipulating text
 * [Select Text](http://jsfiddle.net/Mottie/Em8sG/1247/) - Select all text when keyboard opens
