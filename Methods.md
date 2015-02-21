@@ -68,7 +68,7 @@ $('.ui-keyboard-input').bind('beforeClose', function(e, keyboard, el, accepted){
 });
 ```
 
-### Event namespacing
+### Event names
 
 * Any of the following triggered event names can be changed by modifying the following variable (v1.20.0+):
 
