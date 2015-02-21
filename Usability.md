@@ -1,11 +1,12 @@
 Options:
-<a href="#alwaysopen">alwaysOpen</a> | <a href="#stayopen">stayOpen</a> | <a href="#usepreview">usePreview</a> | 
-<a href="#autoaccept">autoAccept</a> | <a href="#lockinput">lockInput</a> | <a href="#restrictinput">restrictInput</a> | 
-<a href="#acceptvalid">acceptValid</a> | <a href="#tabnavigation">tabNavigation</a> | <a href="#enternavigation">enterNavigation</a> | 
-<a href="#entermod">enterMod</a> | <a href="#stopatend">stopAtEnd</a> | <a href="#appendlocally">appendLocally</a> | 
-<a href="#appendto">appendTo</a> | <a href="#stickyshift">stickyShift</a> | <a href="#preventpaste">preventPaste</a> | 
-<a href="#maxlength">maxLength</a> | <a href="#repeatdelay">repeatDelay</a> | <a href="#repeatrate">repeatRate</a> | 
-<a href="#resetdefault">resetDefault</a> | <a href="#openon">openOn</a> | <a href="#keybinding">keyBinding</a> | 
+<a href="#alwaysopen">alwaysOpen</a> | <a href="#stayopen">stayOpen</a> | <a href="#usepreview">usePreview</a> |
+<a href="#autoaccept">autoAccept</a> | <a href="#autoacceptonesc">autoAcceptOnEsc</a> | <a href="#lockinput">lockInput</a> |
+<a href="#restrictinput">restrictInput</a> | <a href="#acceptvalid">acceptValid</a> | <a href="#tabnavigation">tabNavigation</a> |
+<a href="#enternavigation">enterNavigation</a> | <a href="#entermod">enterMod</a> | <a href="#stopatend">stopAtEnd</a> |
+<a href="#appendlocally">appendLocally</a> | <a href="#appendto">appendTo</a> | <a href="#stickyshift">stickyShift</a> |
+<a href="#preventpaste">preventPaste</a> | <a href="#carettoend">caretToEnd</a> | <a href="#maxlength">maxLength</a> |
+<a href="#maxinsert">maxInsert</a> | <a href="#repeatdelay">repeatDelay</a> | <a href="#repeatrate">repeatRate</a> |
+<a href="#resetdefault">resetDefault</a> | <a href="#openon">openOn</a> | <a href="#keybinding">keyBinding</a> |
 <a href="#usecombos">useCombos</a> | <a href="#combos">combos</a>
 
 ## <a name="alwaysopen">**alwaysOpen**</a> - [Boolean]
@@ -39,6 +40,12 @@ Options:
 * Auto-accept content when clicking outside the keyboard (popup will close).
 * When set to false, clicking outside the keyboard will close and ignore the content in the preview window.
 * If true, clicking outside the keyboard or pressing escape will close the keyboard and accept the content from the preview window.
+* Default is `false`.
+
+## <a name="autoacceptonesc">**autoAcceptOnEsc**</a> - [Boolean]
+
+* Auto-accept content even if the user presses escape.
+* This option only works if `autoAccept` is `true`.
 * Default is `false`.
 
 ## <a name="lockinput">**lockInput**</a> - [Boolean]
@@ -124,8 +131,14 @@ Options:
 ## <a name="preventpaste">**preventPaste**</a> - [Boolean]
 
 * Prevents pasting content into the input/textarea by either (ctrl-v) or the right-click menu
-* When set to false, the user can paste content into the input/textarea. 
+* When set to false, the user can paste content into the input/textarea.
 * If true, then the user can not right click or open the context menu on the input/textarea, nor can they type in Ctrl-V to paste content into the area.
+* Default is `false`.
+
+## <a name="carettoend">**caretToEnd**</a> - [Boolean]
+* Positions the caret at the end of any text within the input when keyboard becomes visible.
+* When false, the caret should position at the caret location matching where the user clicked in the input/textarea, e.g. if "Waffles" is in the input, and the user clicks between the two f's, the keyboard will open and position the caret between the two f's in the preview window; at least in most modern browsers.
+* When true, the caret will always be positioned at the end when the keyboard becomes visible.
 * Default is `false`.
 
 ## <a name="maxlength">**maxLength**</a> - [Boolean/Number]
@@ -134,6 +147,11 @@ Options:
 * When set to false, there is no maximum length to the input.
 * If `maxLength` is a number, then the content is limited to that length.
 * Default is `false`.
+
+## <a name="maxinsert">**maxInsert**</a> - [Boolean]
+
+* Allow inserting characters at caret when `maxLength` value is set.
+* Default is `true`.
 
 ## <a name="repeatdelay">**repeatDelay**</a> - [Number]
 
@@ -253,7 +271,7 @@ Options:
 
     ( Note: the formatting of the above regex may be malformed by the syntax highlighter, you should see <code>$.keyboard.comboRegex = /([`~\^\"ao\u00b4])([a-z])/mig;</code> )
 
-## **visible**, **hidden**, **canceled** or **accepted** [Function]
+## **initialized**, **beforeVisible**, **visible**, **change**, **beforeClose**, **accepted**, **canceled**, **restricted**, **hidden** or **validate** [Function]
 
 * Callback function called.
 * See the Methods section for more details.

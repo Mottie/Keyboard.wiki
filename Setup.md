@@ -4,9 +4,14 @@ Sections: <a href="#pagehead">Page Head</a> | <a href="#css">CSS</a> | <a href="
 ## **Page Head**
 
 ```html
-<!-- jQuery & jQueryUI + theme -->
-<link href="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/themes/ui-lightness/jquery-ui.css" rel="stylesheet">
+<!-- jQuery -->
 <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.6/jquery.min.js"></script>
+
+<!-- jQuery UI theme or Bootstrap (optional, if you create a custom theme) -->
+<link href="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/themes/ui-lightness/jquery-ui.css" rel="stylesheet">
+<link href="css/bootstrap.min.css" rel="stylesheet">
+
+<!-- jQuery UI position utility (optional, if you position the keyboard yourself) -->
 <script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/jquery-ui.min.js"></script>
 
 <!-- keyboard widget css & script -->
@@ -82,8 +87,7 @@ $('#keyboard').keyboard({
   // set this to ISO 639-1 language code to override language set by the layout
   // http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
   // language defaults to "en" if not found
-  language     : null,
-  rtl          : false,
+  language     : null, // string or array
 
   // *** choose layout ***
   layout       : 'qwerty',
@@ -154,6 +158,8 @@ $('#keyboard').keyboard({
   // *** Useability ***
   // Auto-accept content when clicking outside the keyboard (popup will close)
   autoAccept   : false,
+  // Auto-accept content even if the user presses escape (only works if `autoAccept` is `true`)
+  autoAcceptOnEsc : false,
 
   // Prevents direct input in the preview window when true
   lockInput    : false,
@@ -193,7 +199,7 @@ $('#keyboard').keyboard({
   // if true it will stay active until pressed again
   stickyShift  : true,
 
-  // caret places at the end of any text
+  // caret placed at the end of any text when keyboard becomes visible
   caretToEnd   : false,
 
   // Prevent pasting content into the area
@@ -230,13 +236,15 @@ $('#keyboard').keyboard({
 
   // *** Methods ***
   // Callbacks - add code inside any of these callback functions as desired
-  initialized : function(e, keyboard, el) {},
-  visible     : function(e, keyboard, el) {},
-  change      : function(e, keyboard, el) {},
-  beforeClose : function(e, keyboard, el, accepted) {},
-  accepted    : function(e, keyboard, el) {},
-  canceled    : function(e, keyboard, el) {},
-  hidden      : function(e, keyboard, el) {},
+  initialized   : function(e, keyboard, el) {},
+  beforeVisible : function(e, keyboard, el) {},
+  visible       : function(e, keyboard, el) {},
+  change        : function(e, keyboard, el) {},
+  beforeClose   : function(e, keyboard, el, accepted) {},
+  accepted      : function(e, keyboard, el) {},
+  canceled      : function(e, keyboard, el) {},
+  restricted    : function(e, keyboard, el) {},
+  hidden        : function(e, keyboard, el) {},
 
   switchInput : null, // called instead of base.switchInput
 

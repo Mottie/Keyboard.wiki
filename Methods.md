@@ -2,48 +2,64 @@ Sections: <a href="#callbacks">Event Callbacks</a> | <a href="#switchinput">swit
 
 ## <a name="callbacks">**visible**, **hidden**, **change**, **beforeClose**, **canceled** or **accepted** callbacks</a> - [Function]
 
-* Callbacks / Triggered Events:
-
-    * `initialized.keyboard` - Event called immediately after the keyboard has been initialized for the first time.
-    * `beforeVisible.keyboard` - Event called before the keyboard is made visible, and before being positioned by the position utility (if used)
-    * `visible.keyboard` - Event called when the virtual keyboard is visible.
-    * `change` - Event called **after** the virtual keyboard content has been accepted or canceled (non-namespaced event).
-    * `change.keyboard` - Event called with **every** change in the virtual keyboard input (key clicked or manual input).
-    * `beforeClose.keyboard` - Event called when the keyboard is about to close
-      * This event has an additional variable which indicates if the content was accepted or ignored. Example added below.
-      * This event occurs before the accept or cancelled events, but after the content has been validated.
-    * `accepted.keyboard` - Event called when the accept button on the virtual keyboard is pressed.
-    * `canceled.keyboard` - Event called when the virtual keyboard was closed without accepting any changes.
-    * `hidden.keyboard` - Event called when the virtual keyboard is hidden.
+### Callbacks
 
 * Add a function to any or all of these callbacks in the initialization code as seen in the example below.
-* When binding to an event, make sure you include the namespace '.keyboard' (e.g. "accepted.keyboard")
-* `e` is the event variable - `e.target` is the same object as `el`.
-* `keyboard` is the keyboard data object which you can also access using `$('#keyboard').getkeyboard()`
-* `el` in the example below is the `#keyboard` object (non-jQuery object). Use value to get the input/textarea content. Use `el.keyboard` to access the popup keyboard object.
 
-### Callbacks
+  * `initialized`
+  * `beforeVisible`
+  * `visible`
+  * `hidden`
+  * `canceled`
+  * `accepted`
+  * `beforeClose`
+  * `restricted`
 
 ```javascript
 // Using Callbacks
 $('#keyboard').keyboard({
-	accepted : function(e, keyboard, el){
+	accepted : function(event, keyboard, el){
 		alert('The content "' + el.value + '" was accepted!');
 	}
 });
 ```
 
+* Parameters:
+  * `event` is the event variable - `event.target` is the same object as `el`.
+  * `keyboard` is the keyboard data object which you can also access using `$('#keyboard').getkeyboard()`
+  * `el` is the `#keyboard` object (DOM object). Use value to get the input/textarea content. Use `el.keyboard` to access the popup keyboard object.
+
 ### Events
+
+* Triggered Events (all namespacing removed v1.21.0):
+
+  * `initialized` - Event called immediately after the keyboard has been initialized for the first time.
+  * `beforeVisible` - Event called before the keyboard is made visible, and before being positioned by the position utility (if used)
+  * `visible` - Event called when the virtual keyboard is visible.
+  * `change` - Event called **after** the virtual keyboard content has been accepted or canceled (non-namespaced event).
+  * `keyboardChange` - Event called with **every** change in the virtual keyboard input (key clicked or manual input) (changed v1.21.0)
+  * `beforeClose` - Event called when the keyboard is about to close
+    * This event has an additional variable which indicates if the content was accepted or ignored. Example added below.
+    * This event occurs before the accept or cancelled events, but after the content has been validated.
+  * `accepted` - Event called when the accept button on the virtual keyboard is pressed.
+  * `canceled` - Event called when the virtual keyboard was closed without accepting any changes.
+  * `hidden` - Event called when the virtual keyboard is hidden.
+  * `inactive` - Event called when the virtual keyboard loses focus but is always open (called instead of `hidden`).
+  * `restricted` - Event called when the `restrictInput` is `true` and the user types in a restricted value.
+  * `keysetChange` - Event called when the user changes the keyset.
+
+* Prior to v1.21.0, the only events that **did not** included a `.keyboard` namespace were: `restricted` & `change`.
+* The `change.keyboard` event was renamed to `keyboardChange` to prevent event conflicts.
 
 ```javascript
 // Using triggered events - set up to target all inputs on the page!
-$('.ui-keyboard-input').bind('accepted.keyboard', function(e, keyboard, el){
+$('.ui-keyboard-input').bind('accepted', function(e, keyboard, el){
 	var txt = 'Input ID of ' + el.id + ' has the accepted content of ' + el.value;
 	alert(txt);
 });
 
 // Binding to the "beforeClose" event - it has an extra parameter ("accepted")
-$('.ui-keyboard-input').bind('beforeClose.keyboard', function(e, keyboard, el, accepted){
+$('.ui-keyboard-input').bind('beforeClose', function(e, keyboard, el, accepted){
 	var txt = "Virtual Keyboard for " + el.id + " is about to close, and it's contents were ";
 	txt += (accepted ? 'accepted' : 'ignored');
 	txt += '. Current content = ' + el.value;
@@ -51,6 +67,33 @@ $('.ui-keyboard-input').bind('beforeClose.keyboard', function(e, keyboard, el, a
 	alert(txt);
 });
 ```
+
+### Event namespacing
+
+* If the event namespace requirements are too strict and do not meet your needs, you can change the triggered event name by modifying the following variable (v1.20.0+):
+
+```js
+$.keyboard.events = {
+	// keyboard events
+	kbChange        : 'keyboardChange',
+	kbBeforeClose   : 'beforeClose',
+	kbBeforeVisible : 'beforeVisible',
+	kbVisible       : 'visible',
+	kbInit          : 'initialized',
+	kbInactive      : 'inactive',
+	kbHidden        : 'hidden',
+	kbRepeater      : 'repeater',
+	kbKeysetChange  : 'keysetChange',
+	// input events
+	inputAccepted   : 'accepted',
+	inputCanceled   : 'canceled',
+	inputChange     : 'change',
+	inputRestricted : 'restricted'
+};
+```
+
+* All of the above events are triggered on the input/textarea element.
+* There is one exception, the `kbRepeater` evnet which is triggered on the key being held down. This allows it to repeat the key within the input/textarea.
 
 ## <a name="switchinput">**switchInput**</a> - [Function]
 

@@ -1,4 +1,4 @@
-Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a> (  <a href="#action">action keys</a> | <a href="#meta">meta Keys</a> | <a href="#spacers">spacers</a> | <a href="#naming">key names</a> ) | <a href="#position">position</a> | <a href="#css">css</a> | <a href="#deprecated">deprecated</a> | <a href="#contribute">contribute a layout</a>
+Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a> (  <a href="#action">action keys</a> | <a href="#meta">meta Keys</a> | <a href="#spacers">spacers</a> | <a href="#naming">key names</a> ) | <a href="#position">position</a> | <a href="#reposition">reposition</a> | <a href="#css">css</a> | <a href="#deprecated">deprecated</a> | <a href="#contribute">contribute a layout</a>
 
 ## <a name="layout">**layout**</a> - [String]
 
@@ -205,6 +205,12 @@ Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a
 
 * For more information see the jQuery UI position utility [[documents|http://jqueryui.com/demos/position/]].
 * The default settings are shown above.
+
+## <a name="reposition">**reposition**</a> - [Boolean]
+
+* Allow jQuery UI position utility to reposition the keyboard on window resize.
+* This only applies if the `postion` option is not `false` and the jQuery UI position utility is included on the page.
+* Default setting is `true`.
 
 ## <a name="css">**css**</a> - [Object]
 

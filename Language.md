@@ -11,6 +11,11 @@ jQuery.keyboard.language.sq = {
 	rtl          : [Boolean]
 ```
 
+
+## **language** [String]
+* If set to a matching ISO 639-1 code, the language setting from that language will override the layout set language.
+* Default is `null` to allow the layout set language to be used.
+
 ## **display** - [Object]
 
 * Button language / symbol options

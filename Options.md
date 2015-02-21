@@ -3,11 +3,13 @@
 
 * `layout` - [String] Specify which keyboard layout to use.
 * `customLayout` - [Array] Specify a custom layout.
-* `position` [Object] Set keyboard positioning.
+* `position` [Object] or [Boolean] Set keyboard positioning; set to it `false` to not use jQuery UI positioning utility.
+* `reposition` [Boolean] Allow jQuery UI position utility to reposition the keyboard on window resize.
 * `css` - [Object] Class names used to make the keyboard work with jQuery UI theming.
 
 ## [[Language]]
 
+* `language` - [Array] or [String] Set this to the ISO 639-1 language code to override the language set by the layout (defaults to "en")
 * `display` - [Object] Button language / symbol options.
 * `wheelMessage` - [String] Message to tell users about the hidden feature.
 
@@ -18,6 +20,7 @@
 * `stayOpen` - [Boolean] Keyboard remains open when input loses focus.
 * `usePreview` - [Boolean] Include a preview input or use the original.
 * `autoAccept` - [Boolean] Auto-accept content when clicking outside the keyboard (popup will close)
+* `autoAcceptOnEsc` - [Boolean] Auto-accept content even if the user presses escape (only works if `autoAccept` is `true`)
 * `lockInput` - [Boolean] Allow access to the preview window from outside the virtual keyboard.
 * `restrictInput` - [Boolean] Prevents keys not in the displayed keyboard from being typed in the input area.
 * `acceptValid` - [Boolean] Check input against validate function; toggles the accept button (disabled if invalid).
@@ -30,7 +33,9 @@
 * `appendTo` - [String] or [Object] jQuery selector string or object pointing to where you want the keyboard to be appended.
 * `stickyShift` - [Boolean] Shift key stays active until it is clicked again
 * `preventPaste` - [Boolean] Prevents pasting content into the input/textarea by either (ctrl-v) or the right-click menu.
+* `caretToEnd` [Boolean] Caret placed at the end of any text when keyboard becomes visible.
 * `maxLength` - [Boolean/Number] Set a maximum length to the content.
+* `maxInsert` - [Boolean] Allow inserting characters at caret when `maxLength` is set.
 * `repeatDelay` - [Number] Time in milliseconds to pause before starting key repeat (mouse/touch only).
 * `repeatRate` - [Number] Rate of characters per second to add mouse/touch keys to the input area.
 * `resetDefault` - [Boolean] Resets the visible keyset to the default when the keyboard opens.
