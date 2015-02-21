@@ -70,7 +70,7 @@ $('.ui-keyboard-input').bind('beforeClose', function(e, keyboard, el, accepted){
 
 ### Event namespacing
 
-* If the event namespace requirements are too strict and do not meet your needs, you can change the triggered event name by modifying the following variable (v1.20.0+):
+* Any of the following triggered event names can be changed by modifying the following variable (v1.20.0+):
 
 ```js
 $.keyboard.events = {
@@ -90,6 +90,16 @@ $.keyboard.events = {
 	inputChange     : 'change',
 	inputRestricted : 'restricted'
 };
+```
+
+Please do not omit any of the definitions above, if you only want to rename a few event names, use jQuery `$.extend()`:
+
+```js
+$.extend($.keyboard.events, {
+	kbInit    : 'keyboard-has-initialized-prepare-for-world-domination',
+	kbVisible : 'rawr-here-we-go',
+	kbHidden  : 'okay-maybe-next-week'
+});
 ```
 
 * All of the above events are triggered on the input/textarea element.
