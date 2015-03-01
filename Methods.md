@@ -252,6 +252,7 @@ Note that if the variable has a `$` in it's name, then it is a jQuery object.
 * `keyboard.altActive` - `true` when the alt key is active; `false` when not active.
 * `keyboard.metaActive` - `false` when the meta key is no active, and contains the meta key name when it is active (e.g. `meta99`)
 * `keyboard.capsLock` - `true` when the caps lock key is active; `false` when not active. Please note that this particular value is not 100% reliable as it isn't possible to detect the actual state of this key.
+* `keyboard.enabled` - `true` when the keyboard (all keys and preview) are enabled; set to `false` then call the `keyboard.toggle()` function to disable the keyboard keys & input.
 
 ## <a name="functions">**Callback Functions**</a>
 
@@ -325,6 +326,12 @@ Most of these functions are NOT chainable, except for the reveal function (i.e. 
     keyboard.altActive = keyboard.shiftActive = false;
     keyboard.showKeySet({ name : "meta2" });
     ```
+
+### toggle
+
+* Use `keyboard.toggle()`
+* This function sets the keyboard state to match the `keyboard.enabled` state; when `false`, all keys (except the toggle key) & input are disabled.
+* Add a `{toggle}` button to your layout to allow the user to change this state.
 
 ### destroy
 

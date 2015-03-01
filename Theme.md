@@ -33,7 +33,6 @@
     .ui-keyboard-placeholder { color: #aaa; }
     ```
 
-
 * The basic keyboard markup is as follows, using the basic QWERTY layout (**Note** this format was changed in version 1.8.3):
 
 ```html

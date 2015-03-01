@@ -1,3 +1,11 @@
+### Version 1.21.1 (2/28/2015)
+
+* Add toggle action key
+  * Allows enabling or disabling all keyboard keys & preview input.
+  * Button uses base64 encoded svgs for its icon (included in the css/images directory).
+  * Fulfills [issue #281](https://github.com/Mottie/Keyboard/issues/281).
+* Autocomplete: Fix event error & caret repositioning issue.
+
 ### Version 1.21.0 (2/21/2015)
 
 * Removed namespacing requirements from all event bindings **POSSIBLE BREAKING CHANGE**

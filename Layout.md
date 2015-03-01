@@ -80,6 +80,7 @@ Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a
     * `{sp:#}` - (optional) Replace # with a numerical value, adds blank space in the keyboard. A value of 1 ~ width of one key (which is actually 2em).
     * `{space}` - (optional) Spacebar
     * `{t}`, `{tab}` - (optional) Tab. {t} is the narrow tab key.
+    * `{toggle}` - (optional) Enable or disable the keyboard.
 
 * <a name="meta">Meta keys</a>
 

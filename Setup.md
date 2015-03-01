@@ -57,14 +57,20 @@ Snippet from the keyboard.css file
 .ui-keyboard-input-current { -moz-box-shadow: 1px 1px 10px #00f; -webkit-box-shadow: 1px 1px 10px #00f; box-shadow: 1px 1px 10px #00f; }
 .ui-keyboard-placeholder { color: #888; }
 .ui-keyboard-nokeyboard { color: #888; border-color: #888; } /* disabled or readonly inputs, or use input[disabled='disabled'] { color: #f00; } */
-.ui-keyboard-spacer { display: inline-block; width: 1px; height: 0; }
+.ui-keyboard-spacer { display: inline-block; width: 1px; height: 0; cursor: default; }
 .ui-keyboard-input.light, .ui-keyboard-preview.light { color: #222; background: #ddd; }
 .ui-keyboard-input.dark, .ui-keyboard-preview.dark { color: #ddd; background: #222; }
 
 /* combo key styling - toggles diacritics on/off */
 .ui-keyboard-button.ui-keyboard-combo.ui-state-default { border-color: #ffaf0f; }
 
-/* jQuery Mobile specific definitions & media queries can be found in the keyboard.css file, but are not included here */
+/* (in)valid inputs */
+button.ui-keyboard-accept.ui-keyboard-valid-input { border-color: #0c0; background: #080; color: #fff; }
+button.ui-keyboard-accept.ui-keyboard-valid-input:hover { background: #0a0; }
+button.ui-keyboard-accept.ui-keyboard-invalid-input { border-color: #c00; background: #800; color: #fff; opacity: 0.5; filter: alpha(opacity=50); }
+button.ui-keyboard-accept.ui-keyboard-invalid-input:hover { background: #a00; }
+
+/* jQuery Mobile specific definitions, toggle button image definitions & media queries can be found in the keyboard.css file, but are not included here */
 ```
 
 <a name="html"></a>
@@ -139,7 +145,8 @@ $('#keyboard').keyboard({
     'sign'   : '\u00b1:Change Sign',  // +/- sign for num pad
     'space'  : '&nbsp;:Space',
     't'      : '\u21e5:Tab',          // right arrow to bar (used since this virtual keyboard works with one directional tabs)
-    'tab'    : '\u21e5 Tab:Tab'       // \u21b9 is the true tab symbol (left & right arrows)
+    'tab'    : '\u21e5 Tab:Tab',      // \u21b9 is the true tab symbol (left & right arrows)
+    'toggle' : ' ',                   // replaced by an image
   },
 
   // Message added to the key title while hovering, if the mousewheel plugin exists

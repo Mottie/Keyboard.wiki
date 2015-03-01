@@ -162,7 +162,8 @@ Notes
         'sign'   : '\u00b1:Change Sign',  // +/- sign for num pad
         'space'  : '&nbsp;:Space',
         't'      : '\u21e5:Tab',          // right arrow to bar (used since this virtual keyboard works with one directional tabs)
-        'tab'    : '\u21e5 Tab:Tab'       // \u21b9 is the true tab symbol (left & right arrows)
+        'tab'    : '\u21e5 Tab:Tab',      // \u21b9 is the true tab symbol (left & right arrows)
+        'toggle' : ' ',                   // replaced by an image
       },
       // Message added to the key title while hovering, if the mousewheel plugin exists
       wheelMessage : 'Use mousewheel to see other keys',

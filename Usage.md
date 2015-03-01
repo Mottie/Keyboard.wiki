@@ -50,5 +50,18 @@ $('button.open').click(function(){
 });
 ```
 
+### Dynamically enable or disable the keyboard keys & input
+
+Add a `{toggle}` button to your keyboard, or if your keyboard is always open, you can add an external button to toggle the keyboard state:
+
+```js
+$('button.toggle').click(function(){
+  var keyboard = $('#keyboard').getkeyboard();
+  // if keyboard.enable = false, all keys & preview will be disabled
+  keyboard.enable = !keyboard.enable;
+  keyboard.toggle();
+});
+```
+
 ***
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

@@ -42,6 +42,7 @@ jQuery.keyboard.language.sq = {
     * `'space'  : '&nbsp;:Space'` - Space button text
     * `'t'      : '\u21e5:Tab'` - Alternate tab button - unicode for right arrow to bar (used since only one directional tabs available)
     * `'tab'    : '\u21e5 Tab:Tab'` - Tab button text (Note: \u21b9 is the true tab symbol (left & right arrows) but not used here)
+    * `'toggle' : ' '` - Toggle keyboard (replaced by a background image; used to enable or disable all keys & input)
 
 ## **wheelMessage** - [String]
 
@@ -188,7 +189,8 @@ jQuery.keyboard.language.sq = {
 		'sign'   : '\u00b1:Ndryshimi Regjistrohu',  // +/- sign for num pad
 		'space'  : '&nbsp;:Hapësirë',
 		't'      : '\u21e5:Tab',          // right arrow to bar (used since this virtual keyboard works with one directional tabs)
-		'tab'    : '\u21e5 Tab:Tab'       // \u21b9 is the true tab symbol (left & right arrows)
+		'tab'    : '\u21e5 Tab:Tab',      // \u21b9 is the true tab symbol (left & right arrows)
+		'toggle' : ' ',                   // replaced by an image
 	},
 	// Message added to the key title while hovering, if the mousewheel plugin exists
 	wheelMessage : 'P\u00ebrdorimi mousewheel p\u00ebr t\u00eb par\u00eb \u00e7el\u00ebsat e tjera',
