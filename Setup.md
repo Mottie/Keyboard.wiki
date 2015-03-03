@@ -456,9 +456,9 @@ $('#keyboard')
 <a name="extender"></a>
 ## **Extender**
 
-Extender allows adding an extra keyset (numpad by default) togglable.
+Extender allows adding an extra togglable keyset (numpad by default).
 
-* This extension includes a `'numpad'` layout
+* This extension includes a `'numpad'` layout.
 * Include the `{extender}` button in your layout to allow the user to toggle the extender layout.
 * Set the `layout` option to use any layout, but **only the normal keyset will be added**.
 * The `showing` option sets the current (or initial) view of the extender layout.
