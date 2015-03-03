@@ -1,3 +1,16 @@
+### Version 1.21.2 (3/3/2015)
+
+* Toggle action key icon css tweaks
+* Core:
+  * Add save caret position function - used to save caret position, especially after the visible event. Fixes [issue #331](https://github.com/Mottie/Keyboard/issues/331).
+  * General code cleanup.
+* Extender extension
+  * Added to allow toggling an extra layout.
+  * The main example allows toggling of a 'numpad' (new layout with extension).
+  * Any layout can be used, but only the "normal" keyset will be added.
+  * See [the demo here](http://mottie.github.io/Keyboard/docs/extender.html).
+  * The [documentation can be found here](https://github.com/Mottie/Keyboard/wiki/Setup#wiki-extender).
+
 ### Version 1.21.1 (2/28/2015)
 
 * Add toggle action key

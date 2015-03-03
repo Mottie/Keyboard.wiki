@@ -32,6 +32,7 @@ Sections: <a href="#pagehead">Page Head</a> | <a href="#css">CSS</a> | <a href="
 <script src="js/jquery.keyboard.extension-navigation.js"></script>
 <script src="js/jquery.keyboard.extension-previewkeyset.js"></script>
 <script src="js/jquery.keyboard.extension-scramble.js"></script>
+<script src="js/jquery.keyboard.extension-extender.js"></script>
 -->
 ```
 
@@ -70,7 +71,12 @@ button.ui-keyboard-accept.ui-keyboard-valid-input:hover { background: #0a0; }
 button.ui-keyboard-accept.ui-keyboard-invalid-input { border-color: #c00; background: #800; color: #fff; opacity: 0.5; filter: alpha(opacity=50); }
 button.ui-keyboard-accept.ui-keyboard-invalid-input:hover { background: #a00; }
 
-/* jQuery Mobile specific definitions, toggle button image definitions & media queries can be found in the keyboard.css file, but are not included here */
+/* jQuery Mobile specific definitions
+ * Toggle button image definitions
+ * Extender button image
+ * Media queries can be found in the keyboard.css file,
+ * but are not included here
+ */
 ```
 
 <a name="html"></a>
@@ -445,6 +451,50 @@ $('#keyboard')
     byRow         : true,       // randomize by row, otherwise randomize all keys
     randomizeOnce : true        // if true, randomize only once on keyboard visible
   });
+```
+
+<a name="extender"></a>
+## **Extender**
+
+Extender allows adding an extra keyset (numpad by default) togglable.
+
+* This extension includes a `'numpad'` layout
+* Include the `{extender}` button in your layout to allow the user to toggle the extender layout.
+* Set the `layout` option to use any layout, but **only the normal keyset will be added**.
+* The `showing` option sets the current (or initial) view of the extender layout.
+  * Use `$('#keyboard').data('keyboard').extender_toggle()` to toggle the current view.
+  * Or, `$('#keyboard').data('keyboard').extender_toggle(set)` where `set` is either `true` or `false` to set the view.
+* Set `reposition` to `true` to automatically reposition the keyboard. This option only works,
+  * after the extender layout view has toggled.
+  * if the main plugin `repostiion` option is `true`, `appendTo` is set to `'body'` (default), and jQuery UI position utility has been included.
+* Extra css has been included in the keyboard.css file.
+  * If using a lighter layout, you can uncomment out the `fill: #111` background image.
+  * To change the color of the icon, modify the fill & stroke colors of the `keyboard.svg` in the `css/images` folder in your text editor, then encode it using [this site](https://www.base64encode.org/).
+
+```js
+$('#keyboard').keyboard({
+  layout: 'custom',
+  customLayout : {
+    'normal': [
+      '` 1 2 3 4 5 6 7 8 9 0 - = {bksp}',
+      '{tab} q w e r t y u i o p [ ] \\',
+      'a s d f g h j k l ; \' {enter}',
+      '{shift} z x c v b n m , . / {shift}',
+      '{accept} {space} {cancel} {extender}'
+    ],
+    'shift': [
+      '~ ! @ # $ % ^ & * ( ) _ + {bksp}',
+      '{tab} Q W E R T Y U I O P { } |',
+      'A S D F G H J K L : " {enter}',
+      '{shift} Z X C V B N M < > ? {shift}',
+      '{accept} {space} {cancel} {extender}'
+    ]
+  }
+}).addExtender({
+  layout     : 'numpad',
+  showing    : false,
+  reposition : true
+});
 ```
 
 ***
