@@ -1,3 +1,13 @@
+### Version 1.21.3 (3/5/2015)
+
+* Add Extender extension.
+  * It allows toggling an extra layout (e.g. numpad) next to the keysets ([demo](http://mottie.github.io/Keyboard/docs/extender.html)).
+  * Any layout can be used, but only the "normal" (previously "default") keyset will be visible.
+  * See [the documentation](https://github.com/Mottie/Keyboard/wiki/Setup#extender) for more details.
+* Add 93 more layouts.
+  * All generated from [Microsoft Windows Keyboard Layouts](https://msdn.microsoft.com/en-us/goglobal/bb964651).
+  * [Demo provided](http://mottie.github.io/Keyboard/docs/layouts3.html).
+
 ### Version 1.21.2 (3/3/2015)
 
 * Toggle action key icon css tweaks
