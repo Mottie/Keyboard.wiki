@@ -243,6 +243,15 @@ Note that if the variable has a `$` in it's name, then it is a jQuery object.
 * `keyboard.$preview.val()` - always get the current keyboard content using this method
 * `keyboard.originalContent` - contains the text from the input/textarea before the keyboard opened.
 * `keyboard.options.{option}` - access any of the options; try not to modify them from here as it may break the keyboard.
+* `keyboard.last` - contains information about the last key pressed
+  * `start` - caret start position
+  * `end` - caret end position
+  * `$key` - jQuery object of the last key pressed (empty array if physical keyboard was used)
+  * `key` - text of last key pressed (may not reflect accurately if mousewheel was used)
+  * `val` - last preview input value
+  * `keyset` - array of keyset states for: `[ shift, alt, meta ]` keys
+  * `event` - last keyboard event (either `keypress`, `mousedown` or `touchstart`).
+  * `eventTime` - time of last event, likely not the same as the `keyboard.last.event.timeStamp` value.
 
 ### States
 
