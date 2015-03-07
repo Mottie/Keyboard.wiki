@@ -51,6 +51,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Enter serial number in sequence](http://jsfiddle.net/MK947/1030/) - see [issue #172](https://github.com/Mottie/Keyboard/issues/172).
 * [Bootstrap theme](http://jsfiddle.net/Mottie/MK947/1837/) - This demo shows how you can use Bootstrap class names to style your keyboard.
 * [Make keyboard draggable](http://jsfiddle.net/Mottie/MK947/2383/) - add a bar across the top of the keyboard and use that as a handle to make the keyboard draggable.
+* [Swap layout based on external link](http://jsfiddle.net/Mottie/egb3a1sk/123/) - see [issue #333](https://github.com/Mottie/Keyboard/issues/333).
 
 ### Custom keys
 * [Custom Action Key](http://jsfiddle.net/Mottie/MK947/36/) - Add double exclamation points (`!!`) to the action key name only in the layout to make the key stand out.

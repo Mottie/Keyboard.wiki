@@ -34,8 +34,13 @@ jQuery.keyboard.language.sq = {
     * `'combo'  : '\u00f6:Toggle Combo Keys'` - Toggle combo (diacritic) key
     * `'dec'    : '.:Decimal'` - Decimal point for num pad (optional), change '.' to ',' for European format
     * `'e'      : '\u21b5:Enter'` - Alternate enter button - unicode for down, then left arrow (enter symbol)
+    * `'empty'  : '\u00a0'` - Empty button (non-breaking space)
     * `'enter'  : 'Enter:Enter'` - Enter button text
+    * `'left'   : '\u2190'` - Left arrow (move caret)
     * `'lock'   : '\u21ea Lock:Caps Lock'` - Caps lock button - unicode for double lined up arrow
+    * `'next'   : 'Next \u21e8'` - Go to next input/textarea
+    * `'prev'   : '\u21e6 Prev'` - Go to previous input/textarea
+    * `'right'  : '\u2192'` - Right arrow (move caret)
     * `'s'      : '\u21e7:Shift'` - Alternate shift button - unicode for a thick up arrow
     * `'shift'  : 'Shift:Shift'` - Shift button text
     * `'sign'   : '\u00b1:Change Sign'` - Change sign (used in num pad) - unicode for a +- symbol

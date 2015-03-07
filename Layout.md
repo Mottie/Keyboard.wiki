@@ -9,6 +9,7 @@ Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a
 * `'dvorak'` - Dvorak Simplified layout.
 * `'colemak'` - Colemak layout.
 * `'num'` - Numerical (ten-key) layout.
+* `'numpad'` - Numerical layout with left & right caret keys (added by extender extension).
 * `'custom'` - Uses a custom layout as defined by the `customLayout` option.
 * Default value is `'qwerty'`
 
@@ -62,17 +63,20 @@ Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a
 
     * `{a}`, `{accept}` - (required) Updates element value and closes keyboard.
     * `{alt}`, `{altgr}` - (optional/required) AltGr for International keyboard which switches the key set. Required for alt keysets.
-    * `{b}`, `{bksp}` - (optional) Backspace. Deletes from the end of the content (for now).
+    * `{b}`, `{bksp}` - (optional) Backspace. Deletes characters to the left of the caret.
     * `{c}`, `{cancel}` - (optional) Clears changes and closes keyboard (clicking outside or hitting escape does this as well)
     * `{clear}` - (optional) Clear input window - used in num pad
     * `{combo}` - (optional) Toggle combo (diacritic) key
     * `{dec}` - (optional) Decimal for numeric entry, only allows one decimal point in the window (meant for use in num pad)
+    * `{del}` - (optional) Delete. Deletes characters to the right of the caret.
+    * `{default}` - (optional) Changes the keyset back to the original (i.e. "normal" or "default" keyset) - deprecated because "default" is a reserved javascript word.
     * `{e}`, `{enter}` - (optional) Enter/New Line. {e} is the narrow enter key.
     * `{empty}`, `{empty:#}` - (optional) empty (blank) key. Include a numerical value to set the width of the key (behaves the same as `{sp:#}`)
     * `{left}` - (optional) Adds a left arrow key which moves the caret left within the input.
     * `{lock}` - (optional) Adds a cap lock key. The state of this key is not 100% reliable.
     * `{meta1}`, `{meta2}` ... `{meta#}` - (optional/required) meta keys that change the key set (no limit on numbers).
     * `{next}` - (optional) Switch to next keyboard input/textarea.
+    * `{normal}` - (optional) Changes the keyset back to the original (i.e. "normal" or "default" keyset).
     * `{prev}` - (optional) Switch to previous keyboard input/textarea.
     * `{right}` - (optional) Adds a right arrow key which move the caret right within the input.
     * `{s}`, `{shift}` - (optional/required) Shift/Capslock. Required to show shifted keysets.

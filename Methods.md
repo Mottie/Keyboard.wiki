@@ -244,14 +244,15 @@ Note that if the variable has a `$` in it's name, then it is a jQuery object.
 * `keyboard.originalContent` - contains the text from the input/textarea before the keyboard opened.
 * `keyboard.options.{option}` - access any of the options; try not to modify them from here as it may break the keyboard.
 * `keyboard.last` - contains information about the last key pressed
-  * `start` - caret start position
-  * `end` - caret end position
-  * `$key` - jQuery object of the last key pressed (empty array if physical keyboard was used)
-  * `key` - text of last key pressed (may not reflect accurately if mousewheel was used)
-  * `val` - last preview input value
-  * `keyset` - array of keyset states for: `[ shift, alt, meta ]` keys
+  * `start` - caret start position.
+  * `end` - caret end position.
+  * `$key` - jQuery object of the last key pressed (empty array if physical keyboard was used).
+  * `key` - text of last key pressed (may not reflect accurately if mousewheel was used).
+  * `val` - last preview input value.
+  * `layout` - last layout used by the keyboard (see [#333](https://github.com/Mottie/Keyboard/issues/333)).
+  * `keyset` - array of keyset states for: `[ shift, alt, meta ]` keys.
   * `event` - last keyboard event (either `keypress`, `mousedown` or `touchstart`).
-  * `eventTime` - time of last event, likely not the same as the `keyboard.last.event.timeStamp` value.
+  * `eventTime` - time of last event, likely not the same as the `keyboard.last.event.timeStamp` value. In v1.22.0, this contains the time when the keyboard closed - useful if you want to prevent reopening the same keyboard when clicking an external link; see [#333](https://github.com/Mottie/Keyboard/issues/333).
 
 ### States
 
@@ -271,8 +272,8 @@ Most of these functions are NOT chainable, except for the reveal function (i.e. 
 
 * Use `keyboard.reveal()`
 * Opens the keyboard.
-* This function is chainable, i.e. `keyboard.reveal().insertText('hello')` will work.
-* Added in v2.0, to change the current layout, call this function with a `true` flag:
+* This function is chainable, e.g. `keyboard.reveal().insertText('hello')` will work.
+* Added in v1.19.0, to change the current layout, call this function with a `true` flag:
 
     ```js
     keyboard.options.layout = 'french-azerty-1';

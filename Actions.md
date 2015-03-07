@@ -95,40 +95,51 @@ $.keyboard.keyaction.enter = function(base){
 ```javascript
 // Action key function list
 $.keyboard.keyaction = {
-  accept : function(base){
+  accept : function(base) {
     base.close(true); // same as base.accept();
     return false;     // return false prevents further processing
   },
-  alt : function(base,el){
+  alt : function(base, el) {
     base.altActive = !base.altActive;
     base.showKeySet(el);
   },
-  bksp : function(base){
-    base.insertText('bksp'); // the script looks for the "bksp" string and initiates a backspace
+  bksp : function(base) {
+    // the script looks for the '\b' string and initiates a backspace
+    base.insertText('\b');
   },
-  cancel : function(base){
+  cancel : function(base) {
     base.close();
     return false; // return false prevents further processing
   },
-  clear : function(base){
+  clear : function(base) {
     base.$preview.val('');
   },
-  combo : function(base){
+  combo : function(base) {
     var c = !base.options.useCombos;
     base.options.useCombos = c;
-    base.$keyboard.find('.ui-keyboard-combo')[(c) ? 'addClass' : 'removeClass'](base.options.css.buttonAction);
+    base.$keyboard.find('.' + $keyboard.css.keyPrefix + 'combo').toggleClass(base.options.css.buttonActive, c);
     if (c) { base.checkCombos(); }
     return false;
   },
-  dec : function(base){
+  dec : function(base) {
     base.insertText((base.decimal) ? '.' : ',');
+  },
+  del : function(base) {
+    // the script looks for the '\\d' string and initiates a delete
+    base.insertText('\\d');
+  },
+  // resets to base keyset (deprecated because "default" is a reserved word)
+  'default' : function(base, el) {
+    base.shiftActive = base.altActive = base.metaActive = false;
+    base.showKeySet(el);
   },
   // el is the pressed key (button) object; it is null when the real keyboard enter is pressed
   enter : function(base, el, e) {
-    var tag = base.el.tagName, o = base.options;
+    var tag = base.el.nodeName, o = base.options;
     // shift-enter in textareas
     if (e.shiftKey) {
-      // textarea & input - enterMod + shift + enter = accept, then go to prev; base.switchInput(goToNext, autoAccept)
+      // textarea & input - enterMod + shift + enter = accept, then go to prev;
+      //  base.switchInput(goToNext, autoAccept)
       // textarea & input - shift + enter = accept (no navigation)
       return (o.enterNavigation) ? base.switchInput(!e[o.enterMod], true) : base.close(true);
     }
@@ -143,53 +154,67 @@ $.keyboard.keyaction = {
     }
   },
   // caps lock key
-  lock : function(base,el){
-    base.lastKeyset[0] = base.shiftActive = base.capsLock = !base.capsLock;
+  lock : function(base,el) {
+    base.last.keyset[0] = base.shiftActive = base.capsLock = !base.capsLock;
     base.showKeySet(el);
   },
-  left : function(base){
-    var p = base.$preview.caret();
+  left : function(base) {
+    var p = $keyboard.caret( base.$preview );
     if (p.start - 1 >= 0) {
       // move both start and end of caret (prevents text selection) & save caret position
-      base.lastCaret = { start: p.start - 1, end: p.start - 1 };
+      base.last.start = base.last.end = p.start - 1;
     }
   },
-  meta : function(base,el){
-    base.metaActive = ($(el).hasClass(base.options.css.buttonAction)) ? false : true;
+  meta : function(base, el) {
+    base.metaActive = !$(el).hasClass(base.options.css.buttonActive);
     base.showKeySet(el);
   },
   next : function(base) {
     base.switchInput(true, base.options.autoAccept);
     return false;
   },
+  // same as 'default' - resets to base keyset
+  normal : function(base, el) {
+    base.shiftActive = base.altActive = base.metaActive = false;
+    base.showKeySet(el);
+  },
   prev : function(base) {
     base.switchInput(false, base.options.autoAccept);
     return false;
   },
-  right : function(base){
-    var p = base.$preview.caret();
+  right : function(base) {
+    var p = $keyboard.caret( base.$preview );
     if (p.start + 1 <= base.$preview.val().length) {
       // move both start and end of caret (prevents text selection) && save caret position
-      base.lastCaret = { start: p.start + 1, end: p.start + 1 };
+      base.last.start = base.last.end = p.start + 1;
     }
   },
-  shift : function(base,el){
-    base.lastKeyset[0] = base.shiftActive = !base.shiftActive;
+  shift : function(base, el) {
+    base.last.keyset[0] = base.shiftActive = !base.shiftActive;
     base.showKeySet(el);
   },
-  sign : function(base){
+  sign : function(base) {
     if(/^\-?\d*\.?\d*$/.test( base.$preview.val() )) {
       base.$preview.val( (base.$preview.val() * -1) );
     }
   },
-  space : function(base){
+  space : function(base) {
     base.insertText(' ');
   },
   tab : function(base) {
-    if (base.el.tagName === 'INPUT') { return false; } // ignore tab key in input
+    var tag = base.el.nodeName,
+      o = base.options;
+    if (tag === 'INPUT') {
+      if (o.tabNavigation) {
+        return base.switchInput(!base.shiftActive, true);
+      } else {
+        // ignore tab key in input
+        return false;
+      }
+    }
     base.insertText('\t');
   },
-  toggle : function(base){
+  toggle : function(base) {
     base.enabled = !base.enabled;
     base.toggle();
   }
