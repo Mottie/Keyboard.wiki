@@ -297,24 +297,48 @@ $('#keyboard')
 <a name="typing"></a>
 ## **Typing**
 
-Simulate typing into the keyboard (tutorials or assist user input)
+Visualize or simulate typing into the keyboard (tutorials or assist user input)
+
+Setup
 
 ```js
-// Setup: targeting a specific keyboard, or use $('.ui-keyboard-input') to target all
+// Setup: targeting a specific keyboard, or use
+// $('.ui-keyboard-input') to target all
 $('#keyboard')
   .keyboard(options)
   .addTyping({
-    showTyping : true,  // if true, typing on the real keyboard will not highlight keys on the virtual keyboard
-    lockTypeIn : false, // prevent user typing WHILE using the typing simulator `.typeIn('foobar')`
-    delay      : 250    // change default simulated typing delay
+    // if true, typing on real keyboard will not highlight keys on the keyboard
+    showTyping : true,
+    // prevent user typing WHILE using the typing simulator `.typeIn('foobar')`
+    lockTypeIn : false,
+    // change default simulated typing delay
+    delay      : 250
   });
 ```
 
+### Simulated typing
+
+Usage
+
 ```js
-// Usage: el.reveal().typeIn('text', time, callback);
-// 'text' will be entered into the keyboard, time is the time in milliseconds between
-// key strokes, the callback is called when completed.
-// the following will type in the text with a 500ms delay then accept and close the keyboard when done.
+keyboard.reveal().typeIn('text', time, callback);
+```
+
+* `'text'` will be entered into the keyboard one character at a time; include any these action keys:
+  * caret left = `{l}`
+  * caret right = `{r}`
+  * delete = `{d}`
+  * tab = `\t` or `{t}`
+  * backspace = `\b` or `{b}`
+  * enter = `\n` or `\r` or `{e}`
+* `time` is the time in milliseconds between key strokes.
+* `callback` is a function that is called when typing has completed.
+
+Example:
+
+```js
+// the following will type in the text with a 500ms delay then accept
+// and close the keyboard when done.
 var kb = $('#keyboard-input').getkeyboard();
 kb
   .reveal()
