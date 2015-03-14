@@ -12,7 +12,7 @@
   * Add new and additional typeIn support for simulated keys:
       * caret left = `{l}`
       * caret right = `{r}`
-      * delete = `{d}`
+      * delete = `{d}` (`\\d` removed)
       * tab = `\t` or `{t}`
       * backspace = `\b` or `{b}`
       * enter = `\n` or `\r` or `{e}`
