@@ -4,10 +4,10 @@ Options:
 <a href="#restrictinput">restrictInput</a> | <a href="#acceptvalid">acceptValid</a> | <a href="#tabnavigation">tabNavigation</a> |
 <a href="#enternavigation">enterNavigation</a> | <a href="#entermod">enterMod</a> | <a href="#stopatend">stopAtEnd</a> |
 <a href="#appendlocally">appendLocally</a> | <a href="#appendto">appendTo</a> | <a href="#stickyshift">stickyShift</a> |
-<a href="#preventpaste">preventPaste</a> | <a href="#carettoend">caretToEnd</a> | <a href="#maxlength">maxLength</a> |
-<a href="#maxinsert">maxInsert</a> | <a href="#repeatdelay">repeatDelay</a> | <a href="#repeatrate">repeatRate</a> |
-<a href="#resetdefault">resetDefault</a> | <a href="#openon">openOn</a> | <a href="#keybinding">keyBinding</a> |
-<a href="#usecombos">useCombos</a> | <a href="#combos">combos</a>
+<a href="#preventpaste">preventPaste</a> | <a href="#carettoend">caretToEnd</a> | <a href="#scrolladjustment">scrollAdjustment</a> |
+<a href="#maxlength">maxLength</a> | <a href="#maxinsert">maxInsert</a> | <a href="#repeatdelay">repeatDelay</a> |
+<a href="#repeatrate">repeatRate</a> | <a href="#resetdefault">resetDefault</a> | <a href="#openon">openOn</a> |
+<a href="#keybinding">keyBinding</a> | <a href="#usecombos">useCombos</a> | <a href="#combos">combos</a>
 
 ## <a name="alwaysopen">**alwaysOpen**</a> - [Boolean]
 
@@ -140,6 +140,12 @@ Options:
 * When false, the caret should position at the caret location matching where the user clicked in the input/textarea, e.g. if "Waffles" is in the input, and the user clicks between the two f's, the keyboard will open and position the caret between the two f's in the preview window; at least in most modern browsers.
 * When true, the caret will always be positioned at the end when the keyboard becomes visible.
 * Default is `false`.
+
+## <a name="scrolladjustment">**scrollAdjustment**</a> - [Number/String]
+* When using virtual keys that cause an input to scroll, if this value is a number, the caret position is set at this number of pixels from the inner edge of the input.
+* If this option is set to `'c'`, then the caret will cause the input to scroll from the center of the input.
+* Setting this option to zero (`0`) may make the caret not visible as it will be under the input border.
+* Default is `10` (pixels).
 
 ## <a name="maxlength">**maxLength**</a> - [Boolean/Number]
 

@@ -79,7 +79,7 @@ $('#keyboard').keyboard({
 
 ```javascript
 $.keyboard.keyaction.enter = function(base){
-  if (base.el.tagName === "INPUT") {
+  if (base.el.nodeName === "INPUT") {
     base.accept();      // accept the content
     $('form').submit(); // submit form on enter
   } else {

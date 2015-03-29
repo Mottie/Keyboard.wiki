@@ -34,6 +34,7 @@
 * `stickyShift` - [Boolean] Shift key stays active until it is clicked again
 * `preventPaste` - [Boolean] Prevents pasting content into the input/textarea by either (ctrl-v) or the right-click menu.
 * `caretToEnd` [Boolean] Caret placed at the end of any text when keyboard becomes visible.
+* `scrollAdjustment` [Number/String] Caret distance (number of pixels;'c' from center) from the inner edge of the input while scrolling.
 * `maxLength` - [Boolean/Number] Set a maximum length to the content.
 * `maxInsert` - [Boolean] Allow inserting characters at caret when `maxLength` is set.
 * `repeatDelay` - [Number] Time in milliseconds to pause before starting key repeat (mouse/touch only).

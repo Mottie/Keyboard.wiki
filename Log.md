@@ -1,3 +1,15 @@
+### Version 1.22.2 (3/29/2015)
+
+* Core
+  * Add `setScroll` function to accurately set the scroll position so the caret is visible. Fixes [issue #23](https://github.com/Mottie/Keyboard/issues/23).
+  * Add element id to keyboard + `$.keyboard.css.idSuffix` to allow specific keyboard styling with css.
+* Docs: Update to jQuery v1.11.2.
+* Extender: Wrap with UMD code.
+* Preview Keyset: Now works when `alwaysOpen` is `true`.
+* Scramble: Fix javascript error preventing keyboard from appearing ( broken in v1.21.2 :/ ).
+* Typing: Trigger "keyboardChange" event while simulating typing.
+* Misc: Remove byte-order mark from `package.json`. Thanks [kant312](https://github.com/kant312)!
+
 ### Version 1.22.1 (3/13/2015)
 
 * Core
@@ -6,7 +18,7 @@
   * Close function is now called when `stayOpen` is `true` and clicking to open another keyboard.
 * Docs
   * Update password demo to close on second click. Fixes [issue #336](https://github.com/Mottie/Keyboard/issues/336).
-  * Update to use jQuery v1.11.4.
+  * Update to use jQuery UI v1.11.4.
 * Typing Extension
   * Stop typing simulation on user interaction.
   * Add new and additional typeIn support for simulated keys:
@@ -1009,7 +1021,7 @@
 
     ```js
     $.keyboard.keyaction.enter = function(base){
-      if (base.el.tagName === "input") {
+      if (base.el.nodeName === "input") {
         base.accept();      // accept the content
         $('form').submit(); // submit form on enter
       } else {
