@@ -1,3 +1,10 @@
+### Version 1.22.3 (4/9/2015)
+
+* Bug fix undefined error, if destroy is called before times have fired. [Pull #345](https://github.com/Mottie/Keyboard/pull/345), thanks [raido](https://github.com/raido)!
+* Destroy method now clears timers.
+* Caret position on open & `caretToEnd` working. Fixes issues [#343](https://github.com/Mottie/Keyboard/issues/343) & [#262](https://github.com/Mottie/Keyboard/issues/262).
+* Disabled button now maintain default appearance (rounded corners were disappearing).
+
 ### Version 1.22.2 (3/29/2015)
 
 * Core
