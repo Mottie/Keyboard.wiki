@@ -189,5 +189,24 @@
 </div> <!-- end wrapper -->
 ```
 
+The "altKeysPopup" extension will create an overlay and popup container within the "ui-keyboard" container, with this markup (default "a" key popup)
+
+```html
+<div class="ui-keyboard-overlay" style="width: 551px; height: 233px;">
+  <div class="ui-keyboard-popup ui-widget-content ui-widget ui-corner-all ui-helper-clearfix" style="position: relative; top: 0px; left: 0px;">
+    <button role="button" type="button" aria-disabled="false" tabindex="-1" class="ui-keyboard-button ui-keyboard-229 ui-state-default ui-corner-all" data-value="å" name="229" data-pos="0,0" data-action="å" data-original="å" data-curtxt="å" data-curnum="0"><span class="ui-keyboard-text">å</span></button>
+    <button role="button" type="button" aria-disabled="false" tabindex="-1" class="ui-keyboard-button ui-keyboard-230 ui-state-default ui-corner-all" data-value="æ" name="230" data-pos="0,1" data-action="æ" data-original="æ" data-curtxt="æ" data-curnum="0"><span class="ui-keyboard-text">æ</span></button>
+    <button role="button" type="button" aria-disabled="false" tabindex="-1" class="ui-keyboard-button ui-keyboard-257 ui-state-default ui-corner-all" data-value="a" name="257" data-pos="0,2" data-action="a" data-original="a" data-curtxt="a" data-curnum="0"><span class="ui-keyboard-text">a</span></button>
+    <button role="button" type="button" aria-disabled="false" tabindex="-1" class="ui-keyboard-button ui-keyboard-259 ui-state-default ui-corner-all" data-value="a" name="259" data-pos="0,3" data-action="a" data-original="a" data-curtxt="a" data-curnum="0"><span class="ui-keyboard-text">a</span></button>
+    <button role="button" type="button" aria-disabled="false" tabindex="-1" class="ui-keyboard-button ui-keyboard-261 ui-state-default ui-corner-all" data-value="a" name="261" data-pos="0,4" data-action="a" data-original="a" data-curtxt="a" data-curnum="0"><span class="ui-keyboard-text">a</span></button>
+    <button role="button" type="button" aria-disabled="false" tabindex="-1" class="ui-keyboard-button ui-keyboard-224 ui-state-default ui-corner-all" data-value="à" name="224" data-pos="0,5" data-action="à" data-original="à" data-curtxt="à" data-curnum="0"><span class="ui-keyboard-text">à</span></button>
+    <button role="button" type="button" aria-disabled="false" tabindex="-1" class="ui-keyboard-button ui-keyboard-225 ui-state-default ui-corner-all" data-value="á" name="225" data-pos="0,6" data-action="á" data-original="á" data-curtxt="á" data-curnum="0"><span class="ui-keyboard-text">á</span></button>
+    <button role="button" type="button" aria-disabled="false" tabindex="-1" class="ui-keyboard-button ui-keyboard-226 ui-state-default ui-corner-all" data-value="â" name="226" data-pos="0,7" data-action="â" data-original="â" data-curtxt="â" data-curnum="0"><span class="ui-keyboard-text">â</span></button>
+    <button role="button" type="button" aria-disabled="false" tabindex="-1" class="ui-keyboard-button ui-keyboard-227 ui-state-default ui-corner-all" data-value="ã" name="227" data-pos="0,8" data-action="ã" data-original="ã" data-curtxt="ã" data-curnum="0"><span class="ui-keyboard-text">ã</span></button>
+    <button role="button" type="button" aria-disabled="false" tabindex="-1" class="ui-keyboard-button ui-keyboard-228 ui-state-default ui-corner-all" data-value="ä" name="228" data-pos="0,9" data-action="ä" data-original="ä" data-curtxt="ä" data-curnum="0"><span class="ui-keyboard-text">ä</span></button>
+  </div>
+</div>
+```
+
 ***
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

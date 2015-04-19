@@ -1,4 +1,4 @@
-Sections: <a href="#pagehead">Page Head</a> | <a href="#css">CSS</a> | <a href="#html">HTML</a> | <a href="#script">Script</a> | <a href="#extensions">Extensions</a> ( <a href="#autocomplete">Autocomplete</a>, <a href="#typing">Typing</a>, <a href="#mobile">Mobile</a>, <a href="#navigation">Navigation</a>, <a href="#previewkeyset">Preview Keyset</a>, <a href="#scramble">Scramble</a>, <a href="#extender">Extender</a> )
+Sections: <a href="#pagehead">Page Head</a> | <a href="#css">CSS</a> | <a href="#html">HTML</a> | <a href="#script">Script</a> | <a href="#extensions">Extensions</a> ( <a href="#autocomplete">Autocomplete</a>, <a href="#typing">Typing</a>, <a href="#mobile">Mobile</a>, <a href="#navigation">Navigation</a>, <a href="#previewkeyset">Preview Keyset</a>, <a href="#scramble">Scramble</a>, <a href="#extender">Extender</a>, <a href="#altkeyspopup">AltKeysPopup</a> )
 
 <a name="pagehead"></a>
 ## **Page Head**
@@ -33,6 +33,7 @@ Sections: <a href="#pagehead">Page Head</a> | <a href="#css">CSS</a> | <a href="
 <script src="js/jquery.keyboard.extension-previewkeyset.js"></script>
 <script src="js/jquery.keyboard.extension-scramble.js"></script>
 <script src="js/jquery.keyboard.extension-extender.js"></script>
+<script src="js/jquery.keyboard.extension-altkeypopup.js"></script>
 -->
 ```
 
@@ -534,6 +535,70 @@ Extender allows adding an extra togglable keyset (numpad by default).
 * Extra css has been included in the keyboard.css file.
   * If using a lighter color layout, you can uncomment out the `fill: #111` background image for a darker icon.
   * To change the color of the icon, modify the fill & stroke colors of the `keyboard.svg` in the `css/images` folder in your text editor, then encode it using [this site](https://www.base64encode.org/).
+
+<a name="altkeyspopup"></a>
+## **AltKeysPopup**
+
+Adds alternative keys to display in a popup window after pressing and holding down a specified keyboard key. For example, pressing and holding down the "a" key would show these default alternatives: `å æ ā ă ą à á â ã ä`
+
+This CSS has been included in the keyboard.css file to style the keyboard overlay & popup button container.
+
+```css
+/*** Alt-Keys Popup extension (included in the keyboard.css file) ***/
+/* clickable overlay on top of keyboard to hide the popup */
+.ui-keyboard-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+/* the actual popup styling, class names from the css.container option are also added */
+.ui-keyboard-popup {
+  display: inline-block;
+  /* default buttons are 2em wide + .1em margin on either side (set in .ui-keyboard-button definition);
+  so use multiples of 2.2em for a max-width if you don't want any extra white space on the sides,
+  e.g. 5 buttons * 2.2em = 11em, 6 buttons * 2.2em = 13.2em, etc */
+  max-width: 22em; /* 10 buttons */
+}
+```
+
+Javascript
+
+```js
+// add some extra popups
+$.extend( $.keyboard.altKeys, {
+  // additional "fancy" exclamation points!
+  '!' : '\u00a1 \u2762 \u2763',
+  // action keys the "!!" makes the button get the "ui-state-active" (set by the css.buttonActive option)
+  'enter' : '{!!clear} {!!a} {!!c}',
+  // smileys
+  '\u263a' : '\u2639 \u263b'
+});
+
+$('#keyboard')
+  .keyboard(options)
+  .addAltKeyPopup({
+    // time to hold down a button in milliseconds to trigger a popup
+    holdTime : 500,
+    // event triggered when popup is visible
+    popupVisible : 'popup-visible'
+  })
+  // optional: use popup visible event to do something to the overlay, popup container or buttons
+  .on('popup-visible', function(){
+    // access the overlay from keyboard.altKeyPopup_$overlay
+    // or the keys container from keyboard.altKeyPopup_$overlay.find('.ui-keyboard-popup')
+    // or the keys from keyboard.altKeyPopup_$overlay.find('.ui-keyboard-button')
+    var keyboard = $(this).data('keyboard');
+    // reposition the popup - setting top to zero & left to zero will overlap the preview
+    // input, if usePreview is true
+    keyboard.altKeyPopup_$overlay.find('.ui-keyboard-popup').css({
+      top: 0,
+      left: 0
+    });
+  });
+```
 
 ***
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
