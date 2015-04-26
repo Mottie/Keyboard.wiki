@@ -1,3 +1,11 @@
+### Version 1.22.5 (4/26/2015)
+
+* Caret
+  * Include code inside of keyboard AMD wrapper.
+  * Remove need for document ready to check for caret support.
+  * Fixes [issue #348](https://github.com/Mottie/Keyboard/issues/348).
+* Remove id from preview clone. See [issue #334](https://github.com/Mottie/Keyboard/issues/334).
+
 ### Version 1.22.4 (4/18/2015)
 
 * Core: move build row code into a separate function (so the new extension can use it).
