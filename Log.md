@@ -1,3 +1,23 @@
+### Version 1.23.0 (6/6/2015)
+
+* Core:
+  * Fix caps lock detection.
+  * Fix hidden input overflow on page.
+  * Fix caret jumping to end while inserting text.
+* Update XHTML compatibility. [Pull #354](https://github.com/Mottie/Keyboard/pull/354), thanks [ptwz](https://github.com/ptwz)!
+* Add russian language translations. [Pull #356](https://github.com/Mottie/Keyboard/pull/356), thanks [https://github.com/ihsoft](ihsoft)!
+* Language definitions
+  * Removed language definitions from layout files.
+  * Add `languages` folder with files named using the ISO 639 language code. See [issue #355](https://github.com/Mottie/Keyboard/issues/355).
+  * Existing language definitions without a translation were moved to files with "untranslated" in the file name, e.g. `"mn.untranslated.js"`.
+  * [Language definition readme added](https://github.com/Mottie/Keyboard/tree/master/languages/README.md).
+  * Language files (not "untranslated" files) are now included in:
+    * "layouts/keyboard-layouts-combined.js"
+    * "layouts/keyboard-layouts-microsoft.js"
+    * "dist/layouts/keyboard-layouts-combined.min.js"
+    * "dist/layouts/keyboard-layouts-greywyvern.min.js"
+    * "dist/layouts/keyboard-layouts-microsoft.min.js"
+
 ### Version 1.22.6 (6/2/2015)
 
 * Fixed grunt build issues. [Pull #350](https://github.com/Mottie/Keyboard/pull/350), thanks [abovethewater](https://github.com/abovethewater)!
