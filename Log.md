@@ -1,3 +1,12 @@
+### Version 1.23.1 (6/23/2015)
+
+* Prevent js error if destroyed in "hidden" callback. See [issue #358](https://github.com/Mottie/Keyboard/issues/358).
+* Stop focusOn execution while typing on physical keyboard.
+* Navigation extension
+  * `navigateTo` now accepts `[0,0]` properly. Fixes [issue #361](https://github.com/Mottie/Keyboard/issues/361).
+  * "ui-state-hover" class now applied when switching key sets. Fixes [issue #362](https://github.com/Mottie/Keyboard/issues/362).
+  * Thanks to [gkubisa](https://github.com/gkubisa) for [pull #363](https://github.com/Mottie/Keyboard/pull/363).
+
 ### Version 1.23.0 (6/6/2015)
 
 * Core:
