@@ -194,7 +194,7 @@ Options:
 * Mouse event used to interact with the key
 * This is the event type that the script binds to the key.
 * Possible options include 'mouseup', 'mousedown' and 'click'. Using an event like 'mouseenter' may get a little messy.
-* Default is `'mousedown'`.
+* Default is `'mousedown touchstart'`.
 
 ## <a name="usecombos">**useCombos**</a> [Boolean]
 
