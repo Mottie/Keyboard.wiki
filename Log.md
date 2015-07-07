@@ -1,3 +1,11 @@
+### Version 1.23.4 (7/7/2015)
+
+* Destroy method removes extension bindings. Fixes [issue #366](https://github.com/Mottie/Keyboard/issues/366).
+
+### Version 1.23.3 (7/7/2015)
+
+* Fix javascript error when no options set. See [issue #366](https://github.com/Mottie/Keyboard/issues/366).
+
 ### Version 1.23.2 (7/6/2015)
 
 * Core:
