@@ -26,14 +26,15 @@ Sections: <a href="#pagehead">Page Head</a> | <a href="#css">CSS</a> | <a href="
 <!-- or include individual extensions, as desired -->
 <!--
 <script src="js/jquery.mousewheel.js"></script>
+<script src="js/jquery.keyboard.extension-altkeypopup.js"></script>
 <script src="js/jquery.keyboard.extension-autocomplete.js"></script>
-<script src="js/jquery.keyboard.extension-typing.js"></script>
+<script src="js/jquery.keyboard.extension-caret.js"></script>
+<script src="js/jquery.keyboard.extension-extender.js"></script>
 <script src="js/jquery.keyboard.extension-mobile.js"></script>
 <script src="js/jquery.keyboard.extension-navigation.js"></script>
 <script src="js/jquery.keyboard.extension-previewkeyset.js"></script>
 <script src="js/jquery.keyboard.extension-scramble.js"></script>
-<script src="js/jquery.keyboard.extension-extender.js"></script>
-<script src="js/jquery.keyboard.extension-altkeypopup.js"></script>
+<script src="js/jquery.keyboard.extension-typing.js"></script>
 -->
 ```
 
@@ -71,6 +72,10 @@ button.ui-keyboard-accept.ui-keyboard-valid-input { border-color: #0c0; backgrou
 button.ui-keyboard-accept.ui-keyboard-valid-input:hover { background: #0a0; }
 button.ui-keyboard-accept.ui-keyboard-invalid-input { border-color: #c00; background: #800; color: #fff; opacity: 0.5; filter: alpha(opacity=50); }
 button.ui-keyboard-accept.ui-keyboard-invalid-input:hover { background: #a00; }
+
+/*** Caret extension definition ***/
+/* margin-top => is added to the caret height (top & bottom) */
+.ui-keyboard-caret { background: #c00; width: 1px; margin-top: 3px; }
 
 /* jQuery Mobile specific definitions
  * Toggle button image definitions
@@ -375,7 +380,9 @@ $('#keyboard')
     buttonAction : { theme:'b', cssClass:'ui-btn-active' },
     // theme added to button when it is active (e.g. shift is down)
     // All extra parameters will be ignored
-    buttonActive : { theme:'b', cssClass:'ui-btn-active' }
+    buttonActive : { theme:'b', cssClass:'ui-btn-active' },
+    // if more than 3 mobile themes are used, add them here
+    allThemes : 'a b c'
   });
 ```
 
@@ -408,10 +415,29 @@ $('#keyboard')
   .addNavigation({
     position   : [0,0],     // set start position [row-number, key-index]
     toggleMode : false,     // true = navigate the virtual keyboard, false = navigate in input/textarea
-    toggleKey  : 112,       // toggle key; F1 = 112 (event.which value for function 1 key)
     focusClass : 'hasFocus' // css class added to the keyboard when toggle mode is on
+
+    // **** deprecated ****
+    // now set by $.keyboard.navigationKeys.toggle;
+    // default set as 112 (event.which value for function 1 key)
+    // toggleKey  : null
   });
 ```
+
+
+### Navigation method
+
+Target a key
+
+```js
+// use "navigate" or "navigateTo" (they are the same)
+var row = 3, // third row from the top
+  index = 2; // second key from the left
+$('#keyboard').trigger('navigateTo', [ row, index ]);
+```
+
+
+
 
 <a name="previewkeyset"></a>
 ## **Preview Keyset**
@@ -474,7 +500,9 @@ $('#keyboard')
   .addScramble({
     targetKeys    : /[a-z\d]/i, // keys to randomize
     byRow         : true,       // randomize by row, otherwise randomize all keys
-    randomizeOnce : true        // if true, randomize only once on keyboard visible
+    byKeySet      : false,      // if true, randomize one keyset & duplicate
+    randomizeOnce : true,       // if true, randomize only once on keyboard visible
+    init          : null        // function(keyboard){}
   });
 ```
 
@@ -598,6 +626,54 @@ $('#keyboard')
       left: 0
     });
   });
+```
+
+<a name="caret"></a>
+## **Caret**
+
+Add a caret, which can be styled, to the input or textarea
+
+```js
+// QWERTY Text Area
+// ********************
+$('#qwerty')
+	.keyboard(options)
+	.addCaret({
+		// extra class name added to the caret
+		// "ui-keyboard-caret" class is always added
+		caretClass : 'blinking-cursor',
+		// *** for future use ***
+		// data-attribute containing the character(s) next to the caret
+		charAttr   : 'data-character',
+		// # character(s) next to the caret (can be negative for RTL)
+		charIndex  : 1,
+		// caret adjustments
+		offsetX    : 0, // adjust horizontal position (pixels)
+		offsetY    : 0, // adjust vertical position (pixels); also adjust margin-top in css
+		adjustHt   : 0  //
+	});
+```
+
+CSS
+
+```css
+/*** Caret extension definition; included in keyboard.css ***/
+/* margin-top => is added to the caret height (top & bottom) */
+.ui-keyboard-caret { background: #c00; width: 1px; margin-top: 3px; }
+
+/* Additional css to make the caret blinky; NOT included in the keyboard.css file */
+.blinking-cursor {
+  -webkit-animation: 1s blink step-end infinite;
+  -moz-animation:    1s blink step-end infinite;
+  -ms-animation:     1s blink step-end infinite;
+  -o-animation:      1s blink step-end infinite;
+  animation:         1s blink step-end infinite;
+}
+@keyframes "blink"         { from, to { opacity: 100%; } 50% { opacity: 0; } }
+@-moz-keyframes blink      { from, to { opacity: 100%; } 50% { opacity: 0; } }
+@-webkit-keyframes "blink" { from, to { opacity: 100%; } 50% { opacity: 0; } }
+@-ms-keyframes "blink"     { from, to { opacity: 100%; } 50% { opacity: 0; } }
+@-o-keyframes "blink"      { from, to { opacity: 100%; } 50% { opacity: 0; } }
 ```
 
 ***

@@ -1,3 +1,18 @@
+### Version 1.23.2 (7/6/2015)
+
+* Core:
+  * Stop document events from opening the keyboard. Fixes [issue #365](https://github.com/Mottie/Keyboard/issues/365).
+  * Fix `create` callback function; mobile 1.4 demo works again.
+  * Simplified the use of `keyboard.showKeySet()` method ([ref](https://github.com/Mottie/Keyboard/wiki/Methods#showkeysetmeta)).
+  * Extend `position` options separately. Fixes [issue #357](https://github.com/Mottie/Keyboard/issues/357).
+* Language: add German language file. Thanks C. Pape!
+* Autocomplete: minor cleanup.
+* Caret: Add new caret extension (beta) which adds a stylable caret to the keyboard.
+* Navigation: fix caret positioning keys.
+* Docs:
+  * Update bootstrap.
+  * Added top navigation.
+
 ### Version 1.23.1 (6/23/2015)
 
 * Prevent js error if destroyed in "hidden" callback. See [issue #358](https://github.com/Mottie/Keyboard/issues/358).

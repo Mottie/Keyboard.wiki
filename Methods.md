@@ -309,32 +309,27 @@ Most of these functions are NOT chainable, except for the reveal function (i.e. 
 
 ### showKeySet(meta)
 
+* This method was simplified in v1.23.2.
 * Use `keyboard.showKeySet(meta)`
-* The keyset shown is based on the settings of the following variables: `keyboard.shiftActive`, `keyboard.altActive` and `keyboard.metaActive`.
-* The "meta" variable is needed to tell the function which meta key set to use. See the example below:
+* The "meta" variable is needed to tell the function which keyset(s) to show. The order of the keyset names does not matter.
+* See the examples below:
 
     Example: show **shift** key set
 
     ```javascript
-    keyboard.shiftActive = true;
-    keyboard.altActive = keyboard.metaActive = false;
-    keyboard.showKeySet();
+    keyboard.showKeySet('shift');
     ```
 
-    Example: show **alt-shift** key set
+    Example: show **alt+shift** key set
 
     ```javascript
-    keyboard.altActive = keyboard.shiftActive = true;
-    keyboard.metaActive = false;
-    keyboard.showKeySet();
+    keyboard.showKeySet('shift+alt');
     ```
 
-    Example: show **meta2** key set
+    Example: show **meta2** shifted key set
 
     ```javascript
-    keyboard.metaActive = true;
-    keyboard.altActive = keyboard.shiftActive = false;
-    keyboard.showKeySet({ name : "meta2" });
+    keyboard.showKeySet('meta2+shift');
     ```
 
 ### toggle
