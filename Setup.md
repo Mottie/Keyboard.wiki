@@ -430,14 +430,38 @@ $('#keyboard')
 Target a key
 
 ```js
-// use "navigate" or "navigateTo" (they are the same)
-var row = 3, // third row from the top
-  index = 2; // second key from the left
+// use either "navigate" or "navigateTo" (they are the same)
+var row = 2, // third row from the top (zero-based index)
+  index = 1; // second key from the left (zero-based index);
 $('#keyboard').trigger('navigateTo', [ row, index ]);
 ```
 
+Execute an action
 
+```js
+/* keys from $.keyboard.navigationKeys
+ Always active actions:
+ ======================
+  'toggle', 'caretRight' & 'caretLeft'
+  Any defined $.keyboard.keyaction
 
+ Additional actions, when toggle is active:
+ ==========================================
+  'enter', 'pageup', 'pagedown', 'end', 'home',
+  'left', 'up', 'right', 'down',
+  'caretrt', 'caretlt'
+*/
+var $keyboard = $('#keyboard'),
+	keyboard = $keyboard.data('keyboard');
+$keyboard.trigger('navigate', 'toggle');
+keyboard.showKeySet('shift'); // new in v1.23.2
+$keyboard.trigger('navigateTo', [ 2,5 ]);
+$keyboard.trigger('navigate', 'enter');
+keyboard.showKeySet(''); // "normal"/default keyset
+$keyboard.trigger('navigate', [ 1,8 ]);
+$keyboard.trigger('navigate', 'enter');
+$keyboard.trigger('navigate', 'toggle');
+```
 
 <a name="previewkeyset"></a>
 ## **Preview Keyset**
@@ -650,7 +674,7 @@ $('#qwerty')
 		// caret adjustments
 		offsetX    : 0, // adjust horizontal position (pixels)
 		offsetY    : 0, // adjust vertical position (pixels); also adjust margin-top in css
-		adjustHt   : 0  //
+		adjustHt   : 0  // adjust caret height (pixels)
 	});
 ```
 
