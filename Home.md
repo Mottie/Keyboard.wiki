@@ -51,6 +51,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Different sized key](http://jsfiddle.net/Mottie/Em8sG/1255/) - position the key absolutely/relatively inside the keyset, it is possible to add different shaped keys as well, but you'll have to use a background image, and add a hover state.
 * [Enter serial number in sequence](http://jsfiddle.net/MK947/1030/) - see [issue #172](https://github.com/Mottie/Keyboard/issues/172).
 * [Bootstrap theme](http://jsfiddle.net/Mottie/MK947/1837/) - This demo shows how you can use Bootstrap class names to style your keyboard.
+* [Bootstrap dark theme](http://jsfiddle.net/Mottie/egb3a1sk/494/) - This demo uses Bootswatch Dark theme.
 * [Make keyboard draggable](http://jsfiddle.net/Mottie/MK947/2383/) - add a bar across the top of the keyboard and use that as a handle to make the keyboard draggable.
 * [Swap layout based on external link](http://jsfiddle.net/Mottie/egb3a1sk/123/) - see [issue #333](https://github.com/Mottie/Keyboard/issues/333).
 
