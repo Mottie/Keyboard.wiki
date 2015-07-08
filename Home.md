@@ -46,6 +46,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 ## **More Demos**
 
 ### Layout
+* [Keyboard at bottom of page](http://jsfiddle.net/Mottie/egb3a1sk/493/) (jQuery UI position utility not loaded).
 * [Donation Form Demo](http://jsfiddle.net/Mottie/Em8sG/624/) - This demo adds a "next" and "prev" button to allow switching between inputs in a form.
 * [Different sized key](http://jsfiddle.net/Mottie/Em8sG/1255/) - position the key absolutely/relatively inside the keyset, it is possible to add different shaped keys as well, but you'll have to use a background image, and add a hover state.
 * [Enter serial number in sequence](http://jsfiddle.net/MK947/1030/) - see [issue #172](https://github.com/Mottie/Keyboard/issues/172).

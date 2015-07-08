@@ -211,6 +211,20 @@ Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a
 * For more information see the jQuery UI position utility [[documents|http://jqueryui.com/demos/position/]].
 * The default settings are shown above.
 
+If you don't want to use jQuery UI's position utility, this css will place the keyboard at the bottom of the page ([demo](http://jsfiddle.net/Mottie/egb3a1sk/493/))
+
+```css
+/* position keyboard at bottom of the screen */
+.ui-keyboard {
+  border-radius: 0;
+  left: 0;
+  top: auto;
+  bottom: 0;
+  position: fixed;
+  width: 100%;
+}
+```
+
 ## <a name="reposition">**reposition**</a> - [Boolean]
 
 * Allow jQuery UI position utility to reposition the keyboard on window resize.
