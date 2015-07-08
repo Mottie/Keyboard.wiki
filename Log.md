@@ -1,3 +1,8 @@
+### Version 1.23.5 (7/8/2015)
+
+* Autocomplete: add autocomplete menu position options.
+* Language: add Spanish translations; [pull #368](https://github.com/Mottie/Keyboard/pull/368). Thanks [adrianfish](https://github.com/adrianfish)!
+
 ### Version 1.23.4 (7/7/2015)
 
 * Destroy method removes extension bindings. Fixes [issue #366](https://github.com/Mottie/Keyboard/issues/366).
