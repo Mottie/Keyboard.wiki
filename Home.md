@@ -30,6 +30,17 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * Autocomplete extension will integrate this keyboard plugin with jQuery UI's autocomplete widget.
 * Multiple region specific keyboard layouts included in a separate directory. This is a work in progress and slowly growing.
 
+## **Keyboard Layout References**
+
+* http://ascii-table.com/keyboards.php
+* https://msdn.microsoft.com/en-us/goglobal/bb964651
+* http://www.greywyvern.com/code/javascript/keyboard
+* https://en.wikipedia.org/wiki/Keyboard_layout & various keyboard specific layouts (e.g. [Romanian keyboard layout](http://en.wikipedia.org/wiki/Romanian_keyboard_layout))
+* http://gate2home.com/
+* http://www.google.com/webelements/virtualkeyboard/ (which sadly no longer exists)
+* Users, like you :
+
+
 ## **Main Demos**
 
 * [Main demo](http://mottie.github.com/Keyboard/index.html) - Include demos of almost all of the keyboard features
