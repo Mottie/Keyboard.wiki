@@ -38,7 +38,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * https://en.wikipedia.org/wiki/Keyboard_layout & various keyboard specific layouts (e.g. [Romanian keyboard layout](http://en.wikipedia.org/wiki/Romanian_keyboard_layout))
 * http://gate2home.com/
 * http://www.google.com/webelements/virtualkeyboard/ (which sadly no longer exists)
-* Users, like you :
+* Users, like you :smile_cat:
 
 
 ## **Main Demos**
