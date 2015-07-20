@@ -3,7 +3,10 @@
 * Add a keyaction function (e.g. `$.keyboard.keyaction.test = function(base){};`), or extend the variable to add more than one, e.g.
 
     ```js
-    $.extend( $.keyboard.keyaction, { test : function(base){}, test2 : function(base){} });
+    $.extend( $.keyboard.keyaction, {
+      test  : function(base){},
+      test2 : function(base){}
+    });
     ```
 
 * Add a display option name update (optional) into the keyboard initialization options. In the example below, if you don't change the display name, the action key name will be "test"
