@@ -1,6 +1,11 @@
 ## Add Action Keys
 
-* Add a keyaction function (e.g. `$.keyboard.keyaction.test = function(base){};`), or extend the variable to add more than one, e.g.
+* Add a keyaction function, e.g.
+    ```js
+    $.keyboard.keyaction.test = function(base){};
+    ```
+
+    or extend the variable to add more than one, e.g.
 
     ```js
     $.extend( $.keyboard.keyaction, {
