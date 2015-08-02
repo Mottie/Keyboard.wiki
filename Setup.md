@@ -249,6 +249,10 @@ $('#keyboard').keyboard({
   // When the character is added to the input
   keyBinding   : 'mousedown',
 
+  // enable/disable mousewheel functionality
+  // enabling still depends on the mousewheel plugin
+  useWheel : true,
+
   // combos (emulate dead keys : http://en.wikipedia.org/wiki/Keyboard_layout#US-International)
   // if user inputs `a the script converts it to à, ^o becomes ô, etc.
   useCombos    : true,
@@ -265,7 +269,29 @@ $('#keyboard').keyboard({
   restricted    : function(e, keyboard, el) {},
   hidden        : function(e, keyboard, el) {},
 
-  switchInput : null, // called instead of base.switchInput
+  // called instead of base.switchInput
+  switchInput   : function(keyboard, goToNext, isAccepted) {},
+
+  // used if you want to create a custom layout or modify the built-in keyboard
+  create        : function(keyboard) { return keyboard.buildKeyboard(); },
+
+  // build key callback (individual keys)
+  buildKey : function( keyboard, data ) {
+    /*
+    data = {
+      // READ ONLY
+      isAction : [boolean] true if key is an action key
+      name     : [string]  key class name suffix ( prefix = 'ui-keyboard-' ); may include decimal ascii value of character
+      value    : [string]  text inserted (non-action keys)
+      title    : [string]  title attribute of key
+      action   : [string]  keyaction name
+      html     : [string]  HTML of the key; it includes a <span> wrapping the text
+      // use to modify key HTML
+      $key     : [object]  jQuery selector of key which is already appended to keyboard
+    }
+    */
+    return data;
+  },
 
   // this callback is called just before the "beforeClose" to check the value
   // if the value is valid, return true and the keyboard will continue as it should

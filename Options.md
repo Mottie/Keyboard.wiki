@@ -43,6 +43,7 @@
 * `openOn` - [String] Event used to open the keyboard.
 * `keyBinding` - [String] Mouse event used to interact with the key.
 * `useCombos` [Boolean] Allows users to type in key combos to add characters with diacritics.
+* `useWheel` [Boolean] Enable/disable mousewheel functionality (enabling still depends on the mousewheel plugin).
 * `combos` [Object] Contains the list of diacritics. Not listed in the options, but you can add more if you wish.
 
 ## Deprecated

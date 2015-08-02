@@ -52,7 +52,17 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Navigate extension](http://mottie.github.com/Keyboard/navigate.html) - A demo of the navigation extension; press F1 to toggle modes.
 * [Calculator](http://mottie.github.com/Keyboard/calculator.html) - My feeble attempt at making a scientific calculator.
 
-* [Keyboard Playground](http://jsfiddle.net/Mottie/egb3a1sk/)
+## Playgrounds
+
+* [Basic Keyboard Playground](http://jsfiddle.net/Mottie/egb3a1sk/)
+* [Alt-keys]().
+* [Autocomplete]().
+* [Caret](http://jsfiddle.net/Mottie/24n8wsak/) (includes extra css for password preview).
+* [Extender]().
+* [Keyset]().
+* [Navigate]().
+* [Scramble]().
+* [Typing]().
 
 ## **More Demos**
 

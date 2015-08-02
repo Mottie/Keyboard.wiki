@@ -7,13 +7,14 @@ Options:
 <a href="#preventpaste">preventPaste</a> | <a href="#carettoend">caretToEnd</a> | <a href="#scrolladjustment">scrollAdjustment</a> |
 <a href="#maxlength">maxLength</a> | <a href="#maxinsert">maxInsert</a> | <a href="#repeatdelay">repeatDelay</a> |
 <a href="#repeatrate">repeatRate</a> | <a href="#resetdefault">resetDefault</a> | <a href="#openon">openOn</a> |
-<a href="#keybinding">keyBinding</a> | <a href="#usecombos">useCombos</a> | <a href="#combos">combos</a>
+<a href="#keybinding">keyBinding</a> | <a href="#useWheel">useWheel</a> | <a href="#usecombos">useCombos</a> |
+<a href="#combos">combos</a>
 
 ## <a name="alwaysopen">**alwaysOpen**</a> - [Boolean]
 
 * Keyboard will always remain visible.
-* When true, the keyboard will automatically open on page load and remain open, even after clicking accept or hitting the escape key.
-* When false, the keyboard will behave as it does normally. It opens when the input/textarea has focus and closes when focus is lost or the escape key, accept or cancel button is pressed.
+* When `true`, the keyboard will automatically open on page load and remain open, even after clicking accept or hitting the escape key.
+* When `false`, the keyboard will behave as it does normally. It opens when the input/textarea has focus and closes when focus is lost or the escape key, accept or cancel button is pressed.
 * Default is `false`.
 
 ## <a name="initialfocus">**initialFocus**</a> - [Boolean]
@@ -24,22 +25,22 @@ Options:
 ## <a name="stayopen">**stayOpen**</a> - [Boolean]
 
 * Keyboard remains open when input loses focus.
-* When true, the keyboard will not automatically close when the input loses focus. It will close when another keyboard is opened or if the user presses accept, cancel or escape.
-* If false, the keyboard will automatically close when the input loses focus, or the user presses accept, cancel or escape.
+* When `true`, the keyboard will not automatically close when the input loses focus. It will close when another keyboard is opened or if the user presses accept, cancel or escape.
+* If `false`, the keyboard will automatically close when the input loses focus, or the user presses accept, cancel or escape.
 * Default is `false`.
 
 ## <a name="usepreview">**usePreview**</a> - [Boolean]
 
 * Include a preview input or use the original.
-* When true, a preview input (clone of the original input) will be included above the virtual keyboard and the entire keyboard will overlay the original input (if the default position is used).
-* When false, the keyboard will position itself under the original input, if the default positioning is used, so the user is typing directly into the original input.
+* When `true`, a preview input (clone of the original input) will be included above the virtual keyboard and the entire keyboard will overlay the original input (if the default position is used).
+* When `false`, the keyboard will position itself under the original input, if the default positioning is used, so the user is typing directly into the original input.
 * Default is `true`.
 
 ## <a name="autoaccept">**autoAccept**</a> - [Boolean]
 
 * Auto-accept content when clicking outside the keyboard (popup will close).
-* When set to false, clicking outside the keyboard will close and ignore the content in the preview window.
-* If true, clicking outside the keyboard or pressing escape will close the keyboard and accept the content from the preview window.
+* When set to `false`, clicking outside the keyboard will close and ignore the content in the preview window.
+* If `true`, clicking outside the keyboard or pressing escape will close the keyboard and accept the content from the preview window.
 * Default is `false`.
 
 ## <a name="autoacceptonesc">**autoAcceptOnEsc**</a> - [Boolean]
@@ -51,24 +52,24 @@ Options:
 ## <a name="lockinput">**lockInput**</a> - [Boolean]
 
 * Allow access to the preview window from outside the virtual keyboard.
-* When set to false, the user can type and edit in the preview window.
-* If true, the user will only be able to add characters to the preview window using the virtual keyboard.
+* When set to `false`, the user can type and edit in the preview window.
+* If `true`, the user will only be able to add characters to the preview window using the virtual keyboard.
 * Default is `false`.
 
 ## <a name="restrictinput">**restrictInput**</a> - [Boolean]
 
 * Prevents keys not in the displayed keyboard from being typed in the input area.
-* When set to false, the user can click inside the input area and type or paste in any text.
-* If true, when the user types or pastes in any keys not found in the virtual keyboard, those characters will be removed.
+* When set to `false`, the user can click inside the input area and type or paste in any text.
+* If `true`, when the user types or pastes in any keys not found in the virtual keyboard, those characters will be removed.
 * Default is `false`.
 
 ## <a name="acceptvalid">**acceptValid**</a> - [Boolean]
 
 * Continually check input against the validate function.
-* When true, the current input will be checked using the validate function after each input
+* When `true`, the current input will be checked using the validate function after each input
   * If the input is valid, the accept button will be clickable.
   * If the input is not valid, the accept button is disabled.
-* When false, the input will not be checked until the input is accepted.
+* When `false`, the input will not be checked until the input is accepted.
 
 ## <a name="cancelclose">**cancelClose**</a> - [Boolean]
 
@@ -79,15 +80,15 @@ Options:
 ## <a name="tabnavigation">**tabNavigation**</a> - [Boolean]
 
 * Allows using the tab key to navigate to the next input/textarea.
-* When false, tab keys inside of an input will be ignored and the tab key inside of a textarea will add a tab to that area.
-* When true, using the tab key inside of an input will shift focus from the current input to the next input/textarea. Or previous input/textarea if you use Shift-Tab. The tab inside of a textarea should still add a tab inside of the area.
+* When `false`, tab keys inside of an input will be ignored and the tab key inside of a textarea will add a tab to that area.
+* When `true`, using the tab key inside of an input will shift focus from the current input to the next input/textarea. Or previous input/textarea if you use Shift-Tab. The tab inside of a textarea should still add a tab inside of the area.
 * Default is `false`.
 
 ## <a name="enternavigation">**enterNavigation**</a> - [Boolean]
 
 * Press enter (shift-enter in textarea) to go to the next input field.
-* When false, pressing enter do nothing in an input and shift to the next line in a textarea.
-* When true, pressing enter (shift-enter in textarea) on either the real or virtual keyboard will shift focus to the next input with a keyboard attached. I am considering changing this to the next input ( with or without a keyboard attached ).
+* When `false`, pressing enter do nothing in an input and shift to the next line in a textarea.
+* When `true`, pressing enter (shift-enter in textarea) on either the real or virtual keyboard will shift focus to the next input with a keyboard attached. I am considering changing this to the next input ( with or without a keyboard attached ).
 * Default is `true`.
 
 ## <a name="entermod">**enterMod**</a> - [String]
@@ -100,16 +101,16 @@ Options:
 ## <a name="stopatend">**stopAtEnd**</a> - [Boolean]
 
 * Toggles wrapping to the first or last element when the default switch input function is used.
-* If true, the next button will stop on the last keyboard input/textarea; prev button stops at first.
-* If false, the next button will wrap to target the first input/textarea; prev will go to the last.
+* If `true`, the next button will stop on the last keyboard input/textarea; prev button stops at first.
+* If `false`, the next button will wrap to target the first input/textarea; prev will go to the last.
 * Default is `true`
 
 ## <a name="appendlocally">**appendLocally**</a> - [Boolean]
 
 * Append the keyboard locally (next to the input), so tabNavigation will work.
-* When false, the virtual keyboard is appended to the the target of the `appendTo` option (default is the body of the page). This allows it to be free of any constraints placed on the input.
-* When true, the virtual keyboard is added after the input it is applied to. This has the following consequences:
-  * An advantage of this would be that the virtual keyboard's preview input is kept in line with the input it is attached to, so setting `tabNavigation` to true, allows you to press tab and get to the next input/textarea. If the keyboard was appended to the body of the page, pressing tab would move the focus up to the browser location window.
+* When `false`, the virtual keyboard is appended to the the target of the `appendTo` option (default is the body of the page). This allows it to be free of any constraints placed on the input.
+* When `true`, the virtual keyboard is added after the input it is applied to. This has the following consequences:
+  * An advantage of this would be that the virtual keyboard's preview input is kept in line with the input it is attached to, so setting `tabNavigation` to `true`, allows you to press tab and get to the next input/textarea. If the keyboard was appended to the body of the page, pressing tab would move the focus up to the browser location window.
   * Another advantage would be that the styling of a keyboard attached locally could be changed, using css, to appear different from other keyboards. This doesn't work so well if you want to use completely different jQuery UI themes, but you can target the virtual keyboard uniquely using css.
   * A disadvantage of this setting would be that any layout restrictions applied to the original input's container would be applied to the virtual keyboard. For example, the index.html demo page has each example wrapped in a div with a width of 262 pixels. The keyboard that is appended locally will also have it's width limited to this value and as Mr. Horse would say, "No sir, I don't like it".
 * Default is `false`.
@@ -124,21 +125,21 @@ Options:
 ## <a name="stickyshift">**stickyShift**</a> - [Boolean]
 
 * Shift key stays active until it is clicked again.
-* When false, the shift key will remain active until the next key is (mouse) clicked on.
-* If true, the shift will stay active until pressed again.
+* When `false`, the shift key will remain active until the next key is (mouse) clicked on.
+* If `true`, the shift will stay active until pressed again.
 * Default is `true`.
 
 ## <a name="preventpaste">**preventPaste**</a> - [Boolean]
 
 * Prevents pasting content into the input/textarea by either (ctrl-v) or the right-click menu
-* When set to false, the user can paste content into the input/textarea.
-* If true, then the user can not right click or open the context menu on the input/textarea, nor can they type in Ctrl-V to paste content into the area.
+* When set to `false`, the user can paste content into the input/textarea.
+* If `true`, then the user can not right click or open the context menu on the input/textarea, nor can they type in Ctrl-V to paste content into the area.
 * Default is `false`.
 
 ## <a name="carettoend">**caretToEnd**</a> - [Boolean]
 * Positions the caret at the end of any text within the input when keyboard becomes visible.
-* When false, the caret should position at the caret location matching where the user clicked in the input/textarea, e.g. if "Waffles" is in the input, and the user clicks between the two f's, the keyboard will open and position the caret between the two f's in the preview window; at least in most modern browsers.
-* When true, the caret will always be positioned at the end when the keyboard becomes visible.
+* When `false`, the caret should position at the caret location matching where the user clicked in the input/textarea, e.g. if "Waffles" is in the input, and the user clicks between the two f's, the keyboard will open and position the caret between the two f's in the preview window; at least in most modern browsers.
+* When `true`, the caret will always be positioned at the end when the keyboard becomes visible.
 * Default is `false`.
 
 ## <a name="scrolladjustment">**scrollAdjustment**</a> - [Number/String]
@@ -150,7 +151,7 @@ Options:
 ## <a name="maxlength">**maxLength**</a> - [Boolean/Number]
 
 * Set a maximum length to the content
-* When set to false, there is no maximum length to the input.
+* When set to `false`, there is no maximum length to the input.
 * If `maxLength` is a number, then the content is limited to that length.
 * Default is `false`.
 
@@ -196,12 +197,21 @@ Options:
 * Possible options include 'mouseup', 'mousedown' and 'click'. Using an event like 'mouseenter' may get a little messy.
 * Default is `'mousedown touchstart'`.
 
+## <a name="usewheel">**useWheel**</a> [Boolean]
+
+* Allows the enabling or disabling of mousewheel functionality
+* If `false`, the mousewheel will have no apparent function, and any associated code will not be active.
+* If `true`, if the user scrolls the mousewheel over a virtual key, keys values in the same position in other keysets will be visible & usable.
+* Even if this option is set to `true`, it still depends on the existence of the mousewheel plugin.
+* Default is `true`
+
 ## <a name="usecombos">**useCombos**</a> [Boolean]
 
 * Allows users to type in key combos to add characters with diacritics
-* If true, the script will automatically convert key combinations into diacritics characters.
-* If false, the script will ignore the triggering key combinations.
+* If `true`, the script will automatically convert key combinations into diacritics characters.
+* If `false`, the script will ignore the triggering key combinations.
 * This is an automatic feature on international keyboards ([dead keys][6]), so the script is only emulating the same function.
+* Default is `true`
 
 ## <a name="combos">**combos**</a> [Object]
 

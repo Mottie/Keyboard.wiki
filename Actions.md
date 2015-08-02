@@ -104,6 +104,7 @@ $.keyboard.keyaction.enter = function(base){
 ## Default Actions
 * Any of the following keyaction functions can be modified as desired.
 * I wouldn't recommend modifying the "alt", "shift" or "meta" functions. As they change the visible keyset, but I left it in here to show how to determine which keyset is active or to even switch them.
+* In v1.24.0, keyaction definitions can be just a string. Using this method will override the keyaction name with the keyaction value. See the zero-width character definitions in the code below.
 
 ```javascript
 // Action key function list
@@ -233,7 +234,20 @@ $.keyboard.keyaction = {
   toggle : function(base) {
     base.enabled = !base.enabled;
     base.toggle();
-  }
+  },
+  // *** Special action keys: NBSP & zero-width characters ***
+  // Non-breaking space
+  NBSP : '\u00a0',
+  // zero width space
+  ZWSP : '\u200b',
+  // Zero width non-joiner
+  ZWNJ : '\u200c',
+  // Zero width joiner
+  ZWJ : '\u200d',
+  // Left-to-right Mark
+  LRM : '\u200e',
+  // Right-to-left Mark
+  RLM : '\u200f'
 };
 ```
 

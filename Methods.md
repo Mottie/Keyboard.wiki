@@ -1,4 +1,4 @@
-Sections: <a href="#callbacks">Event Callbacks</a> | <a href="#switchinput">switchInput</a> | <a href="#validate">validate</a> | <a href="#variables">Callback Variables</a> | <a href="#wiki-functions">Callback Functions</a>
+Sections: <a href="#callbacks">Event Callbacks</a> | <a href="#switchinput">switchInput</a> | <a href="#validate">validate</a> | <a href="#buildkey">buildKey</a> | <a href="#variables">Callback Variables</a> | <a href="#wiki-functions">Callback Functions</a>
 
 ## <a name="callbacks">**visible**, **hidden**, **change**, **beforeClose**, **canceled** or **accepted** callbacks</a> - [Function]
 
@@ -224,6 +224,48 @@ $('#keyboard').keyboard({
   }
 });
 ```
+
+## <a name="buildkey">**buildKey**</a> - [Function]
+
+This function is called during the initial build of a keyboard layout. It is intended to allow you to modify the HTML of the key because any HTML inside the `display` option is converted into
+
+The extra values should be considered as read only as changing them will not effect the behavior of the key, unless the attributes of the `$key` are modified.
+
+* In the `buildKey` callback, both the keyboard object (see "Callback Variables" & "Callback Functions" sections below) and key specific data are provided:
+
+    ```js
+    buildKey : function( keyboard, data ) {
+      /*
+      data = {
+        // READ ONLY
+        isAction : [boolean] true if key is an action key
+        name     : [string]  key class name suffix ( prefix = 'ui-keyboard-' ); may include decimal ascii value of character
+        value    : [string]  text inserted (non-action keys)
+        title    : [string]  title attribute of key
+        action   : [string]  keyaction name
+        html     : [string]  HTML of the key; it includes a <span> wrapping a modified data.value
+        // use to modify HTML
+        $key     : [object]  jQuery selector of key which is already appended to keyboard
+      }
+      */
+      return data;
+    }
+    ```
+
+    Here is an example of how to use it:
+
+    ```js
+    buildKey : function( keyboard, data ) {
+      if ( data.value === 'Cat Emotes' ) {
+        // add break
+        data.$key.html( 'Cat<br>Emotes' );
+      }
+      return data;
+    }
+    ```
+
+**NOTE** The html must contain a span with the class name from the `
+
 
 ## <a name="variables">**Callback Variables**</a>
 
