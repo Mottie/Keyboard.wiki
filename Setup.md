@@ -340,12 +340,12 @@ $('#keyboard').keyboard({
   },
 
   // this callback is called just before the "beforeClose" to check the value
-  // if the value is valid, return true and the keyboard will continue as it should
-  // (close if not always open, etc)
+  // if the value is valid, return true and the keyboard will continue as it
+  // should (close if not always open, etc)
   // if the value is not value, return false and the clear the keyboard value
   // ( like this "keyboard.$preview.val('');" ), if desired
-  // The validate function is called after each input, the "isClosing" value will be false;
-  // when the accept button is clicked, "isClosing" is true
+  // The validate function is called after each input, the "isClosing" value
+  // will be false; when the accept button is clicked, "isClosing" is true
   validate    : function(keyboard, value, isClosing) {
     return true;
   }
@@ -444,21 +444,21 @@ $('#keyboard')
   // http://jquerymobile.com/demos/1.0rc1/docs/api/themes.html
   .addMobile({
     // keyboard wrapper theme
-    container    : { theme:'b', cssClass:'ui-body' },
+    container   : { theme:'b', cssClass:'ui-body' },
     // keyboard duplicate input
-    input        : { theme:'b', cssClass:'' },
+    input       : { theme:'b', cssClass:'' },
     // theme added to all regular buttons
-    buttonMarkup : { theme:'b', cssClass:'ui-btn', shadow:'true', corners:'true' },
+    buttonMarkup: { theme:'b', cssClass:'ui-btn', shadow:'true', corners:'true' },
     // theme added to all buttons when they are being hovered
-    buttonHover  : { theme:'b', cssClass:'ui-btn-hover' },
+    buttonHover : { theme:'b', cssClass:'ui-btn-hover' },
     // theme added to action buttons (e.g. tab, shift, accept, cancel);
     // parameters here will override the settings in the buttonMarkup
-    buttonAction : { theme:'b', cssClass:'ui-btn-active' },
+    buttonAction: { theme:'b', cssClass:'ui-btn-active' },
     // theme added to button when it is active (e.g. shift is down)
     // All extra parameters will be ignored
-    buttonActive : { theme:'b', cssClass:'ui-btn-active' },
+    buttonActive: { theme:'b', cssClass:'ui-btn-active' },
     // if more than 3 mobile themes are used, add them here
-    allThemes : 'a b c'
+    allThemes   : 'a b c'
   });
 ```
 
