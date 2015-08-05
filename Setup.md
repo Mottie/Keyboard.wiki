@@ -90,7 +90,8 @@ button.ui-keyboard-accept.ui-keyboard-invalid-input:hover { background: #a00; }
 
 ```html
 <!-- placeholder attribute adds a watermark to the input/textarea; if the
-  browser doesn't support HTML5, the plugin will take care of it automatically -->
+  browser doesn't support HTML5, the plugin will take care of it
+  automatically -->
 <textarea id="keyboard" placeholder="Enter Text..."></textarea>
 ```
 
@@ -112,10 +113,14 @@ $('#keyboard').keyboard({
   customLayout : { 'normal': ['{cancel}'] },
 
   position     : {
-    of : null, // optional - null (attach to input/textarea) or a jQuery object (attach elsewhere)
+    // optional - null (attach to input/textarea) or a jQuery object
+    // (attach elsewhere)
+    of : null,
     my : 'center top',
     at : 'center top',
-    at2: 'center bottom' // used when "usePreview" is false (centers keyboard at bottom of the input/textarea)
+    // used when "usePreview" is false
+    // (centers keyboard at bottom of the input/textarea)
+    at2: 'center bottom'
   },
 
   // allow jQuery position utility to reposition the keyboard on window resize
@@ -135,49 +140,74 @@ $('#keyboard').keyboard({
 
   // *** change keyboard language & look ***
   display : {
-    'a'      : '\u2714:Accept (Shift-Enter)', // check mark - same action as accept
+    // \u2714 = check mark - same action as accept
+    'a'      : '\u2714:Accept (Shift-Enter)',
     'accept' : 'Accept:Accept (Shift-Enter)',
     'alt'    : 'AltGr:Alternate Graphemes',
-    'b'      : '\u2190:Backspace',    // Left arrow (same as &larr;)
+    // \u232b = outlined left arrow with x inside
+    'b'      : '\u232b:Backspace',
     'bksp'   : 'Bksp:Backspace',
-    'c'      : '\u2716:Cancel (Esc)', // big X, close - same action as cancel
+    // \u2716 = big X, close - same action as cancel
+    'c'      : '\u2716:Cancel (Esc)',
     'cancel' : 'Cancel:Cancel (Esc)',
-    'clear'  : 'C:Clear',             // clear num pad
+    // clear num pad
+    'clear'  : 'C:Clear',
     'combo'  : '\u00f6:Toggle Combo Keys',
-    'dec'    : '.:Decimal',           // decimal point for num pad (optional), change '.' to ',' for European format
-    'e'      : '\u21b5:Enter',        // down, then left arrow - enter symbol
+    // decimal point for num pad (optional);
+    // change '.' to ',' for European format
+    'dec'    : '.:Decimal',
+    // down, then left arrow - enter symbol
+    'e'      : '\u21b5:Enter',
     'enter'  : 'Enter:Enter',
-    'left'   : '\u2190',              // left arrow (move caret)
-    'lock'   : '\u21ea Lock:Caps Lock', // caps lock
+    // \u2190 = left arrow (move caret)
+    'left'   : '\u2190',
+    // caps lock
+    'lock'   : '\u21ea Lock:Caps Lock',
     'next'   : 'Next',
     'prev'   : 'Prev',
-    'right'  : '\u2192',              // right arrow (move caret)
-    's'      : '\u21e7:Shift',        // thick hollow up arrow
+    // \u2192 = right arrow (move caret)
+    'right'  : '\u2192',
+    // \u21e7 = thick hollow up arrow
+    's'      : '\u21e7:Shift',
     'shift'  : 'Shift:Shift',
-    'sign'   : '\u00b1:Change Sign',  // +/- sign for num pad
+    // \u00b1 = +/- sign for num pad
+    'sign'   : '\u00b1:Change Sign',
     'space'  : '&nbsp;:Space',
-    't'      : '\u21e5:Tab',          // right arrow to bar (used since this virtual keyboard works with one directional tabs)
-    'tab'    : '\u21e5 Tab:Tab',      // \u21b9 is the true tab symbol (left & right arrows)
-    'toggle' : ' ',                   // replaced by an image
+
+    // \u21e5 = right arrow to bar; used since this virtual
+    // keyboard works with one directional tabs
+    't'      : '\u21e5:Tab',
+    // \u21b9 is the true tab symbol (left & right arrows)
+    'tab'    : '\u21e5 Tab:Tab',
+    // replaced by an image
+    'toggle' : ' ',
   },
 
   // Message added to the key title while hovering, if the mousewheel plugin exists
   wheelMessage : 'Use mousewheel to see other keys',
 
   css : {
-    input          : 'ui-widget-content ui-corner-all', // input & preview
-    container      : 'ui-widget-content ui-widget ui-corner-all ui-helper-clearfix', // keyboard container
-    buttonDefault  : 'ui-state-default ui-corner-all', // default state
-    buttonHover    : 'ui-state-hover',  // hovered button
-    buttonAction   : 'ui-state-active', // Action keys (e.g. Accept, Cancel, Tab, etc); replaces "actionClass"
-    buttonDisabled : 'ui-state-disabled', // used when disabling the decimal button {dec}
-    buttonEmpty    : 'ui-keyboard-empty' // empty button class name {empty}
+    // input & preview
+    input          : 'ui-widget-content ui-corner-all',
+    // keyboard container
+    container      : 'ui-widget-content ui-widget ui-corner-all ui-helper-clearfix',
+    // default state
+    buttonDefault  : 'ui-state-default ui-corner-all',
+    // hovered button
+    buttonHover    : 'ui-state-hover',
+    // Action keys (e.g. Accept, Cancel, Tab, etc); replaces "actionClass"
+    buttonAction   : 'ui-state-active',
+    // used when disabling the decimal button {dec}
+    buttonDisabled : 'ui-state-disabled',
+    // empty button class name {empty}
+    buttonEmpty    : 'ui-keyboard-empty'
   },
 
   // *** Useability ***
   // Auto-accept content when clicking outside the keyboard (popup will close)
   autoAccept   : false,
-  // Auto-accept content even if the user presses escape (only works if `autoAccept` is `true`)
+  // Auto-accept content even if the user presses escape
+  // (only works if `autoAccept` is `true`)
   autoAcceptOnEsc : false,
 
   // Prevents direct input in the preview window when true
@@ -186,12 +216,12 @@ $('#keyboard').keyboard({
   // Prevent keys not in the displayed keyboard from being typed in
   restrictInput: false,
 
-  // Check input against validate function, if valid the accept button is clickable;
-  // if invalid, the accept button is disabled.
+  // Check input against validate function, if valid the accept button
+  // is clickable; if invalid, the accept button is disabled.
   acceptValid  : true,
 
-  // if acceptValid is true & the validate function returns a false, this option will cancel
-  // a keyboard close only after the accept button is pressed
+  // if acceptValid is true & the validate function returns a false, this option
+  // will cancel a keyboard close only after the accept button is pressed
   cancelClose  : true,
 
   // Use tab to navigate between input fields
@@ -200,22 +230,26 @@ $('#keyboard').keyboard({
   // press enter (shift-enter in textarea) to go to the next input field
   enterNavigation : true,
   // mod key options: 'ctrlKey', 'shiftKey', 'altKey', 'metaKey' (MAC only)
-  enterMod : 'altKey', // alt-enter to go to previous; shift-alt-enter to accept & go to previous
+  // alt-enter to go to previous; shift-alt-enter to accept & go to previous
+  enterMod : 'altKey',
 
-  // if true, the next button will stop on the last keyboard input/textarea; prev button stops at first
-  // if false, the next button will wrap to target the first input/textarea; prev will go to the last
+  // if true, the next button will stop on the last keyboard input/textarea;
+  // prev button stops at first
+  // if false, the next button will wrap to target the first input/textarea;
+  // prev will go to the last
   stopAtEnd : true,
 
-  // Set this to append the keyboard immediately after the input/textarea it is attached to.
-  // This option works best when the input container doesn't have a set width and when the
-  // "tabNavigation" option is true
+  // Set this to append the keyboard immediately after the input/textarea it
+  // is attached to. This option works best when the input container doesn't
+  // have a set width and when the "tabNavigation" option is true
   appendLocally: false,
 
-  // Append the keyboard to a desired element. This can be a jQuery selector string or object
+  // Append the keyboard to a desired element. This can be a jQuery selector
+  // string or object
   appendTo: 'body',
 
-  // If false, the shift key will remain active until the next key is (mouse) clicked on;
-  // if true it will stay active until pressed again
+  // If false, the shift key will remain active until the next key is (mouse)
+  // clicked on; if true it will stay active until pressed again
   stickyShift  : true,
 
   // caret placed at the end of any text when keyboard becomes visible
@@ -224,26 +258,29 @@ $('#keyboard').keyboard({
   // Prevent pasting content into the area
   preventPaste : false,
 
-  // Set the max number of characters allowed in the input, setting it to false disables this option
+  // Set the max number of characters allowed in the input, setting it to
+  // false disables this option
   maxLength    : false,
 
   // allow inserting characters @ caret when maxLength is set
   maxInsert    : true,
 
-  // Mouse repeat delay - when clicking/touching a virtual keyboard key, after this delay the key
-  // will start repeating
+  // Mouse repeat delay - when clicking/touching a virtual keyboard key, after
+  // this delay the key will start repeating
   repeatDelay  : 500,
 
-  // Mouse repeat rate - after the repeatDelay, this is the rate (characters per second) at which the
-  // key is repeated. Added to simulate holding down a real keyboard key and having it repeat. I haven't
-  // calculated the upper limit of this rate, but it is limited to how fast the javascript can process
-  // the keys. And for me, in Firefox, it's around 20.
+  // Mouse repeat rate - after the repeatDelay, this is the rate (characters
+  // per second) at which the key is repeated. Added to simulate holding down
+  // a real keyboard key and having it repeat. I haven't calculated the upper
+  // limit of this rate, but it is limited to how fast the javascript can
+  // process the keys. And for me, in Firefox, it's around 20.
   repeatRate   : 20,
 
   // resets the keyboard to the default keyset when visible
   resetDefault : false,
 
-  // Event (namespaced) on the input to reveal the keyboard. To disable it, just set it to ''.
+  // Event (namespaced) on the input to reveal the keyboard. To disable it,
+  // just set it to an empty string ''.
   openOn       : 'focus',
 
   // When the character is added to the input
@@ -253,7 +290,8 @@ $('#keyboard').keyboard({
   // enabling still depends on the mousewheel plugin
   useWheel : true,
 
-  // combos (emulate dead keys : http://en.wikipedia.org/wiki/Keyboard_layout#US-International)
+  // combos (emulate dead keys)
+  // http://en.wikipedia.org/wiki/Keyboard_layout#US-International
   // if user inputs `a the script converts it to à, ^o becomes ô, etc.
   useCombos    : true,
 
@@ -280,14 +318,22 @@ $('#keyboard').keyboard({
     /*
     data = {
       // READ ONLY
-      isAction : [boolean] true if key is an action key
-      name     : [string]  key class name suffix ( prefix = 'ui-keyboard-' ); may include decimal ascii value of character
-      value    : [string]  text inserted (non-action keys)
-      title    : [string]  title attribute of key
-      action   : [string]  keyaction name
-      html     : [string]  HTML of the key; it includes a <span> wrapping the text
+      // true if key is an action key
+      isAction : [boolean],
+      // key class name suffix ( prefix = 'ui-keyboard-' ); may include
+      // decimal ascii value of character
+      name     : [string],
+      // text inserted (non-action keys)
+      value    : [string],
+      // title attribute of key
+      title    : [string],
+      // keyaction name
+      action   : [string],
+      // HTML of the key; it includes a <span> wrapping the text
+      html     : [string],
+      // jQuery selector of key which is already appended to keyboard
       // use to modify key HTML
-      $key     : [object]  jQuery selector of key which is already appended to keyboard
+      $key     : [object]
     }
     */
     return data;
@@ -300,7 +346,9 @@ $('#keyboard').keyboard({
   // ( like this "keyboard.$preview.val('');" ), if desired
   // The validate function is called after each input, the "isClosing" value will be false;
   // when the accept button is clicked, "isClosing" is true
-  validate    : function(keyboard, value, isClosing) { return true; }
+  validate    : function(keyboard, value, isClosing) {
+    return true;
+  }
 
 });
 ```
@@ -320,7 +368,9 @@ Integrate with jQuery UI Autocomplete
 $('#keyboard')
   // keyboard plugin - see the full list of options above.
   .keyboard(options1)
-  // jQuery UI autocomplete - go to http://jqueryui.com/demos/autocomplete/ for a complete list of options
+  // jQuery UI autocomplete
+  // go to http://jqueryui.com/demos/autocomplete/ for a complete
+  // list of options
   .autocomplete(options2)
   // keyboard autocomplete extension, there are no options.
   .addAutocomplete();
@@ -389,8 +439,8 @@ $('#keyboard')
     keyBinding : 'mousedown touchstart',
     alwaysOpen : true
   })
-  // For a better idea of what the theme letters represent, try out the mobile demo, or
-  // go directly to the jQuery Mobile theming overview page:
+  // For a better idea of what the theme letters represent, try out the mobile
+  // demo, or go directly to the jQuery Mobile theming overview page:
   // http://jquerymobile.com/demos/1.0rc1/docs/api/themes.html
   .addMobile({
     // keyboard wrapper theme
@@ -439,9 +489,12 @@ Javascript
 $('#keyboard')
   .keyboard(options)
   .addNavigation({
-    position   : [0,0],     // set start position [row-number, key-index]
-    toggleMode : false,     // true = navigate the virtual keyboard, false = navigate in input/textarea
-    focusClass : 'hasFocus' // css class added to the keyboard when toggle mode is on
+    // set start position [row-number, key-index]
+    position   : [0,0],
+    // true = navigate the virtual keyboard, false = navigate in input/textarea
+    toggleMode : false,
+    // css class added to the keyboard when toggle mode is on
+    focusClass : 'hasFocus'
 
     // **** deprecated ****
     // now set by $.keyboard.navigationKeys.toggle;
@@ -548,11 +601,16 @@ $('#keyboard')
   // keyboard plugin - see the full list of options above.
   .keyboard(options1)
   .addScramble({
-    targetKeys    : /[a-z\d]/i, // keys to randomize
-    byRow         : true,       // randomize by row, otherwise randomize all keys
-    byKeySet      : false,      // if true, randomize one keyset & duplicate
-    randomizeOnce : true,       // if true, randomize only once on keyboard visible
-    init          : null        // function(keyboard){}
+    // keys to randomize (regex)
+    targetKeys    : /[a-z\d]/i,
+    // true = randomize by row, otherwise randomize all keys
+    byRow         : true,
+    // true = randomize one keyset & duplicate
+    byKeySet      : false,
+    // true = randomize only once on keyboard visible
+    randomizeOnce : true,
+    // scramble extension initialized callback
+    init          : null // function(keyboard){}
   });
 ```
 
@@ -632,12 +690,15 @@ This CSS has been included in the keyboard.css file to style the keyboard overla
   right: 0;
   background: rgba(0, 0, 0, 0.5);
 }
-/* the actual popup styling, class names from the css.container option are also added */
+/* the actual popup styling, class names from the css.container option
+ are also added */
 .ui-keyboard-popup {
   display: inline-block;
-  /* default buttons are 2em wide + .1em margin on either side (set in .ui-keyboard-button definition);
-  so use multiples of 2.2em for a max-width if you don't want any extra white space on the sides,
-  e.g. 5 buttons * 2.2em = 11em, 6 buttons * 2.2em = 13.2em, etc */
+  /* default buttons are 2em wide + .1em margin on either side (set in
+   .ui-keyboard-button definition); so use multiples of 2.2em for a
+   max-width if you don't want any extra white space on the sides,
+   e.g. 5 buttons * 2.2em = 11em, 6 buttons * 2.2em = 13.2em, etc
+  */
   max-width: 22em; /* 10 buttons */
 }
 ```
@@ -649,7 +710,8 @@ Javascript
 $.extend( $.keyboard.altKeys, {
   // additional "fancy" exclamation points!
   '!' : '\u00a1 \u2762 \u2763',
-  // action keys the "!!" makes the button get the "ui-state-active" (set by the css.buttonActive option)
+  // action keys the "!!" makes the button get the "ui-state-active"
+  // (set by the css.buttonActive option)
   'enter' : '{!!clear} {!!a} {!!c}',
   // smileys
   '\u263a' : '\u2639 \u263b'
@@ -663,14 +725,15 @@ $('#keyboard')
     // event triggered when popup is visible
     popupVisible : 'popup-visible'
   })
-  // optional: use popup visible event to do something to the overlay, popup container or buttons
+  // optional: use popup visible event to do something to the overlay,
+  // popup container or buttons
   .on('popup-visible', function(){
     // access the overlay from keyboard.altKeyPopup_$overlay
-    // or the keys container from keyboard.altKeyPopup_$overlay.find('.ui-keyboard-popup')
-    // or the keys from keyboard.altKeyPopup_$overlay.find('.ui-keyboard-button')
+    // or keys container from keyboard.altKeyPopup_$overlay.find('.ui-keyboard-popup')
+    // or keys from keyboard.altKeyPopup_$overlay.find('.ui-keyboard-button')
     var keyboard = $(this).data('keyboard');
-    // reposition the popup - setting top to zero & left to zero will overlap the preview
-    // input, if usePreview is true
+    // reposition the popup - setting top to zero & left to zero will
+    // overlap the preview input, if usePreview is true
     keyboard.altKeyPopup_$overlay.find('.ui-keyboard-popup').css({
       top: 0,
       left: 0
@@ -697,10 +760,14 @@ $('#qwerty')
 		charAttr   : 'data-character',
 		// # character(s) next to the caret (can be negative for RTL)
 		charIndex  : 1,
-		// caret adjustments
-		offsetX    : 0, // adjust horizontal position (pixels)
-		offsetY    : 0, // adjust vertical position (pixels); also adjust margin-top in css
-		adjustHt   : 0  // adjust caret height (pixels)
+
+		// *** caret adjustments ***
+		// adjust horizontal position (pixels)
+		offsetX    : 0,
+		// adjust vertical position (pixels); also adjust margin-top in css
+		offsetY    : 0,
+		// adjust caret height (pixels)
+		adjustHt   : 0
 	});
 ```
 
@@ -711,7 +778,8 @@ CSS
 /* margin-top => is added to the caret height (top & bottom) */
 .ui-keyboard-caret { background: #c00; width: 1px; margin-top: 3px; }
 
-/* Additional css to make the caret blinky; NOT included in the keyboard.css file */
+/* Additional css to make the caret blinky; NOT included in the
+ keyboard.css file */
 .blinking-cursor {
   -webkit-animation: 1s blink step-end infinite;
   -moz-animation:    1s blink step-end infinite;
