@@ -76,6 +76,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Bootstrap dark theme](http://jsfiddle.net/Mottie/egb3a1sk/494/) - This demo uses Bootswatch Dark theme.
 * [Make keyboard draggable](http://jsfiddle.net/Mottie/MK947/2383/) - add a bar across the top of the keyboard and use that as a handle to make the keyboard draggable.
 * [Swap layout based on external link](http://jsfiddle.net/Mottie/egb3a1sk/123/) - see [issue #333](https://github.com/Mottie/Keyboard/issues/333).
+* [Multiple keyboards with different styles](http://jsfiddle.net/Mottie/egb3a1sk/591/) - see [issue #378](https://github.com/Mottie/Keyboard/issues/378).
 
 ### Custom keys
 * [Custom Action Key](http://jsfiddle.net/Mottie/MK947/36/) - Add double exclamation points (`!!`) to the action key name only in the layout to make the key stand out.
