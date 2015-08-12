@@ -55,14 +55,15 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 ## Playgrounds
 
 * [Basic Keyboard Playground](http://jsfiddle.net/Mottie/egb3a1sk/)
-* [Alt-keys]().
-* [Autocomplete]().
+* [Alt-keys](http://jsfiddle.net/Mottie/z2smeccv/).
+* [Autocomplete](http://jsfiddle.net/Mottie/n6xeoLyp/).
 * [Caret](http://jsfiddle.net/Mottie/24n8wsak/) (includes extra css for password preview).
-* [Extender]().
-* [Keyset]().
-* [Navigate]().
-* [Scramble]().
-* [Typing]().
+* [Extender](http://jsfiddle.net/Mottie/eu7u0bad/).
+* [Keyset](http://jsfiddle.net/Mottie/c2nmeop2/).
+* [Navigate](http://jsfiddle.net/Mottie/c6ftvy7r/).
+* [Scramble](http://jsfiddle.net/Mottie/65apbufj/).
+* [Typing](http://jsfiddle.net/Mottie/4180axxn/).
+* Sorry, no Mobile demo because it doesn't like jsFiddle.
 
 ## **More Demos**
 
