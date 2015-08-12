@@ -63,7 +63,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Navigate](http://jsfiddle.net/Mottie/c6ftvy7r/).
 * [Scramble](http://jsfiddle.net/Mottie/65apbufj/).
 * [Typing](http://jsfiddle.net/Mottie/4180axxn/).
-* Sorry, no Mobile demo because it doesn't like jsFiddle.
+* Sorry, no Mobile extension demo because it doesn't like jsFiddle.
 
 ## **More Demos**
 
