@@ -1,5 +1,6 @@
 Options:
-<a href="#alwaysopen">alwaysOpen</a> | <a href="#stayopen">stayOpen</a> | <a href="#usepreview">usePreview</a> |
+<a href="#alwaysopen">alwaysOpen</a> | <a href="#initialfocus">initialFocus</a> | <a href="#nofocus">noFocus</a> |
+<a href="#stayopen">stayOpen</a> | <a href="#ignoreesc">ignoreEsc</a> | <a href="#usepreview">usePreview</a> |
 <a href="#autoaccept">autoAccept</a> | <a href="#autoacceptonesc">autoAcceptOnEsc</a> | <a href="#lockinput">lockInput</a> |
 <a href="#restrictinput">restrictInput</a> | <a href="#acceptvalid">acceptValid</a> | <a href="#tabnavigation">tabNavigation</a> |
 <a href="#enternavigation">enterNavigation</a> | <a href="#entermod">enterMod</a> | <a href="#stopatend">stopAtEnd</a> |
@@ -22,11 +23,45 @@ Options:
 * When a keyboard is initially open, the input will get focus when this option is set to `true`.
 * If set to `false`, focus will not be applied to the input. The user will need to manually click inside the input to begin manual typing; but clicking on the virtual keyboard will enter and give focus to the input.
 
+## <a name="nofocus">**noFocus**</a> - [Boolean]
+
+* Avoid focusing the input the keyboard is attached to if set to `true`.
+* The hardware keyboard will generally not work when this is used. Setting **lockInput** to `true` is recommended for best results.
+* Used with `onfocus` handler that blurs the input, this can help avoid the built-in keyboard popping up at all on touch devices (particularly avoiding performance problems on Safari).
+
+    ```javascript
+    $('#demo_without_preview')
+        .on('focus',function(){
+            this.blur();
+        })
+        .keyboard({
+            noFocus: true,
+            usePreview: false
+        })
+        .addCaret();
+    $('#demo_with_preview')
+        .on('focus',function(){
+            this.blur();
+        })
+        .keyboard({
+            noFocus: true,
+            visible: function(evt,kb){
+                kb.$preview.on('focus',function(){ this.blur(); });
+            }
+        })
+        .addCaret();
+    ```
+
 ## <a name="stayopen">**stayOpen**</a> - [Boolean]
 
 * Keyboard remains open when input loses focus.
 * When `true`, the keyboard will not automatically close when the input loses focus. It will close when another keyboard is opened or if the user presses accept, cancel or escape.
 * If `false`, the keyboard will automatically close when the input loses focus, or the user presses accept, cancel or escape.
+* Default is `false`.
+
+## <a name="ignoreesc">**ignoreEsc**</a> - [Boolean]
+
+* When `true`, escape does not close the keyboard.
 * Default is `false`.
 
 ## <a name="usepreview">**usePreview**</a> - [Boolean]
@@ -271,7 +306,7 @@ Options:
 
     * Then you just need to define the combo `'<' : { 3:"\u2665" }` in the combos option when initializing the plugin (see above).
 
-* Here is another example on how to replace the apostrophe (`'`) with an acute accent (`´`) - see [issue #133](https://github.com/Mottie/Keyboard/issues/133).
+* Here is another example on how to replace the apostrophe (`'`) with an acute accent (`Â´`) - see [issue #133](https://github.com/Mottie/Keyboard/issues/133).
 
     ```javascript
     // Add acute accent combos
