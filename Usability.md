@@ -27,23 +27,21 @@ Options:
 
 * Avoid focusing the input the keyboard is attached to if set to `true`.
 * The hardware keyboard will generally not work when this is used. Setting **lockInput** to `true` is recommended for best results.
-* Used with `onfocus` handler that blurs the input, this can help avoid the built-in keyboard popping up at all on touch devices (particularly avoiding performance problems on Safari).
+* Used with `lockInput` and an `onfocus` handler that blurs the input, this can help avoid the built-in keyboard popping up at all on touch devices.
 
     ```javascript
     $('#demo_without_preview')
-        .on('focus',function(){
-            this.blur();
-        })
+        .on('focus',function(){ this.blur(); })
         .keyboard({
+            lockInput: true,
             noFocus: true,
             usePreview: false
         })
         .addCaret();
     $('#demo_with_preview')
-        .on('focus',function(){
-            this.blur();
-        })
+        .on('focus',function(){ this.blur(); })
         .keyboard({
+            lockInput: true,
             noFocus: true,
             visible: function(evt,kb){
                 kb.$preview.on('focus',function(){ this.blur(); });
