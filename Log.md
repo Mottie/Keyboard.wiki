@@ -1,3 +1,22 @@
+### Version 1.25.1 (8/17/2015)
+
+* Change `package.json` to use the new spdx license expression syntax.
+* Core
+  * Add keyboard data to the preview input & keyboard, so using any of these methods will return the keyboard object:
+
+    ```js
+    // original method
+    var keyboard = $('input').data('keyboard');
+    // find currently focused keyboard & get keyboard object from it
+    var keyboard = $('.ui-keyboard-has-focus').data('keyboard');
+    // find currently focused keyboard preview input (only works if usePreview is true)
+    var keyboard = $('.ui-keyboard-has-focus .ui-keyboard-preview').data('keyboard');
+    ```
+
+    Thanks to [@isfs](https://github.com/isfs) for these additions!
+
+* Autocomplete: correctly position autocomplete popup on subsequent keyboard openings. Fixes [issue #382](https://github.com/Mottie/Keyboard/issues/382).
+
 ### Version 1.25.0 (8/12/2015)
 
 * Core
