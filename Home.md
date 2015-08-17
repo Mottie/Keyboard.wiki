@@ -101,6 +101,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Using a keyboard within a dialog](http://jsfiddle.net/Mottie/egb3a1sk/133/) - Using jQuery UI Dialog. See [issue #335](https://github.com/Mottie/Keyboard/issues/335).
 * [Disable Accept & Bksp keys when preview is empty](http://jsfiddle.net/Mottie/egb3a1sk/178/).
 * [Use with select2](http://jsfiddle.net/Mottie/egb3a1sk/230/). See [Stackoverflow](http://stackoverflow.com/q/29298356/145346).
+* [Zoom in initially](http://jsfiddle.net/Mottie/f6d49/82/) for caret placement; using [AnythingZoomer](https://github.com/CSS-Tricks/AnythingZoomer).
 
 ### Implemented
 * [Touch key auto-repeat](http://jsfiddle.net/Mottie/Em8sG/1253/) - Simulate keydown repeating character with touchstart/mousedown. This is now built into version 1.9+.
