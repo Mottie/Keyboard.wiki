@@ -16,8 +16,10 @@
 ## [[Usability]]
 
 * `alwaysOpen` - [Boolean] Keyboard will always remain visible.
-* `initialFocus` [Boolean] Give the preview initial focus when the keyboard becomes visible
+* `initialFocus` [Boolean] Give the preview initial focus when the keyboard becomes visible.
+* `noFocus` [Boolean] Avoid focusing the input the keyboard is attached to.
 * `stayOpen` - [Boolean] Keyboard remains open when input loses focus.
+* `ignoreEsc` - [Boolean] Escape does not close the keyboard.
 * `usePreview` - [Boolean] Include a preview input or use the original.
 * `autoAccept` - [Boolean] Auto-accept content when clicking outside the keyboard (popup will close)
 * `autoAcceptOnEsc` - [Boolean] Auto-accept content even if the user presses escape (only works if `autoAccept` is `true`)
