@@ -1,3 +1,8 @@
+### Version 1.25.2 (8/18/2015)
+
+* Caret extension:
+  * Include `null` when using `getComputedStyle` to prevent errors in older browsers. Fixes [issue #384](https://github.com/Mottie/Keyboard/issues/384).
+
 ### Version 1.25.1 (8/17/2015)
 
 * Change `package.json` to use the new spdx license expression syntax.
