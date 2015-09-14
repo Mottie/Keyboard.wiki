@@ -1,3 +1,7 @@
+### Version 1.25.5 (9/14/2015)
+
+* Grunt: update dependencies.
+
 ### Version 1.25.4 (9/14/2015)
 
 * Core:
