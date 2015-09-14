@@ -1,3 +1,16 @@
+### Version 1.25.4 (9/14/2015)
+
+* Core:
+  * `resetDefault` option now behaves properly; set default to `true`. Fixes [issue #387](https://github.com/Mottie/Keyboard/issues/387).
+  * Active meta keys get a `css.buttonActive` class name, again
+* Typing: Update for modified `data-action` from v1.24.0. Fixes [issue #391](https://github.com/Mottie/Keyboard/issues/391).
+
+### Version 1.25.3 (8/19/2015)
+
+* Caret extension:
+  * Use jQuery `position()` method instead of DOM offset. Merged in [pull #383](https://github.com/Mottie/Keyboard/pull/383), thanks [@isfs](https://github.com/isfs)!
+  * Prevent javascript error while using physical keyboard tab. Fixes [issue #385](https://github.com/Mottie/Keyboard/issues/385).
+
 ### Version 1.25.2 (8/18/2015)
 
 * Caret extension:
