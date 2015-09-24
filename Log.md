@@ -1,3 +1,8 @@
+### Version 1.25.6 (9/24/2015)
+
+* Caret: Fix caret when currently focused keyboard is refocused with no preview window. See [pull #394](https://github.com/Mottie/Keyboard/pull/394), thanks [@isfs](https://github.com/isfs)!
+* Grunt: update dependencies, again.
+
 ### Version 1.25.5 (9/14/2015)
 
 * Grunt: update dependencies.
