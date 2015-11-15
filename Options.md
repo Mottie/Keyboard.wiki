@@ -25,6 +25,7 @@
 * `autoAcceptOnEsc` - [Boolean] Auto-accept content even if the user presses escape (only works if `autoAccept` is `true`)
 * `lockInput` - [Boolean] Allow access to the preview window from outside the virtual keyboard.
 * `restrictInput` - [Boolean] Prevents keys not in the displayed keyboard from being typed in the input area.
+* `restrictInclude` - [String] Additional characters to allow when `restrictInput` is set (space separated).
 * `acceptValid` - [Boolean] Check input against validate function; toggles the accept button (disabled if invalid).
 * `cancelClose` - [Boolean] if acceptValid is true & the validate function returns false, this option will cancel the close by the accept button
 * `tabNavigation` - [Boolean] Allow using the tab key to navigate between other inputs on the page.

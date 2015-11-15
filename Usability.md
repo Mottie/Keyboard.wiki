@@ -96,6 +96,13 @@ Options:
 * If `true`, when the user types or pastes in any keys not found in the virtual keyboard, those characters will be removed.
 * Default is `false`.
 
+## <a name="restricticlude">**restrictInclude**</a> - [String]
+
+* Additional list of characters or words that will be allowed when the `restrictInput` option is `true`.
+* For example, the main demo [`hex` input](http://mottie.github.io/Keyboard/#hex) keyset only shows 0-9 and "A" to "F". This option is used to include lower case "a" to "f"
+* Add as a string of space-separated values: e.g. `'a b foo \ud83d\ude38'`
+* Default is `''` (empty string).
+
 ## <a name="acceptvalid">**acceptValid**</a> - [Boolean]
 
 * Continually check input against the validate function.
