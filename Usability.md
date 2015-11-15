@@ -2,13 +2,13 @@ Options:
 <a href="#alwaysopen">alwaysOpen</a> | <a href="#initialfocus">initialFocus</a> | <a href="#nofocus">noFocus</a> |
 <a href="#stayopen">stayOpen</a> | <a href="#ignoreesc">ignoreEsc</a> | <a href="#usepreview">usePreview</a> |
 <a href="#autoaccept">autoAccept</a> | <a href="#autoacceptonesc">autoAcceptOnEsc</a> | <a href="#lockinput">lockInput</a> |
-<a href="#restrictinput">restrictInput</a> | <a href="#acceptvalid">acceptValid</a> | <a href="#tabnavigation">tabNavigation</a> |
-<a href="#enternavigation">enterNavigation</a> | <a href="#entermod">enterMod</a> | <a href="#stopatend">stopAtEnd</a> |
-<a href="#appendlocally">appendLocally</a> | <a href="#appendto">appendTo</a> | <a href="#stickyshift">stickyShift</a> |
-<a href="#preventpaste">preventPaste</a> | <a href="#carettoend">caretToEnd</a> | <a href="#scrolladjustment">scrollAdjustment</a> |
-<a href="#maxlength">maxLength</a> | <a href="#maxinsert">maxInsert</a> | <a href="#repeatdelay">repeatDelay</a> |
-<a href="#repeatrate">repeatRate</a> | <a href="#resetdefault">resetDefault</a> | <a href="#openon">openOn</a> |
-<a href="#keybinding">keyBinding</a> | <a href="#useWheel">useWheel</a> | <a href="#usecombos">useCombos</a> |
+<a href="#restrictinput">restrictInput</a> | <a href="#restrictinclude">restrictInclude</a> | <a href="#acceptvalid">acceptValid</a> |
+<a href="#tabnavigation">tabNavigation</a> | <a href="#enternavigation">enterNavigation</a> | <a href="#entermod">enterMod</a> |
+<a href="#stopatend">stopAtEnd</a> | <a href="#appendlocally">appendLocally</a> | <a href="#appendto">appendTo</a> |
+<a href="#stickyshift">stickyShift</a> | <a href="#preventpaste">preventPaste</a> | <a href="#carettoend">caretToEnd</a> |
+<a href="#scrolladjustment">scrollAdjustment</a> | <a href="#maxlength">maxLength</a> | <a href="#maxinsert">maxInsert</a> |
+<a href="#repeatdelay">repeatDelay</a> | <a href="#repeatrate">repeatRate</a> | <a href="#resetdefault">resetDefault</a> |
+<a href="#openon">openOn</a> | <a href="#keybinding">keyBinding</a> | <a href="#useWheel">useWheel</a> | <a href="#usecombos">useCombos</a> |
 <a href="#combos">combos</a>
 
 ## <a name="alwaysopen">**alwaysOpen**</a> - [Boolean]
@@ -96,7 +96,7 @@ Options:
 * If `true`, when the user types or pastes in any keys not found in the virtual keyboard, those characters will be removed.
 * Default is `false`.
 
-## <a name="restricticlude">**restrictInclude**</a> - [String]
+## <a name="restrictinclude">**restrictInclude**</a> - [String]
 
 * Additional list of characters or words that will be allowed when the `restrictInput` option is `true`.
 * For example, the main demo [`hex` input](http://mottie.github.io/Keyboard/#hex) keyset only shows 0-9 and "A" to "F". This option is used to include lower case "a" to "f"
