@@ -1,3 +1,16 @@
+### Version 1.25.7 (11/15/2015)
+
+* Readme: Add link to ng-virtual-keyboard for Angular JS.
+* `alwaysOpen` changes:
+  * Do not redefine stored preview object when alwaysOpen.
+  * `alwaysOpen` keyboards are now activated without using focus. Fixes [issue #395](https://github.com/Mottie/Keyboard/issues/395).
+* Restricted input compare to string. Fixes [issue #399](https://github.com/Mottie/Keyboard/issues/399).
+* Add `restrictInclude` option & update hex demo.
+* Do not include space with enter unless using old IE.
+* Mousewheel tweak, possible fix for [issue #379](https://github.com/Mottie/Keyboard/issues/379).
+* Clear clone variable on keyboard close. Fixes [issue #397](https://github.com/Mottie/Keyboard/issues/397) & [pull #398](https://github.com/Mottie/Keyboard/pull/398).
+* `openOn` option now allows multiple events.
+
 ### Version 1.25.6 (9/24/2015)
 
 * Caret: Fix caret when currently focused keyboard is refocused with no preview window. See [pull #394](https://github.com/Mottie/Keyboard/pull/394), thanks [@isfs](https://github.com/isfs)!
