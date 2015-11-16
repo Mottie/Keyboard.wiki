@@ -44,13 +44,13 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 ## **Main Demos**
 
 * [Main demo](http://mottie.github.com/Keyboard/index.html) - Include demos of almost all of the keyboard features
-* [Basic demo](http://mottie.github.com/Keyboard/basic.html) - Use this as a starter for any project.
-* [Mobile extension](http://mottie.github.com/Keyboard/mobile.html) - A demo using jQuery mobile and it's themes.
-* [Mobile extension numeric demo](http://mottie.github.io/Keyboard/jquery-mobile-1.4.html) - A demo using jQuery mobile and it's themes.
-* [Layouts](http://mottie.github.com/Keyboard/layouts.html) - Different language layouts (slowly adding more).
-* [Scramble](http://mottie.github.io/Keyboard/scramble.html) - Scramble keyboard layout (by row or all alphanumeric characters).
-* [Navigate extension](http://mottie.github.com/Keyboard/navigate.html) - A demo of the navigation extension; press F1 to toggle modes.
-* [Calculator](http://mottie.github.com/Keyboard/calculator.html) - My feeble attempt at making a scientific calculator.
+* [Basic demo](http://mottie.github.io/Keyboard/docs/basic.html) - Use this as a starter for any project.
+* [Mobile extension](http://mottie.github.io/Keyboard/docs/mobile.html) - A demo using jQuery mobile and it's themes.
+* [Mobile extension numeric demo](http://mottie.github.io/Keyboard/docs/jquery-mobile-1.4.html) - A demo using jQuery mobile and it's themes.
+* [Layouts](http://mottie.github.io/Keyboard/docs/layouts.html) - Different language layouts (slowly adding more).
+* [Scramble](http://mottie.github.io/Keyboard/docs/scramble.html) - Scramble keyboard layout (by row or all alphanumeric characters).
+* [Navigate extension](http://mottie.github.io/Keyboard/docs/navigate.html) - A demo of the navigation extension; press F1 to toggle modes.
+* [Calculator](http://mottie.github.io/Keyboard/docs/calculator.html) - My feeble attempt at making a scientific calculator.
 
 ## Playgrounds
 
