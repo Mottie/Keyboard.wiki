@@ -1,3 +1,12 @@
+### Version 1.25.8 (11/21/2015)
+
+* Add endrow break after spaces. Fixes [issue #402](https://github.com/Mottie/Keyboard/issues/402).
+* Remove extraneous preview data-attributes. Fixes [issue #351](https://github.com/Mottie/Keyboard/issues/351).
+* Grunt:
+  * Update dependencies.
+  * Add rudimentary unit testing.
+* Destroy: remove isCurrent class.
+
 ### Version 1.25.7 (11/15/2015)
 
 * Readme: Add link to ng-virtual-keyboard for Angular JS.
