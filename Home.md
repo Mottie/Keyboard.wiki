@@ -101,8 +101,12 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Using a keyboard within a dialog](http://jsfiddle.net/Mottie/egb3a1sk/133/) - Using jQuery UI Dialog. See [issue #335](https://github.com/Mottie/Keyboard/issues/335).
 * [Disable Accept & Bksp keys when preview is empty](http://jsfiddle.net/Mottie/egb3a1sk/178/).
 * [Use with select2](http://jsfiddle.net/Mottie/egb3a1sk/230/). See [Stackoverflow](http://stackoverflow.com/q/29298356/145346).
-* [Zoom in initially](http://jsfiddle.net/Mottie/f6d49/82/) for caret placement; using [AnythingZoomer](https://github.com/CSS-Tricks/AnythingZoomer).
+* [Zoom in initially](http://jsfiddle.net/Mottie/f6d49/94/) for caret placement; using [AnythingZoomer](https://github.com/CSS-Tricks/AnythingZoomer).
 * [Toggle stickyShift](http://jsfiddle.net/Mottie/egb3a1sk/928/) with a long click on the shift key.
+
+### Use with editors
+* [Use with Codemirror](http://jsfiddle.net/Mottie/MK947/4021/) - Not fully implemented! See [issue #306](https://github.com/Mottie/Keyboard/issues/306#issuecomment-133707121); thanks [jsbain](https://github.com/jsbain)!
+* [Use with Ace editor](http://jsfiddle.net/MK947/4104/) - see [issue #306](https://github.com/Mottie/Keyboard/issues/306#issuecomment-158651377); thanks [@knod](https://github.com/knod)!
 
 ### Implemented
 * [Touch key auto-repeat](http://jsfiddle.net/Mottie/Em8sG/1253/) - Simulate keydown repeating character with touchstart/mousedown. This is now built into version 1.9+.
