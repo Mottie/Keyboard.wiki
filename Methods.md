@@ -295,6 +295,7 @@ Note that if the variable has a `$` in it's name, then it is a jQuery object.
   * `keyset` - array of keyset states for: `[ shift, alt, meta ]` keys.
   * `event` - last keyboard event (either `keypress`, `mousedown` or `touchstart`).
   * `eventTime` - time of last event, likely not the same as the `keyboard.last.event.timeStamp` value. In v1.22.0, this contains the time when the keyboard closed - useful if you want to prevent reopening the same keyboard when clicking an external link; see [#333](https://github.com/Mottie/Keyboard/issues/333).
+  * `virtual` - (boolean) if `true`, the virtual keyboard caused the last (usually "change") event. If `false`, the physical keyboard caused the last event.
 
 ### States
 
