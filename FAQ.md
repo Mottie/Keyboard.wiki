@@ -14,5 +14,9 @@
 
 ### A: I'm glad you asked! Details can be found on the [[Contributing]] page.
 
+## **Q: Why do key presses lay (get delayed) while typing on my mobile device?
+
+### A: The mousewheel plugin interferes somehow and behaves as if a mousewheel were available. Completely remove the mousewheel plugin to fix this problem (ref: [#379](https://github.com/Mottie/Keyboard/issues/379) & [#411](https://github.com/Mottie/Keyboard/issues/411)).
+
 ***
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

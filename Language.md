@@ -49,6 +49,13 @@ jQuery.keyboard.language.sq = {
     * `'tab'    : '\u21e5 Tab:Tab'` - Tab button text (Note: \u21b9 is the true tab symbol (left & right arrows) but not used here)
     * `'toggle' : ' '` - Toggle keyboard (replaced by a background image; used to enable or disable all keys & input)
 
+* In v1.25.9, the following default values were added. This content is only shown in the title of the key to show the state of the key:
+
+    * 'valid'    : 'valid' - Added to the accept key title when `acceptValid` is `true` &amp; the `validate` function returns `true`.
+    * 'invalid'  : 'invalid' - Added to the accept key title when `acceptValid` is `true` &amp; the `validate` function returns `false`.
+    * 'active'   : 'active' - Added to the combo key title when combo keys are active (`useCombos` is `true`).
+    * 'disabled' : 'disabled' - Added to the combo key title when combo keys are disabled (`useCombos` is `false`).
+
 ## **wheelMessage** - [String]
 
 * Message to tell users about the hidden feature.
