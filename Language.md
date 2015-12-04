@@ -7,6 +7,8 @@ Options:
 <a href="#rtl">rtl</a> (right-to-left) |
 <a href="#example">Example</a>
 
+---
+
 The language definition within each layout file is set to the target the [ISO 639-1 code](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) for the language. For example, for the albanian language, the code is "sq".
 
 Each block within this language definition is described in more detail below.
