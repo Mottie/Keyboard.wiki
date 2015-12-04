@@ -1,3 +1,11 @@
+Sections:
+<a href="#getobject">Get keyboard Object</a> |
+<a href="#openkeyboard">Open keyboard</a> |
+<a href="#addcontent"></a> |
+<a href="#typingcontent"></a> |
+<a href="#enabledisable"></a>
+
+<a name="getobject"></a>
 ## Get the keyboard object
 
 The following methods are equivalent:
@@ -13,6 +21,7 @@ The examples below use the following button HTML
 <button class="open">Open Keyboard</button>
 ```
 
+<a name="openkeyboard"></a>
 ## Open the keyboard
 
 Open the keyboard by clicking on a button:
@@ -23,6 +32,7 @@ $('button.open').click(function(){
 });
 ```
 
+<a name="addcontent"></a>
 ## Open keyboard, then immediately add content
 
 ```javascript
@@ -34,6 +44,7 @@ $('button.open').click(function(){
 });
 ```
 
+<a name="typingcontent"></a>
 ## Open keyboard, then simulate typing in content
 
 This needs the typing extension loaded and initialized - see the [[Setup]] page for more details.
@@ -50,6 +61,7 @@ $('button.open').click(function(){
 });
 ```
 
+<a name="enabledisable"></a>
 ### Dynamically enable or disable the keyboard keys & input
 
 Add a `{toggle}` button to your keyboard, or if your keyboard is always open, you can add an external button to toggle the keyboard state:

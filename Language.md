@@ -1,3 +1,12 @@
+Options:
+<a href="#language">language</a> |
+<a href="#display">display</a> |
+<a href="#wheelmessage">wheelMessage</a> |
+<a href="#comboregex">comboRegex</a> |
+<a href="#combos">combos</a> |
+<a href="#rtl">rtl</a> (right-to-left) |
+<a href="#example">Example</a>
+
 The language definition within each layout file is set to the target the [ISO 639-1 code](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) for the language. For example, for the albanian language, the code is "sq".
 
 Each block within this language definition is described in more detail below.
@@ -11,11 +20,12 @@ jQuery.keyboard.language.sq = {
 	rtl          : [Boolean]
 ```
 
-
+<a name="language"></a>
 ## **language** [String]
 * If set to a matching ISO 639-1 code, the language setting from that language will override the layout set language.
 * Default is `null` to allow the layout set language to be used.
 
+<a name="display"></a>
 ## **display** - [Object]
 
 * Button language / symbol options
@@ -56,6 +66,7 @@ jQuery.keyboard.language.sq = {
     * 'active'   : 'active' - Added to the combo key title when combo keys are active (`useCombos` is `true`).
     * 'disabled' : 'disabled' - Added to the combo key title when combo keys are disabled (`useCombos` is `false`).
 
+<a name="wheelmessage"></a>
 ## **wheelMessage** - [String]
 
 * Message to tell users about the hidden feature.
@@ -63,13 +74,14 @@ jQuery.keyboard.language.sq = {
 * The text is added to the title attribute of the key, so if you want to have a tooltip attached to it. You will probably need a 'live' tooltip that targets the 'ui-keyboard-button' class.
 * The default (English) message is `'Use mousewheel to see other keys'`.
 
-
+<a name="comboregex"></a>
 ## **comboRegex** - [RegExp]
 
 * Include any additional combo keys used for the language within this regular expression.
 * This regular expression will override the default from `$.keyboard.comboRegex`.
-* The default contained within the `$.keyboard.comboRegex` is `/([`\'~\^\"ao])([a-z])/mig`
+* The default contained within the `$.keyboard.comboRegex` is `/([`\'~\^\"ao])([a-z])/mig`.
 
+<a name="combos"></a>
 ## **combos** - [Object]
 
 * Add desired combo keys using this format
@@ -84,6 +96,7 @@ jQuery.keyboard.language.sq = {
 * The object that follows contains the symbol which when combined with the key will result in a combo, e.g. (`/d` becomes `đ`)
 * To remove any existing combos, just set the key to an empty object: `"'" : {} // remove apostrophe combo`
 
+<a name="rtl"></a>
 ## **rtl** - [Boolean]
 
 * Boolean flag indicating that a language is in the direction from right-to-left
@@ -96,6 +109,7 @@ jQuery.keyboard.language.sq = {
 
 * By default, this option is `false`.
 
+<a name="example"></a>
 ## Example
 
 * This is the Albanian language file

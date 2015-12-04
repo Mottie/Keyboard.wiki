@@ -1,4 +1,16 @@
-Sections: <a href="#layout">layout</a> | <a href="#customLayout">customLayout</a> (  <a href="#action">action keys</a> | <a href="#meta">meta Keys</a> | <a href="#spacers">spacers</a> | <a href="#naming">key names</a> ) | <a href="#position">position</a> | <a href="#reposition">reposition</a> | <a href="#css">css</a> | <a href="#deprecated">deprecated</a> | <a href="#contribute">contribute a layout</a>
+Sections:
+* Options:
+<a href="#layout">layout</a> |
+<a href="#customLayout">customLayout</a>
+( <a href="#action">action keys</a> |
+  <a href="#meta">meta Keys</a> |
+  <a href="#spacers">spacers</a> |
+  <a href="#naming">key names</a> ) |
+<a href="#position">position</a> |
+<a href="#reposition">reposition</a> |
+<a href="#css">css</a>
+* <a href="#deprecated">Deprecated</a>
+* <a href="#contribute">Contribute a layout</a>
 
 ## <a name="layout">**layout**</a> - [String]
 

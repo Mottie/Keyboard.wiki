@@ -1,3 +1,9 @@
+Sections:
+<a href="#addaction">Add Acion Keys</a> |
+<a href="#modifyaction">Modify Action Keys</a> |
+<a href="#defaultaction">Default Actions</a>
+
+<a name="addaction"></a>
 ## Add Action Keys
 
 * Add a keyaction function, e.g.
@@ -86,6 +92,7 @@ $('#keyboard').keyboard({
 
 * See the [scientific calculator script](https://github.com/Mottie/Keyboard/blob/master/demo/calculator.js) for a lot more examples.
 
+<a name="modifyaction"></a>
 ## Modify an Action Key
 
 * As described in [this issue](https://github.com/Mottie/Keyboard/issues/7#issuecomment-966476), you could modify the enter key action (both typed and clicked in the virtual keyboard) to submit the form when activated.
@@ -101,6 +108,7 @@ $.keyboard.keyaction.enter = function(base){
 };
 ```
 
+<a name="defaultaction"></a>
 ## Default Actions
 * Any of the following keyaction functions can be modified as desired.
 * I wouldn't recommend modifying the "alt", "shift" or "meta" functions. As they change the visible keyset, but I left it in here to show how to determine which keyset is active or to even switch them.
