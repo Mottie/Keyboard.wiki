@@ -1,3 +1,21 @@
+### Version 1.25.10 (12/5/2015)
+
+* Themes:
+  * Add missing definitions to custom themes.
+  * Add minified custom themes.
+  * Keep keyboard centered while resizing textarea.
+* Core:
+  * Prevent `beforeVisible` & `visible` events when `alwaysOpen` is `true`.
+  * Save caret immediately before changing focus.
+  * Keyboard now works with `readonly` set on input prior to initialization.
+  * Move duplicate `touchstart` code to prevent lag on Mobile devices. Fixes issues [#379](https://github.com/Mottie/Keyboard/issues/379) &amp; [#411](https://github.com/Mottie/Keyboard/issues/411).
+  * Consolidate keyCodes to make the code more readable.
+* Extensions: update extensions to prevent duplicates. In case `alwaysOpen` is `true` & `beforeVisible` or `visible` events fire.
+* Miscellaneous:
+  * Main demo cleanup.
+  * Add "main" to `package.json`. Fixes [issue #414](https://github.com/Mottie/Keyboard/issues/414).
+  * Add & adjust Gitter badge to readme. Fixes [issue #413](https://github.com/Mottie/Keyboard/issues/413).
+
 ### Version 1.25.9 (11/25/2015)
 
 * Readme: Update &amp; elaborate. Fixes [issue #410](https://github.com/Mottie/Keyboard/issues/410).
