@@ -727,7 +727,7 @@ $('#keyboard')
   })
   // optional: use popup visible event to do something to the overlay,
   // popup container or buttons
-  .on('popup-visible', function(){
+  .on('popup-visible', function( keyboard ) {
     // access the overlay from keyboard.altKeyPopup_$overlay
     // or keys container from keyboard.altKeyPopup_$overlay.find('.ui-keyboard-popup')
     // or keys from keyboard.altKeyPopup_$overlay.find('.ui-keyboard-button')
@@ -738,6 +738,10 @@ $('#keyboard')
       top: 0,
       left: 0
     });
+  })
+  // popup close
+  .on('popup-hidden', function( keyboard ) {
+    // event fired when altkeypopup closes - added in v1.25.11
   });
 ```
 

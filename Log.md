@@ -1,3 +1,13 @@
+### Version 1.25.11 (12/10/2015)
+
+* Bower: Add development (non-minified) keyboard script. See [issue #418](https://github.com/Mottie/Keyboard/issues/418).
+* Core:
+  * Use correct event names while binding callback options.
+  * Make internal close function public.
+* AltKeysPopup:
+  * Compare altkeys to key data-value. See [issue #416](https://github.com/Mottie/Keyboard/issues/416).
+  * Add physical keyboard long hold & popup navigation. See [issue #416](https://github.com/Mottie/Keyboard/issues/416).
+
 ### Version 1.25.10 (12/5/2015)
 
 * Themes:
