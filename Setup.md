@@ -1,4 +1,19 @@
-Sections: <a href="#pagehead">Page Head</a> | <a href="#css">CSS</a> | <a href="#html">HTML</a> | <a href="#script">Script</a> | <a href="#extensions">Extensions</a> ( <a href="#autocomplete">Autocomplete</a>, <a href="#typing">Typing</a>, <a href="#mobile">Mobile</a>, <a href="#navigation">Navigation</a>, <a href="#previewkeyset">Preview Keyset</a>, <a href="#scramble">Scramble</a>, <a href="#extender">Extender</a>, <a href="#altkeyspopup">AltKeysPopup</a> )
+Sections:
+<a href="#pagehead">Page Head</a> |
+<a href="#css">CSS</a> |
+<a href="#html">HTML</a> |
+<a href="#script">Script</a> |
+<a href="#extensions">Extensions</a> (
+  <a href="#altkeyspopup">AltKeysPopup</a>,
+  <a href="#autocomplete">Autocomplete</a>,
+  <a href="#caret">Caret</a>,
+  <a href="#extender">Extender</a>,
+  <a href="#previewkeyset">Preview Keyset</a>,
+  <a href="#mobile">Mobile</a>,
+  <a href="#navigation">Navigation</a>,
+  <a href="#scramble">Scramble</a>,
+  <a href="#typing">Typing</a>
+)
 
 <a name="pagehead"></a>
 ## **Page Head**
@@ -358,6 +373,79 @@ $('#keyboard').keyboard({
 
 Make sure you include the appropriate extension script in the head (see the <a href="#pagehead">page head</a> section above)
 
+<a name="altkeyspopup"></a>
+## **AltKeysPopup**
+
+Adds alternative keys to display in a popup window after pressing and holding down a specified keyboard key. For example, pressing and holding down the "a" key would show these default alternatives: `å æ ā ă ą à á â ã ä`
+
+This CSS has been included in the keyboard.css file to style the keyboard overlay & popup button container.
+
+```css
+/*** Alt-Keys Popup extension (included in the keyboard.css file) ***/
+/* clickable overlay on top of keyboard to hide the popup */
+.ui-keyboard-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+/* the actual popup styling, class names from the css.container option
+ are also added */
+.ui-keyboard-popup {
+  display: inline-block;
+  /* default buttons are 2em wide + .1em margin on either side (set in
+   .ui-keyboard-button definition); so use multiples of 2.2em for a
+   max-width if you don't want any extra white space on the sides,
+   e.g. 5 buttons * 2.2em = 11em, 6 buttons * 2.2em = 13.2em, etc
+  */
+  max-width: 22em; /* 10 buttons */
+}
+```
+
+Javascript
+
+```js
+// add some extra popups
+$.extend( $.keyboard.altKeys, {
+  // additional "fancy" exclamation points!
+  '!' : '\u00a1 \u2762 \u2763',
+  // action keys the "!!" makes the button get the "ui-state-active"
+  // (set by the css.buttonActive option)
+  'enter' : '{!!clear} {!!a} {!!c}',
+  // smileys
+  '\u263a' : '\u2639 \u263b'
+});
+
+$('#keyboard')
+  .keyboard(options)
+  .addAltKeyPopup({
+    // time to hold down a button in milliseconds to trigger a popup
+    holdTime : 500,
+    // event triggered when popup is visible
+    popupVisible : 'popup-visible'
+  })
+  // optional: use popup visible event to do something to the overlay,
+  // popup container or buttons
+  .on('popup-visible', function( keyboard ) {
+    // access the overlay from keyboard.altKeyPopup_$overlay
+    // or keys container from keyboard.altKeyPopup_$overlay.find('.ui-keyboard-popup')
+    // or keys from keyboard.altKeyPopup_$overlay.find('.ui-keyboard-button')
+    var keyboard = $(this).data('keyboard');
+    // reposition the popup - setting top to zero & left to zero will
+    // overlap the preview input, if usePreview is true
+    keyboard.altKeyPopup_$overlay.find('.ui-keyboard-popup').css({
+      top: 0,
+      left: 0
+    });
+  })
+  // popup close
+  .on('popup-hidden', function( keyboard ) {
+    // event fired when altkeypopup closes - added in v1.25.11
+  });
+```
+
 <a name="autocomplete"></a>
 ## **Autocomplete**
 
@@ -376,55 +464,163 @@ $('#keyboard')
   .addAutocomplete();
 ```
 
-<a name="typing"></a>
-## **Typing**
+<a name="caret"></a>
+## **Caret**
 
-Visualize or simulate typing into the keyboard (tutorials or assist user input)
-
-Setup
+Add a caret, which can be styled, to the input or textarea
 
 ```js
-// Setup: targeting a specific keyboard, or use
-// $('.ui-keyboard-input') to target all
+// QWERTY Text Area
+// ********************
+$('#qwerty')
+	.keyboard(options)
+	.addCaret({
+		// extra class name added to the caret
+		// "ui-keyboard-caret" class is always added
+		caretClass : 'blinking-cursor',
+		// *** for future use ***
+		// data-attribute containing the character(s) next to the caret
+		charAttr   : 'data-character',
+		// # character(s) next to the caret (can be negative for RTL)
+		charIndex  : 1,
+
+		// *** caret adjustments ***
+		// adjust horizontal position (pixels)
+		offsetX    : 0,
+		// adjust vertical position (pixels); also adjust margin-top in css
+		offsetY    : 0,
+		// adjust caret height (pixels)
+		adjustHt   : 0
+	});
+```
+
+CSS
+
+```css
+/*** Caret extension definition; included in keyboard.css ***/
+/* margin-top => is added to the caret height (top & bottom) */
+.ui-keyboard-caret { background: #c00; width: 1px; margin-top: 3px; }
+
+/* Additional css to make the caret blinky; NOT included in the
+ keyboard.css file */
+.blinking-cursor {
+  -webkit-animation: 1s blink step-end infinite;
+  -moz-animation:    1s blink step-end infinite;
+  -ms-animation:     1s blink step-end infinite;
+  -o-animation:      1s blink step-end infinite;
+  animation:         1s blink step-end infinite;
+}
+@keyframes "blink"         { from, to { opacity: 100%; } 50% { opacity: 0; } }
+@-moz-keyframes blink      { from, to { opacity: 100%; } 50% { opacity: 0; } }
+@-webkit-keyframes "blink" { from, to { opacity: 100%; } 50% { opacity: 0; } }
+@-ms-keyframes "blink"     { from, to { opacity: 100%; } 50% { opacity: 0; } }
+@-o-keyframes "blink"      { from, to { opacity: 100%; } 50% { opacity: 0; } }
+```
+
+<a name="extender"></a>
+## **Extender**
+
+Extender allows adding an extra togglable keyset (numpad by default).
+
+* This extension includes a `'numpad'` layout.
+
+    ```js
+    'numpad' : {
+      'normal' : [
+        '{clear} / * -',
+        '7 8 9 +',
+        '4 5 6 %',
+        '1 2 3 =',
+        '0 {dec} {left} {right}'
+      ]
+    }
+    ```
+
+* Include the `{extender}` button in your layout to allow the user to toggle the extender layout.
+
+    ```js
+    $('#keyboard').keyboard({
+      layout: 'custom',
+      customLayout : {
+        'normal': [
+          '` 1 2 3 4 5 6 7 8 9 0 - = {bksp}',
+          '{tab} q w e r t y u i o p [ ] \\',
+          'a s d f g h j k l ; \' {enter}',
+          '{shift} z x c v b n m , . / {shift}',
+          '{accept} {space} {cancel} {extender}'
+        ],
+        'shift': [
+          '~ ! @ # $ % ^ & * ( ) _ + {bksp}',
+          '{tab} Q W E R T Y U I O P { } |',
+          'A S D F G H J K L : " {enter}',
+          '{shift} Z X C V B N M < > ? {shift}',
+          '{accept} {space} {cancel} {extender}'
+        ]
+      }
+    }).addExtender({
+      layout     : 'numpad',
+      showing    : false,
+      reposition : true
+    });
+    ```
+
+* Set the `layout` option to use any layout, but **only the normal keyset will be added**.
+* The `showing` option sets the current (or initial) view of the extender layout.
+  * Use `$('#keyboard').data('keyboard').extender_toggle()` to toggle the current view.
+  * Or, `$('#keyboard').data('keyboard').extender_toggle(set)` where `set` is either `true` or `false` to set the view.
+* Set `reposition` to `true` to automatically reposition the keyboard. This option only works:
+  * after the extender layout view has toggled.
+  * if the main plugin `repostiion` option is `true`, `appendTo` is set to `'body'` (default), and jQuery UI position utility has been included.
+* Extra css has been included in the keyboard.css file.
+  * If using a lighter color layout, you can uncomment out the `fill: #111` background image for a darker icon.
+  * To change the color of the icon, modify the fill & stroke colors of the `keyboard.svg` in the `css/images` folder in your text editor, then encode it using [this site](https://www.base64encode.org/).
+
+<a name="previewkeyset"></a>
+## **Preview Keyset**
+
+Preview keyset adds data-attributes from selected keysets to every selected keyset.
+
+Include css from the included stylesheet (add to page head):
+
+```html
+<link href="../css/keyboard-previewkeyset.css" rel="stylesheet">
+```
+
+Javascript
+
+```js
 $('#keyboard')
-  .keyboard(options)
-  .addTyping({
-    // if true, typing on real keyboard will not highlight keys on the keyboard
-    showTyping : true,
-    // prevent user typing WHILE using the typing simulator `.typeIn('foobar')`
-    lockTypeIn : false,
-    // change default simulated typing delay
-    delay      : 250
+  .keyboard({
+    layout: 'international'
+  })
+  .previewKeyset({
+    sets : [ 'normal', 'shift', 'alt', 'alt-shift' ]
   });
 ```
 
-### Simulated typing
+For the above example, the "a" key would have the following additional data-attributes included:
 
-Usage
-
-```js
-keyboard.reveal().typeIn('text', time, callback);
+```html
+<button class="ui-keyboard-button ui-keyboard-97" data-normal="a" data-shift="A" data-alt="á" data-alt-shift="Ä">
+  <span class="ui-keyboard-text">a</span>
+</button>
 ```
 
-* `'text'` will be entered into the keyboard one character at a time; include any these action keys:
-  * caret left = `{l}`
-  * caret right = `{r}`
-  * delete = `{d}`
-  * tab = `\t` or `{t}`
-  * backspace = `\b` or `{b}`
-  * enter = `\n` or `\r` or `{e}`
-* `time` is the time in milliseconds between key strokes.
-* `callback` is a function that is called when typing has completed.
+The preview is added using pure css via a content attribute setting. So all styling is controlled by the css.
 
-Example:
+Note: The data-attribute for the keyset is *only* added if the keyset is included in the extension `sets` option.
 
-```js
-// the following will type in the text with a 500ms delay then accept
-// and close the keyboard when done.
-var kb = $('#keyboard-input').getkeyboard();
-kb
-  .reveal()
-  .typeIn('This is a test', 500, function(){ kb.accept(); });
+```css
+/* show mini-shift keyset with normal keyset */
+.ui-keyboard-keyset-normal .ui-keyboard-button::after {
+  content: attr(data-shift);
+  font-size: 0.6em;
+  color: #999;
+  position: absolute;
+  top: -1em;
+  left: 2px;
+  z-index: 200;
+}
 ```
 
 <a name="mobile"></a>
@@ -542,54 +738,6 @@ $keyboard.trigger('navigate', 'enter');
 $keyboard.trigger('navigate', 'toggle');
 ```
 
-<a name="previewkeyset"></a>
-## **Preview Keyset**
-
-Preview keyset adds data-attributes from selected keysets to every selected keyset.
-
-Include css from the included stylesheet (add to page head):
-
-```html
-<link href="../css/keyboard-previewkeyset.css" rel="stylesheet">
-```
-
-Javascript
-
-```js
-$('#keyboard')
-  .keyboard({
-    layout: 'international'
-  })
-  .previewKeyset({
-    sets : [ 'normal', 'shift', 'alt', 'alt-shift' ]
-  });
-```
-
-For the above example, the "a" key would have the following additional data-attributes included:
-
-```html
-<button class="ui-keyboard-button ui-keyboard-97" data-normal="a" data-shift="A" data-alt="á" data-alt-shift="Ä">
-  <span class="ui-keyboard-text">a</span>
-</button>
-```
-
-The preview is added using pure css via a content attribute setting. So all styling is controlled by the css.
-
-Note: The data-attribute for the keyset is *only* added if the keyset is included in the extension `sets` option.
-
-```css
-/* show mini-shift keyset with normal keyset */
-.ui-keyboard-keyset-normal .ui-keyboard-button::after {
-  content: attr(data-shift);
-  font-size: 0.6em;
-  color: #999;
-  position: absolute;
-  top: -1em;
-  left: 2px;
-  z-index: 200;
-}
-```
-
 <a name="scramble"></a>
 ## **Scramble**
 
@@ -614,188 +762,55 @@ $('#keyboard')
   });
 ```
 
-<a name="extender"></a>
-## **Extender**
+<a name="typing"></a>
+## **Typing**
 
-Extender allows adding an extra togglable keyset (numpad by default).
+Visualize or simulate typing into the keyboard (tutorials or assist user input)
 
-* This extension includes a `'numpad'` layout.
-
-    ```js
-    'numpad' : {
-      'normal' : [
-        '{clear} / * -',
-        '7 8 9 +',
-        '4 5 6 %',
-        '1 2 3 =',
-        '0 {dec} {left} {right}'
-      ]
-    }
-    ```
-
-* Include the `{extender}` button in your layout to allow the user to toggle the extender layout.
-
-    ```js
-    $('#keyboard').keyboard({
-      layout: 'custom',
-      customLayout : {
-        'normal': [
-          '` 1 2 3 4 5 6 7 8 9 0 - = {bksp}',
-          '{tab} q w e r t y u i o p [ ] \\',
-          'a s d f g h j k l ; \' {enter}',
-          '{shift} z x c v b n m , . / {shift}',
-          '{accept} {space} {cancel} {extender}'
-        ],
-        'shift': [
-          '~ ! @ # $ % ^ & * ( ) _ + {bksp}',
-          '{tab} Q W E R T Y U I O P { } |',
-          'A S D F G H J K L : " {enter}',
-          '{shift} Z X C V B N M < > ? {shift}',
-          '{accept} {space} {cancel} {extender}'
-        ]
-      }
-    }).addExtender({
-      layout     : 'numpad',
-      showing    : false,
-      reposition : true
-    });
-    ```
-
-* Set the `layout` option to use any layout, but **only the normal keyset will be added**.
-* The `showing` option sets the current (or initial) view of the extender layout.
-  * Use `$('#keyboard').data('keyboard').extender_toggle()` to toggle the current view.
-  * Or, `$('#keyboard').data('keyboard').extender_toggle(set)` where `set` is either `true` or `false` to set the view.
-* Set `reposition` to `true` to automatically reposition the keyboard. This option only works:
-  * after the extender layout view has toggled.
-  * if the main plugin `repostiion` option is `true`, `appendTo` is set to `'body'` (default), and jQuery UI position utility has been included.
-* Extra css has been included in the keyboard.css file.
-  * If using a lighter color layout, you can uncomment out the `fill: #111` background image for a darker icon.
-  * To change the color of the icon, modify the fill & stroke colors of the `keyboard.svg` in the `css/images` folder in your text editor, then encode it using [this site](https://www.base64encode.org/).
-
-<a name="altkeyspopup"></a>
-## **AltKeysPopup**
-
-Adds alternative keys to display in a popup window after pressing and holding down a specified keyboard key. For example, pressing and holding down the "a" key would show these default alternatives: `å æ ā ă ą à á â ã ä`
-
-This CSS has been included in the keyboard.css file to style the keyboard overlay & popup button container.
-
-```css
-/*** Alt-Keys Popup extension (included in the keyboard.css file) ***/
-/* clickable overlay on top of keyboard to hide the popup */
-.ui-keyboard-overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  bottom: 0;
-  right: 0;
-  background: rgba(0, 0, 0, 0.5);
-}
-/* the actual popup styling, class names from the css.container option
- are also added */
-.ui-keyboard-popup {
-  display: inline-block;
-  /* default buttons are 2em wide + .1em margin on either side (set in
-   .ui-keyboard-button definition); so use multiples of 2.2em for a
-   max-width if you don't want any extra white space on the sides,
-   e.g. 5 buttons * 2.2em = 11em, 6 buttons * 2.2em = 13.2em, etc
-  */
-  max-width: 22em; /* 10 buttons */
-}
-```
-
-Javascript
+Setup
 
 ```js
-// add some extra popups
-$.extend( $.keyboard.altKeys, {
-  // additional "fancy" exclamation points!
-  '!' : '\u00a1 \u2762 \u2763',
-  // action keys the "!!" makes the button get the "ui-state-active"
-  // (set by the css.buttonActive option)
-  'enter' : '{!!clear} {!!a} {!!c}',
-  // smileys
-  '\u263a' : '\u2639 \u263b'
-});
-
+// Setup: targeting a specific keyboard, or use
+// $('.ui-keyboard-input') to target all
 $('#keyboard')
   .keyboard(options)
-  .addAltKeyPopup({
-    // time to hold down a button in milliseconds to trigger a popup
-    holdTime : 500,
-    // event triggered when popup is visible
-    popupVisible : 'popup-visible'
-  })
-  // optional: use popup visible event to do something to the overlay,
-  // popup container or buttons
-  .on('popup-visible', function( keyboard ) {
-    // access the overlay from keyboard.altKeyPopup_$overlay
-    // or keys container from keyboard.altKeyPopup_$overlay.find('.ui-keyboard-popup')
-    // or keys from keyboard.altKeyPopup_$overlay.find('.ui-keyboard-button')
-    var keyboard = $(this).data('keyboard');
-    // reposition the popup - setting top to zero & left to zero will
-    // overlap the preview input, if usePreview is true
-    keyboard.altKeyPopup_$overlay.find('.ui-keyboard-popup').css({
-      top: 0,
-      left: 0
-    });
-  })
-  // popup close
-  .on('popup-hidden', function( keyboard ) {
-    // event fired when altkeypopup closes - added in v1.25.11
+  .addTyping({
+    // if true, typing on real keyboard will not highlight keys on the keyboard
+    showTyping : true,
+    // prevent user typing WHILE using the typing simulator `.typeIn('foobar')`
+    lockTypeIn : false,
+    // change default simulated typing delay
+    delay      : 250
   });
 ```
 
-<a name="caret"></a>
-## **Caret**
+### Simulated typing
 
-Add a caret, which can be styled, to the input or textarea
+Usage
 
 ```js
-// QWERTY Text Area
-// ********************
-$('#qwerty')
-	.keyboard(options)
-	.addCaret({
-		// extra class name added to the caret
-		// "ui-keyboard-caret" class is always added
-		caretClass : 'blinking-cursor',
-		// *** for future use ***
-		// data-attribute containing the character(s) next to the caret
-		charAttr   : 'data-character',
-		// # character(s) next to the caret (can be negative for RTL)
-		charIndex  : 1,
-
-		// *** caret adjustments ***
-		// adjust horizontal position (pixels)
-		offsetX    : 0,
-		// adjust vertical position (pixels); also adjust margin-top in css
-		offsetY    : 0,
-		// adjust caret height (pixels)
-		adjustHt   : 0
-	});
+keyboard.reveal().typeIn('text', time, callback);
 ```
 
-CSS
+* `'text'` will be entered into the keyboard one character at a time; include any these action keys:
+  * caret left = `{l}`
+  * caret right = `{r}`
+  * delete = `{d}`
+  * tab = `\t` or `{t}`
+  * backspace = `\b` or `{b}`
+  * enter = `\n` or `\r` or `{e}`
+* `time` is the time in milliseconds between key strokes.
+* `callback` is a function that is called when typing has completed.
 
-```css
-/*** Caret extension definition; included in keyboard.css ***/
-/* margin-top => is added to the caret height (top & bottom) */
-.ui-keyboard-caret { background: #c00; width: 1px; margin-top: 3px; }
+Example:
 
-/* Additional css to make the caret blinky; NOT included in the
- keyboard.css file */
-.blinking-cursor {
-  -webkit-animation: 1s blink step-end infinite;
-  -moz-animation:    1s blink step-end infinite;
-  -ms-animation:     1s blink step-end infinite;
-  -o-animation:      1s blink step-end infinite;
-  animation:         1s blink step-end infinite;
-}
-@keyframes "blink"         { from, to { opacity: 100%; } 50% { opacity: 0; } }
-@-moz-keyframes blink      { from, to { opacity: 100%; } 50% { opacity: 0; } }
-@-webkit-keyframes "blink" { from, to { opacity: 100%; } 50% { opacity: 0; } }
-@-ms-keyframes "blink"     { from, to { opacity: 100%; } 50% { opacity: 0; } }
-@-o-keyframes "blink"      { from, to { opacity: 100%; } 50% { opacity: 0; } }
+```js
+// the following will type in the text with a 500ms delay then accept
+// and close the keyboard when done.
+var kb = $('#keyboard-input').getkeyboard();
+kb
+  .reveal()
+  .typeIn('This is a test', 500, function(){ kb.accept(); });
 ```
 
 ***
