@@ -103,6 +103,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Use with select2](http://jsfiddle.net/Mottie/egb3a1sk/230/). See [Stackoverflow](http://stackoverflow.com/q/29298356/145346).
 * [Zoom in initially](http://jsfiddle.net/Mottie/f6d49/94/) for caret placement; using [AnythingZoomer](https://github.com/CSS-Tricks/AnythingZoomer).
 * [Toggle stickyShift](http://jsfiddle.net/Mottie/egb3a1sk/928/) with a long click on the shift key.
+* [Use with Bootstrap Typeahead](http://jsfiddle.net/Mottie/egb3a1sk/1025/) autocomplete script.
 
 ### Use with editors
 * [Use with Codemirror](http://jsfiddle.net/Mottie/MK947/4021/) - Not fully implemented! See [issue #306](https://github.com/Mottie/Keyboard/issues/306#issuecomment-133707121); thanks [jsbain](https://github.com/jsbain)!
