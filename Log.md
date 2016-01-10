@@ -1,3 +1,21 @@
+### Version 1.25.12 (1/10/2016)
+
+* Core:
+  * Tweak capslock detection code. See [issue #416](https://github.com/Mottie/Keyboard/issues/416).
+  * `restrictInput` matches accepted keys instead of replacing. Fixes [issue #419](https://github.com/Mottie/Keyboard/issues/419).
+  * Fixed mapped &amp; accepted keys.
+  * Add `last.preVal` which stores the previous value.
+* AltKeysPopup:
+  * Fix javascript error.
+  * Prevent javascript error if altKey is undefined.
+  * Tweak capslock detection code.
+  * Prevent opening multiple popups.
+  * Fix key highlighting on keyboard navigation.
+  * Ensure all popup windows removed.
+  * See [issue #416](https://github.com/Mottie/Keyboard/issues/416).
+* Typing: Fix mapped key highlighting while typing.
+* Build: Include unminified keyboard file in dist folder. See [issue #422](https://github.com/Mottie/Keyboard/issues/422).
+
 ### Version 1.25.11 (12/10/2015)
 
 * Bower: Add development (non-minified) keyboard script. See [issue #418](https://github.com/Mottie/Keyboard/issues/418).
