@@ -104,6 +104,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Zoom in initially](http://jsfiddle.net/Mottie/f6d49/94/) for caret placement; using [AnythingZoomer](https://github.com/CSS-Tricks/AnythingZoomer).
 * [Toggle stickyShift](http://jsfiddle.net/Mottie/egb3a1sk/928/) with a long click on the shift key.
 * [Use with Bootstrap Typeahead](http://jsfiddle.net/Mottie/egb3a1sk/1025/) autocomplete script.
+* [Enable keyboard after it becomes visible](http://jsfiddle.net/Mottie/egb3a1sk/1118/). See [issue #426](https://github.com/Mottie/Keyboard/issues/426).
 
 ### Use with editors
 * [Use with Codemirror](http://jsfiddle.net/Mottie/MK947/4021/) - Not fully implemented! See [issue #306](https://github.com/Mottie/Keyboard/issues/306#issuecomment-133707121); thanks [jsbain](https://github.com/jsbain)!
