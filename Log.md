@@ -1,3 +1,15 @@
+### Version 1.25.13 (1/16/2016)
+
+* Docs:
+  * Update jQuery &amp; migrate plugin.
+  * Add jQuery v3.0.0-beta1 to test.
+* Core:
+  * Fix ":" mapping & change key data-action values. Fixes [issue #425](https://github.com/Mottie/Keyboard/issues/425).
+  * Dash &amp; underscore keys get a class name assigned.
+* Typing:
+  * Include arrow & other keys.
+  * Fix issue where "." was not highlighted while typing.
+
 ### Version 1.25.12 (1/10/2016)
 
 * Core:
