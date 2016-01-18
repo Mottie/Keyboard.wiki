@@ -23,7 +23,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 
 * Enable, disable or add more diacritic functionality as desired.
 * Use callbacks and event triggers that occur when the keyboard is open or closed and when the content has been accepted or canceled.
-* ARIA support (may not be fully implemented)
+* ARIA support (may not be fully implemented).
 * As jQuery UI is a dependancy, this plugin's styling will automatically match the selected jQuery UI theme with the exception of the required CSS listed below.
 * Built in watermarking. Emulates HTML5 placeholder if the browser doesn't support it.
 * Typing extension allows you to simulate typing into the keyboard for demo purposes or to assist user input.
@@ -43,7 +43,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 
 ## **Main Demos**
 
-* [Main demo](http://mottie.github.com/Keyboard/index.html) - Include demos of almost all of the keyboard features
+* [Main demo](http://mottie.github.com/Keyboard/index.html) - Includes demos of almost all of the keyboard features.
 * [Basic demo](http://mottie.github.io/Keyboard/docs/basic.html) - Use this as a starter for any project.
 * [Mobile extension](http://mottie.github.io/Keyboard/docs/mobile.html) - A demo using jQuery mobile and it's themes.
 * [Mobile extension numeric demo](http://mottie.github.io/Keyboard/docs/jquery-mobile-1.4.html) - A demo using jQuery mobile and it's themes.
@@ -83,8 +83,8 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Lock/unlock physical keyboard input](http://jsfiddle.net/Mottie/MK947/1011/) - see [issue #144](https://github.com/Mottie/Keyboard/issues/144).
 
 ### Manipulating text
-* [Select Text](http://jsfiddle.net/Mottie/Em8sG/1247/) - Select all text when keyboard opens
-* [Capitalizing](http://jsfiddle.net/Mottie/Em8sG/1246/) - Captialize first letter and letters immediately after a '. ' (period + space)
+* [Select Text](http://jsfiddle.net/Mottie/Em8sG/1247/) - Select all text when keyboard opens.
+* [Capitalizing](http://jsfiddle.net/Mottie/Em8sG/3767/) - Captialize first letter and letters immediately after a '. ' (period + space) - see [issue #428](https://github.com/Mottie/Keyboard/issues/428).
 * [Wrap selected text](http://jsfiddle.net/Mottie/Em8sG/1256/) - this demo shows you how to wrap selected input. As if wrapping text with a `<strong>` tag.
 * [Numpad with fractional value keys](http://jsfiddle.net/MK947/1825/) ([limited use version](http://jsfiddle.net/Mottie/MK947/1875/)) - Include a toggle button to add or subtract fractional values from the current (see [issue #237](https://github.com/Mottie/Keyboard/issues/237)).
 * [Numpad limits to two decimal places](http://jsfiddle.net/Mottie/MK947/1874/) - Allow the user to enter any numbers, but limit to two decimal places - see [issue #243](https://github.com/Mottie/Keyboard/issues/243).
@@ -92,7 +92,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 
 ### How-to
 * [Multiple inputs](http://jsfiddle.net/Mottie/Em8sG/1249/) - Stacking keyboards to make it appear there is one keyboard.
-* [Auto close after input](http://jsfiddle.net/Mottie/Em8sG/1252/) - Only one state can be entered
+* [Auto close after input](http://jsfiddle.net/Mottie/Em8sG/1252/) - Only one state can be entered.
 * [Restricted input](http://jsfiddle.net/Mottie/Em8sG/1248/) - A demo with long words, restricted input and no pasting allowed.
 * [Reset keyset](http://jsfiddle.net/Mottie/Em8sG/1250/) - Make sure the default keyset is showing when the keyboard opens.
 * [Add class to input when keyboard opens](http://jsfiddle.net/Mottie/Em8sG/1251/) - Ohh pretty red input!
@@ -123,8 +123,8 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 
 ## **Licensing**
 
-* Keyboard code & extensions: [MIT License](http://www.opensource.org/licenses/mit-license.php)
-* Caret code by C. F., Wong (Cloudgen): [MIT License](http://www.opensource.org/licenses/mit-license.php)
+* Keyboard code & extensions: [MIT License](http://www.opensource.org/licenses/mit-license.php).
+* Caret code by C. F., Wong (Cloudgen): [MIT License](http://www.opensource.org/licenses/mit-license.php).
 * Layout files: Most are under [WTFPL](http://sam.zoy.org/wtfpl/), unless the file itself specifies otherwise.
 
 ***
