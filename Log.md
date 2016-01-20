@@ -1,3 +1,11 @@
+### Version 1.26.14 (1/19/2016)
+* Core:
+ * Fix action key class names - bug introduced in last update.
+ * Triggered change events now use a modified keyboard event.
+ * The lock (caps lock) key now "sticks" properly.
+ * Call validate with empty input. Fixes [issue #429](https://github.com/Mottie/Keyboard/issues/429).
+* Build: update dependencies.
+
 ### Version 1.25.13 (1/16/2016)
 
 * Docs:
