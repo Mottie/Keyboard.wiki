@@ -1,4 +1,9 @@
+### Version 1.26.15 (1/19/2016)
+
+* Add npm autoupdate data for cdnjs & version bump.
+
 ### Version 1.26.14 (1/19/2016)
+
 * Core:
  * Fix action key class names - bug introduced in last update.
  * Triggered change events now use a modified keyboard event.
