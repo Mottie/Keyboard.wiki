@@ -1,3 +1,7 @@
+### Version 1.25.18 (2/6/2016)
+
+* Update dependencies & distribution files.
+
 ### Version 1.25.17 (2/6/2016)
 
 * Prevent repeater event if key is disabled. See [issue #431](https://github.com/Mottie/Keyboard/issues/431).
