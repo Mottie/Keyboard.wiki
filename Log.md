@@ -1,4 +1,9 @@
-### Version 1.26.16 (2/1/2016)
+### Version 1.25.17 (2/6/2016)
+
+* Prevent repeater event if key is disabled. See [issue #431](https://github.com/Mottie/Keyboard/issues/431).
+* Use different namespace for callbacks. Fixes [issue #432](https://github.com/Mottie/Keyboard/issues/432).
+
+### Version 1.25.16 (2/1/2016)
 
 * Core:
   * Add `userClosed` option. See [issue #415](https://github.com/Mottie/Keyboard/issues/415).
@@ -6,11 +11,11 @@
   * Reformat code.
 * Scramble: Scramble once with multiple always open keyboards. Fixes [issue #430](https://github.com/Mottie/Keyboard/issues/430).
 
-### Version 1.26.15 (1/19/2016)
+### Version 1.25.15 (1/19/2016)
 
 * Add npm autoupdate data for cdnjs & version bump.
 
-### Version 1.26.14 (1/19/2016)
+### Version 1.25.14 (1/19/2016)
 
 * Core:
  * Fix action key class names - bug introduced in last update.
