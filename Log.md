@@ -6,6 +6,7 @@
 
 * Prevent repeater event if key is disabled. See [issue #431](https://github.com/Mottie/Keyboard/issues/431).
 * Use different namespace for callbacks. Fixes [issue #432](https://github.com/Mottie/Keyboard/issues/432).
+* Fix version numbers in readme & wiki... version is at 1.25, not 1.26.
 
 ### Version 1.25.16 (2/1/2016)
 
