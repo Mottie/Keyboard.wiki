@@ -1,3 +1,7 @@
+### Version 1.25.19 (2/10/2016)
+
+* Fix null reference when toggling keyboards quickly. See [pull #433](https://github.com/Mottie/Keyboard/pull/433); thanks [@akiraspeirs](https://github.com/akiraspeirs)!
+
 ### Version 1.25.18 (2/6/2016)
 
 * Update dependencies & distribution files.
