@@ -1,3 +1,10 @@
+### Version 1.25.20 (2/18/2016)
+
+* Files are now available through [CDNJS](https://cdnjs.com/libraries/virtual-keyboard)! Fixes [issue #434](https://github.com/Mottie/Keyboard/issues/434).
+* Fix theme switcher styling.
+* Fix reference to destroyed base. See [pull #435](https://github.com/Mottie/Keyboard/pull/435); thanks [@akiraspeirs](https://github.com/akiraspeirs)!
+* Update dependencies.
+
 ### Version 1.25.19 (2/10/2016)
 
 * Fix null reference when toggling keyboards quickly. See [pull #433](https://github.com/Mottie/Keyboard/pull/433); thanks [@akiraspeirs](https://github.com/akiraspeirs)!
