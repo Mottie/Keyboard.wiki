@@ -1,3 +1,7 @@
+### Version 1.25.21 (2/20/2016)
+
+* Caret: Adjust calculation when `textAlign:center` set; fixes [issue #436](https://github.com/Mottie/Keyboard/issues/436).
+
 ### Version 1.25.20 (2/18/2016)
 
 * Files are now available through [CDNJS](https://cdnjs.com/libraries/virtual-keyboard)! Fixes [issue #434](https://github.com/Mottie/Keyboard/issues/434).
