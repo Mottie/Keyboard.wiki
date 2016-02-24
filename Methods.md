@@ -310,18 +310,26 @@ Note that if the variable has a `$` in it's name, then it is a jQuery object.
 
 ## <a name="functions">**Callback Functions**</a>
 
-Most of these functions are NOT chainable, except for the reveal function (i.e. `keyboard.insertText('hello').close()` will NOT work). See the [[Setup]] page for more examples on how to use the typing extension.
+Most of these functions are NOT chainable, except for the reveal & redraw functions (i.e. `keyboard.insertText('hello').close()` will NOT work). See the [[Setup]] page for more examples on how to use the typing extension.
 
 ### reveal
 
 * Use `keyboard.reveal()`
 * Opens the keyboard.
 * This function is chainable, e.g. `keyboard.reveal().insertText('hello')` will work.
-* Added in v1.19.0, to change the current layout, call this function with a `true` flag:
+* <del>Added in v1.19.0, to change the current layout, call this function with a `true` flag:</del>
+* Removed `true` flag in v1.25.22. Use `redraw` instead.
+
+### redraw
+
+* Extracted the code from `keyboard.reveal()` in v1.25.22 to change the current layout.
+* Use `keyboard.redraw()`
+* Removes previous keyboard & rebuilds it after you change the layout.
+* This function is chainable.
 
     ```js
     keyboard.options.layout = 'french-azerty-1';
-    keyboard.reveal(true);
+    keyboard.redraw();
     ```
 
 ### accept
