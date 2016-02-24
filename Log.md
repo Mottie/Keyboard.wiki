@@ -1,3 +1,10 @@
+### Version 1.25.22 (2/24/2016)
+
+* Retain input value on `alwaysOpen` hover; See [issue #430](https://github.com/Mottie/Keyboard/issues/430).
+* Add `redraw` method.
+  * Extracted from `reveal` method, so using `reveal(true)` no longer works as expected.
+  * See the documentation on the [`redraw` method](https://github.com/Mottie/Keyboard/wiki/Methods#redraw).
+
 ### Version 1.25.21 (2/20/2016)
 
 * Caret: Adjust calculation when `textAlign:center` set; fixes [issue #436](https://github.com/Mottie/Keyboard/issues/436).
