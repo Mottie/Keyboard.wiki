@@ -1,3 +1,7 @@
+### Version 1.25.23 (2/26/2016)
+
+* HTML is now allowed in display settings. Fixes [issue #440](https://github.com/Mottie/Keyboard/issues/440).
+
 ### Version 1.25.22 (2/24/2016)
 
 * Retain input value on `alwaysOpen` hover; See [issue #430](https://github.com/Mottie/Keyboard/issues/430).

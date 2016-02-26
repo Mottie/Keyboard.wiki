@@ -30,7 +30,7 @@ jQuery.keyboard.language.sq = {
 <a name="display"></a>
 ## **display** - [Object]
 
-* Button language / symbol options
+* Use button language, symbol options or add custom HTML, like an `img` element (added in v1.25.23).
 * Change the displayed button text by modifying the value, in the 'key':'value' pair, with the text or symbol you want to use.
 * The value portion can have another colon ":" inside (e.g. `'\u21e5:Tab'`). Anything left of the colon will appear on the virtual keyboard button. Anything to the right will be added to the title and appear while hovering over the button.
 * The default values are shown in the following list. The abbreviated names contain only a symbol so as to fit the layout style as desired:
@@ -67,6 +67,14 @@ jQuery.keyboard.language.sq = {
     * 'invalid'  : 'invalid' - Added to the accept key title when `acceptValid` is `true` &amp; the `validate` function returns `false`.
     * 'active'   : 'active' - Added to the combo key title when combo keys are active (`useCombos` is `true`).
     * 'disabled' : 'disabled' - Added to the combo key title when combo keys are disabled (`useCombos` is `false`).
+
+* In v1.25.23, HTML can be added to any display value, e.g
+
+    ```js
+    display: {
+      'emotes' : '<img src="emotes-icon">'
+    }
+    ```
 
 <a name="wheelmessage"></a>
 ## **wheelMessage** - [String]
