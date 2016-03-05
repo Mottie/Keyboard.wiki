@@ -1,3 +1,8 @@
+### Version 1.25.24 (3/5/2016)
+
+* Update dependencies.
+* Remove keyboard data from preview when `usePrevies` is `true`. Fixes [issue #442](https://github.com/Mottie/Keyboard/issues/442).
+
 ### Version 1.25.23 (2/26/2016)
 
 * HTML is now allowed in display settings. Fixes [issue #440](https://github.com/Mottie/Keyboard/issues/440).
