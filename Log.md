@@ -1,3 +1,7 @@
+### Version 1.25.25 (3/7/2016)
+
+* Extender: Do not remove extender toggle button!
+
 ### Version 1.25.24 (3/5/2016)
 
 * Update dependencies.
