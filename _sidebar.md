@@ -9,4 +9,5 @@
   * [[Actions]]
 * [[Methods]]
 * [[Theme]]
+* [[Contributing]]
 * [[Log]]
