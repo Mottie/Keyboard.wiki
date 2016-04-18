@@ -1187,7 +1187,7 @@
    * The "Active Buttons" setting is limited in that if the swatch letter of the Regular buttons is greater than the swatch letter of the Active Buttons, the theme doesn't apply properly. For example, Regular button swatch B with Active Button swatch A won't work because of the way the css is set up.
    * When the jQuery Mobile Theme Roller become available, I will add it to the demo page.
 
-#### Version 1.8.17 (10/6/2011)
+### Version 1.8.17 (10/6/2011)
 * Changed the license to a [MIT License](http://www.opensource.org/licenses/mit-license.php).
  * Previous versions will be retroactively converted from a [Creative Commons Attribution-Share Alike 3.0 Unported License](http://creativecommons.org/licenses/by-sa/3.0/) to a [MIT License](http://www.opensource.org/licenses/mit-license.php).
  * I have spoken with the original author, Jeremy Satterfield, and he has agreed to this change.
@@ -1195,7 +1195,7 @@
  * Hopefully these changes will make it easier for everyone to use this plugin!
 * The layout files will remain under [WTFPL](http://sam.zoy.org/wtfpl/).
 
-#### Version 1.8.16 (10/5/2011)
+### Version 1.8.16 (10/5/2011)
 * Added `tabNavigation` option:
   * Setting this option to `true` allows the tab key (on the real keyboard) to tab into the next input/textarea.
   * When true, this option works best when the `usePreview` option is `false`.
@@ -1204,7 +1204,7 @@
   * The advantage of doing this allows for setting the `tabNavigation` option to `true` and tab to the next input area. Otherwise, the keyboard is appended to the body of the page and the next tab will switch the focus to the browser location window.
   * The disadvantage of setting this option to `true` is that the keyboard width will be limited by the width of the input container. If you set this option to true on the main demo page (index.html), all keyboard widths will be limited to the width of the `.block` class which groups each demo - it's not pretty.
 
-#### Version 1.8.15 (10/3/2011)
+### Version 1.8.15 (10/3/2011)
 * Fixed `restrictInput` to better work with multiple length keys
  * It is now designed to remove any non-matching characters or letter groups. For example, if you clicked a key to enter "Hello" then hit the backspace, what would be left is "Hell" which doesn't match any keys, so "Hell" will also be removed.
  * One issue I noticed is with entering numbers, as mentioned in [issue #28](https://github.com/Mottie/Keyboard/issues/28). Say you enter "3131" then hit the backspace, the plugin would see "313". Well there is no lone "3", but there is a "13" and because it starts from the left side of the string, it decides to remove the "3" and you end up with "13".
@@ -1212,7 +1212,7 @@
  * Each language layout now includes the display options to modify the keyboard language (alt, accept, cancel, shift, etc).
  * Since I'm a silly American that isn't fluent in any other language, I've only attempted (and poorly at that) to change the Albanian display language. All other layout languages still have English as the display language, so please feel free to share any corrections.
 
-#### Version 1.8.14.2 (9/16/2011)
+### Version 1.8.14.2 (9/16/2011)
 * Added options to the Navigation extension
  * `position : [0,0]` - This sets the current highlighted key position. The array contains the row number and the key index (zero based index).
  * `toggleMode : false` - Sets the focus of the navigation keys. When true, the focus is the virtual keyboard and when false the input/textarea gets focus.

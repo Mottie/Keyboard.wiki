@@ -30,9 +30,9 @@ Options:
 <a href="#stickyshift">stickyShift</a> |
 <a href="#stopatend">stopAtEnd</a> |
 <a href="#tabnavigation">tabNavigation</a> |
-<a href="#useWheel">useWheel</a> |
 <a href="#usecombos">useCombos</a> |
-<a href="#usepreview">usePreview</a>
+<a href="#usepreview">usePreview</a> |
+<a href="#usewheel">useWheel</a>
 
 <a name="callbacks"></a>
 ## **initialized**, **beforeVisible**, **visible**, **change**, **beforeClose**, **accepted**, **canceled**, **restricted**, **hidden** or **validate** [Function]
@@ -365,15 +365,6 @@ Options:
 * When `true`, using the tab key inside of an input will shift focus from the current input to the next input/textarea. Or previous input/textarea if you use Shift-Tab. The tab inside of a textarea should still add a tab inside of the area.
 * Default is `false`.
 
-<a name="usewheel"></a>
-## **useWheel** [Boolean]
-
-* Allows the enabling or disabling of mousewheel functionality.
-* If `false`, the mousewheel will have no apparent function, and any associated code will not be active.
-* If `true`, if the user scrolls the mousewheel over a virtual key, keys values in the same position in other keysets will be visible & usable.
-* Even if this option is set to `true`, it still depends on the existence of the mousewheel plugin.
-* Default is `true`.
-
 <a name="usecombos"></a>
 ## **useCombos** [Boolean]
 
@@ -389,6 +380,15 @@ Options:
 * Include a preview input or use the original.
 * When `true`, a preview input (clone of the original input) will be included above the virtual keyboard and the entire keyboard will overlay the original input (if the default position is used).
 * When `false`, the keyboard will position itself under the original input, if the default positioning is used, so the user is typing directly into the original input.
+* Default is `true`.
+
+<a name="usewheel"></a>
+## **useWheel** [Boolean]
+
+* Allows the enabling or disabling of mousewheel functionality.
+* If `false`, the mousewheel will have no apparent function, and any associated code will not be active.
+* If `true`, if the user scrolls the mousewheel over a virtual key, keys values in the same position in other keysets will be visible & usable.
+* Even if this option is set to `true`, it still depends on the existence of the mousewheel plugin.
 * Default is `true`.
 
 ***

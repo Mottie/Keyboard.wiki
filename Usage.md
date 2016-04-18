@@ -1,9 +1,9 @@
 Sections:
-<a href="#getobject">Get keyboard Object</a> |
-<a href="#openkeyboard">Open keyboard</a> |
-<a href="#addcontent"></a> |
-<a href="#typingcontent"></a> |
-<a href="#enabledisable"></a>
+[Get keyboard Object](#getobject) |
+[Open keyboard](#openkeyboard) |
+[Add Content](#addcontent) |
+[Simulate Typing](#typingcontent) |
+[Enable/Disable](#enabledisable)
 
 <a name="getobject"></a>
 ## Get the keyboard object
