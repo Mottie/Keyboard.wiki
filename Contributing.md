@@ -1,4 +1,4 @@
-Sections: <a href="#map">Map</a> | <a href="#language">Language</a>
+Sections: [Layout File](#layout-file) | [Map](#map) | [Language](#language) | [Saving & Using](#saving--using-your-file)
 
 ## Layout file
 
