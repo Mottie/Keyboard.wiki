@@ -32,10 +32,10 @@ This map contains the following keys:
   * This is currently (as of v1.19.0) set to use the [ISO 639-1 code](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes), but there is no strict requirement. Everything will work as long as the layout `'lang'` setting has a matching `jQuery.keyboard.language`.
   * If the layout is independent of a language (e.g. number pad or symbols), then this setting is not required.
 
-* `'default'` \[Array\] (required)
+* `'normal'` \[Array\] (required; previously `'default'`)
 
   * This is *the only required layout keyset*.
-  * Please note that `default` (without quotes) is a [reserved javascript word](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar#Keywords), so make sure to INCLUDE quotes (`'default'`)
+  * Please note that the name `default` (deprecated ketset name; without quotes) is a [reserved javascript word](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar#Keywords), so use `'normal'` instead.
   * By convention, the default keyset usually contains the lower case keyset; but again this is completely customizable.
   * The keyset follows the same formatting as the [`customLayout` option](https://github.com/Mottie/Keyboard/wiki/Layout#customLayout).
     * This definition contains an array of strings, each one defines a keyboard row.
@@ -58,7 +58,7 @@ Example layout:
 jQuery.keyboard.layouts['albanian-qwertz'] = {
   'name' : 'Albanian-qwertz',
   'lang' : ['sq'],
-  'default' : [
+  'normal' : [
     "\\ 1 2 3 4 5 6 7 8 9 0 - = {bksp}",
     "{tab} q w e r t z u i o p \u00e7 '",
     "a s d f g h j k l \u00eb [ ] {enter}",
