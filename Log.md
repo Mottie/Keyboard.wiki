@@ -1,3 +1,7 @@
+### Version 1.25.27 (4/24/2016)
+
+* Added Italian translation. See [Pull #455](https://github.com/Mottie/Keyboard/pull/455); thanks @[Chosko](https://github.com/Chosko)!
+
 ### Version 1.25.26 (4/6/2016)
 
 * Core:
