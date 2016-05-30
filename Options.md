@@ -9,8 +9,8 @@
 
 ## [[Language]]
 
-* `language` - [Array] or [String] Set this to the ISO 639-1 language code to override the language set by the layout (defaults to "en")
 * `display` - [Object] Button language / symbol options.
+* `language` - [Array] or [String] Set this to the ISO 639-1 language code to override the language set by the layout (defaults to "en")
 * `wheelMessage` - [String] Message to tell users about the hidden feature.
 
 ## [[Usability]]
@@ -19,8 +19,9 @@
 * `alwaysOpen` - [Boolean] Keyboard will always remain visible.
 * `appendLocally` - [Boolean] Append the keyboard locally (next to the input), so tabNavigation will work
 * `appendTo` - [String] or [Object] jQuery selector string or object pointing to where you want the keyboard to be appended.
-* `autoAcceptOnEsc` - [Boolean] Auto-accept content even if the user presses escape (only works if `autoAccept` is `true`)
-* `autoAccept` - [Boolean] Auto-accept content when clicking outside the keyboard (popup will close)
+* `autoAcceptOnEsc` - [Boolean] Auto-accept content even if the user presses escape (only works if `autoAccept` is `true`).
+* `autoAcceptOnValid` - [Boolean] Auto-accept immediately when content is valid (requires `acceptValid` & `validate`).
+* `autoAccept` - [Boolean] Auto-accept content when clicking outside the keyboard (popup will close).
 * `cancelClose` - [Boolean] if acceptValid is true & the validate function returns false, this option will cancel the close by the accept button
 * `caretToEnd` [Boolean] Caret placed at the end of any text when keyboard becomes visible.
 * `combos` [Object] Contains the list of diacritics. Not listed in the options, but you can add more if you wish.

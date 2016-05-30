@@ -6,6 +6,7 @@ Options:
 <a href="#appendto">appendTo</a> |
 <a href="#autoaccept">autoAccept</a> |
 <a href="#autoacceptonesc">autoAcceptOnEsc</a> |
+<a href="#autoacceptonvalid">autoAcceptOnValid</a> |
 <a href="#cancelclose">cancelClose</a> |
 <a href="#carettoend">caretToEnd</a> |
 <a href="#combos">combos</a> |
@@ -90,6 +91,15 @@ Options:
 
 * Auto-accept content even if the user presses escape.
 * This option only works if `autoAccept` is `true`.
+* Default is `false`.
+
+<a name="autoacceptonvalid"></a>
+## **autoAcceptOnValid** - [Boolean]
+
+* Auto-accept content when input is valid
+* This option requires
+  * `acceptValid` option set to `true`
+  * `validate` callback
 * Default is `false`.
 
 <a name="cancelclose"></a>
