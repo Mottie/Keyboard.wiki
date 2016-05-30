@@ -146,7 +146,7 @@
 ### Version 1.25.9 (11/25/2015)
 
 * Readme: Update &amp; elaborate. Fixes [issue #410](https://github.com/Mottie/Keyboard/issues/410).
-* Themes: Update custom [basic (white)](http://jsfiddle.net/Mottie/jsh0377k/) &amp; add [dark theme](http://jsfiddle.net/Mottie/6dmqhLvh/).
+* Themes: Update custom [basic (white)](https://jsfiddle.net/Mottie/jsh0377k/) &amp; add [dark theme](https://jsfiddle.net/Mottie/6dmqhLvh/).
 * Core:
   * Update state of combo &amp; accept keys in their title.
   * Added `display` options for `valid`, `invalid`, `active` and `disabled` to allow language specific changes.
@@ -244,7 +244,7 @@
 * Theme
   * Add a basic white, non-library (not jQuery UI or Bootstrap) theme
   * This theme is to be used when neither jQuery UI css nor position utility is used as it positions the keyboard at the bottom of the browser windows using css.
-  * See [the demo here](http://jsfiddle.net/Mottie/jsh0377k/).
+  * See [the demo here](https://jsfiddle.net/Mottie/jsh0377k/).
 
 ### Version 1.24.1 (8/5/2015)
 
@@ -786,7 +786,7 @@
 
 ### Version 1.17.10 (10/7/2013)
 
-* Added `{left}` and `{right}` action keys which move the caret within the input ([demo](http://jsfiddle.net/MK947/1351/)).
+* Added `{left}` and `{right}` action keys which move the caret within the input ([demo](https://jsfiddle.net/MK947/1351/)).
 
 ### Version 1.17.9 (10/7/2013)
 
@@ -854,8 +854,8 @@
 * Added an `{empty}` special key which inserts a blank unclickable key into the keyboard. Using `{sp:1}` will does not add a key, but a blank space between keys.
 * Added a method to restore the caret position in IE in attempts to fix [issue #131](https://github.com/Mottie/keyboard/issues/131).
 * Added a `return false` to prevent a click through on elements behind the keyboard when the `autoAccept` option is `true`.
-* Modified the `switchInput` function to now target non-keyboard enabled elements - try [this demo](http://jsfiddle.net/Mottie/MK947/715/).
-* Removed Opera textarea hack as it has been fixed in the latest versions. [This demo](http://jsfiddle.net/vwb3c/) should work properly now (keep hitting carriage returns).
+* Modified the `switchInput` function to now target non-keyboard enabled elements - try [this demo](https://jsfiddle.net/Mottie/MK947/715/).
+* Removed Opera textarea hack as it has been fixed in the latest versions. [This demo](https://jsfiddle.net/vwb3c/) should work properly now (keep hitting carriage returns).
 
 ### Version 1.16 (12/13/2012)
 
@@ -951,7 +951,7 @@
 ### Version 1.12 (7/24/2012)
 
 * Made api functions `accept()` and `close()` return a boolean showing if the content was accepted or not.
-  * See [this demo](http://jsfiddle.net/Mottie/MK947/77/) for an example of how to use this returns when replacing the Accept action key function.
+  * See [this demo](https://jsfiddle.net/Mottie/MK947/77/) for an example of how to use this returns when replacing the Accept action key function.
   * See [issue #88](https://github.com/Mottie/Keyboard/issues/88) for details.
 
 ### Version 1.11 (7/24/2012)
@@ -1659,7 +1659,7 @@
 * Slightly modified the code to correct JSLint nags. All except functions in a loop and adding conditions inside for in loop - will be fixed in next version.
 * Had to fix the keyboard positioning so it would work in IE properly
     * Using jQuery UI position utility was causing a bug where opening the keyboard popup more than once would move the popup down and left
-    * See a demo of the problem here: http://jsfiddle.net/Mottie/EMXGF/.
+    * See a demo of the problem here: https://jsfiddle.net/Mottie/EMXGF/.
 * Will add you Jeremy when you get a github account :)
 
 ### Version 1.4.1 (11/18/2010)

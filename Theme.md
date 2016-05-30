@@ -22,7 +22,7 @@
     * `'ui-keyboard-keyset-meta#-alt'` - Meta alt key set.
     * `'ui-keyboard-keyset-meta#-alt-shift'` - Meta alt plus shift key set
 
-* If you would like an "x" within the input to clear the text input field, please use the input search type ([demo](http://jsfiddle.net/Mottie/MK947/1020/)). Older browsers will not support this type of input, and there is no plan to include more code to provide this functionality.
+* If you would like an "x" within the input to clear the text input field, please use the input search type ([demo](https://jsfiddle.net/Mottie/MK947/1020/)). Older browsers will not support this type of input, and there is no plan to include more code to provide this functionality.
 
     ```js
     <input id="keyboard" type="search">

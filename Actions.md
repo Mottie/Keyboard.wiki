@@ -25,7 +25,7 @@ Sections:
 * Some action keys can get the button action class applied as follows:
   * The action class (options.css.buttonAction) is applied and makes the button stand out like the `{accept}`, `{cancel}` & `{enter}` keys.
   * Add double exclamation point to the custom key name `{custom!!}` or to any built-in action key except: `{accept}`, `{alt}`, `{bksp}`, `{cancel}`, `{combo}`, `{dec}`, `{enter}`, `{meta#}`, `{shift}`, `{sign}`, `{sp:#}`, `{space}` or `{tab}`.
-  * For an example, see ["Custom Action Key"](http://jsfiddle.net/Mottie/MK947/36/) demo.
+  * For an example, see ["Custom Action Key"](https://jsfiddle.net/Mottie/MK947/36/) demo.
 
 ```javascript
 // Add a "test" keyaction
@@ -48,7 +48,7 @@ $('#junk').keyboard({
 });
 ```
 
-*  Here is an example that adds two action keys which add or subtract one from the current value - [demo](http://jsfiddle.net/Em8sG/954/) made in response to [issue #54](https://github.com/Mottie/Keyboard/issues/54). Note the use of jQuery's [extend](http://api.jquery.com/jQuery.extend/) function.
+*  Here is an example that adds two action keys which add or subtract one from the current value - [demo](https://jsfiddle.net/Em8sG/954/) made in response to [issue #54](https://github.com/Mottie/Keyboard/issues/54). Note the use of jQuery's [extend](http://api.jquery.com/jQuery.extend/) function.
 
 ```javascript
 $.extend($.keyboard.keyaction, {
