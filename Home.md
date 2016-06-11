@@ -89,6 +89,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Numpad with fractional value keys](https://jsfiddle.net/MK947/1825/) ([limited use version](https://jsfiddle.net/Mottie/MK947/1875/)) - Include a toggle button to add or subtract fractional values from the current (see [issue #237](https://github.com/Mottie/Keyboard/issues/237)).
 * [Numpad limits to two decimal places](https://jsfiddle.net/Mottie/MK947/1874/) - Allow the user to enter any numbers, but limit to two decimal places - see [issue #243](https://github.com/Mottie/Keyboard/issues/243).
 * [Include units](https://jsfiddle.net/Mottie/MK947/2289/) - This demo automatically adds &amp; removes any units in the input (e.g. "100 km"). See [issue #270](https://github.com/Mottie/Keyboard/issues/270).
+* [Numpad with auto-inserted commas](http://jsfiddle.net/egb3a1sk/1616/) - see [issue #467](https://github.com/Mottie/Keyboard/issues/467).
 
 ### How-to
 * [Multiple inputs](https://jsfiddle.net/Mottie/Em8sG/1249/) - Stacking keyboards to make it appear there is one keyboard.
@@ -100,7 +101,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Add clicky noise](https://jsfiddle.net/Mottie/MK947/722/) - This only adds a click sound while clicking or touching the virtual keyboard keys. See [issue #135](https://github.com/Mottie/Keyboard/issues/135).
 * [Using a keyboard within a dialog](https://jsfiddle.net/Mottie/egb3a1sk/133/) - Using jQuery UI Dialog. See [issue #335](https://github.com/Mottie/Keyboard/issues/335).
 * [Disable Accept & Bksp keys when preview is empty](https://jsfiddle.net/Mottie/egb3a1sk/178/).
-* [Use with select2](https://jsfiddle.net/Mottie/egb3a1sk/230/). See [Stackoverflow](http://stackoverflow.com/q/29298356/145346).
+* [Use with select2](https://jsfiddle.net/Mottie/egb3a1sk/1520/). See [Stackoverflow](http://stackoverflow.com/q/29298356/145346).
 * [Zoom in initially](https://jsfiddle.net/Mottie/f6d49/94/) for caret placement; using [AnythingZoomer](https://github.com/CSS-Tricks/AnythingZoomer).
 * [Toggle stickyShift](https://jsfiddle.net/Mottie/egb3a1sk/928/) with a long click on the shift key.
 * [Use with Bootstrap Typeahead](https://jsfiddle.net/Mottie/egb3a1sk/1025/) autocomplete script.
