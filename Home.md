@@ -40,7 +40,6 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * http://www.google.com/webelements/virtualkeyboard/ (which sadly no longer exists)
 * Users, like you :smile_cat:
 
-
 ## **Main Demos**
 
 * [Main demo](http://mottie.github.com/Keyboard/index.html) - Includes demos of almost all of the keyboard features.
@@ -67,13 +66,15 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 
 ## **More Demos**
 
+### Themes
+* [Bootstrap theme](https://jsfiddle.net/Mottie/gfgkb4o1/) - This demo shows how you can use Bootstrap class names to style your keyboard.
+* [Bootstrap dark theme](https://jsfiddle.net/Mottie/emLfqchq/) - This demo uses Bootswatch Dark theme.
+
 ### Layout
 * [Keyboard at bottom of page](https://jsfiddle.net/Mottie/egb3a1sk/493/) (jQuery UI position utility not loaded).
 * [Donation Form Demo](https://jsfiddle.net/Mottie/Em8sG/624/) - This demo adds a "next" and "prev" button to allow switching between inputs in a form.
 * [Different sized key](https://jsfiddle.net/Mottie/Em8sG/1255/) - position the key absolutely/relatively inside the keyset, it is possible to add different shaped keys as well, but you'll have to use a background image, and add a hover state.
 * [Enter serial number in sequence](https://jsfiddle.net/MK947/1030/) - see [issue #172](https://github.com/Mottie/Keyboard/issues/172).
-* [Bootstrap theme](https://jsfiddle.net/Mottie/MK947/1837/) - This demo shows how you can use Bootstrap class names to style your keyboard.
-* [Bootstrap dark theme](https://jsfiddle.net/Mottie/egb3a1sk/494/) - This demo uses Bootswatch Dark theme.
 * [Make keyboard draggable](https://jsfiddle.net/Mottie/MK947/2383/) - add a bar across the top of the keyboard and use that as a handle to make the keyboard draggable.
 * [Swap layout based on external link](https://jsfiddle.net/Mottie/egb3a1sk/123/) - see [issue #333](https://github.com/Mottie/Keyboard/issues/333).
 * [Multiple keyboards with different styles](https://jsfiddle.net/Mottie/egb3a1sk/591/) - see [issue #378](https://github.com/Mottie/Keyboard/issues/378).
