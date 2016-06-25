@@ -67,6 +67,8 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 ## **More Demos**
 
 ### Themes
+* Basic [Light](https://jsfiddle.net/Mottie/jsh0377k/) using [keyboard-basic.css](https://github.com/Mottie/Keyboard/blob/master/css/keyboard-basic.css).
+* Basic [Dark](https://jsfiddle.net/Mottie/6dmqhLvh/) using [keyboard-dark.css](https://github.com/Mottie/Keyboard/blob/master/css/keyboard-dark.css).
 * [Bootstrap theme](https://jsfiddle.net/Mottie/gfgkb4o1/) - This demo shows how you can use Bootstrap class names to style your keyboard.
 * [Bootstrap dark theme](https://jsfiddle.net/Mottie/emLfqchq/) - This demo uses Bootswatch Dark theme.
 
