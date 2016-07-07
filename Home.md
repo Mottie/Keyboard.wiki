@@ -42,19 +42,19 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 
 ## **Main Demos**
 
-* [Main demo](http://mottie.github.com/Keyboard/index.html) - Includes demos of almost all of the keyboard features.
-* [Basic demo](http://mottie.github.io/Keyboard/docs/basic.html) - Use this as a starter for any project.
-* [Mobile extension](http://mottie.github.io/Keyboard/docs/mobile.html) - A demo using jQuery mobile and it's themes.
-* [Mobile extension numeric demo](http://mottie.github.io/Keyboard/docs/jquery-mobile-1.4.html) - A demo using jQuery mobile and it's themes.
-* [Layouts](http://mottie.github.io/Keyboard/docs/layouts.html) - Different language layouts (slowly adding more).
-* [Scramble](http://mottie.github.io/Keyboard/docs/scramble.html) - Scramble keyboard layout (by row or all alphanumeric characters).
-* [Navigate extension](http://mottie.github.io/Keyboard/docs/navigate.html) - A demo of the navigation extension; press F1 to toggle modes.
-* [Calculator](http://mottie.github.io/Keyboard/docs/calculator.html) - My feeble attempt at making a scientific calculator.
+* [Main demo](https://mottie.github.io/Keyboard/index.html) - Includes demos of almost all of the keyboard features.
+* [Basic demo](https://mottie.github.io/Keyboard/docs/basic.html) - Use this as a starter for any project.
+* [Mobile extension](https://mottie.github.io/Keyboard/docs/mobile.html) - A demo using jQuery mobile and it's themes.
+* [Mobile extension numeric demo](https://mottie.github.io/Keyboard/docs/jquery-mobile-1.4.html) - A demo using jQuery mobile and it's themes.
+* [Layouts](https://mottie.github.io/Keyboard/docs/layouts.html) - Different language layouts (slowly adding more).
+* [Scramble](https://mottie.github.io/Keyboard/docs/scramble.html) - Scramble keyboard layout (by row or all alphanumeric characters).
+* [Navigate extension](https://mottie.github.io/Keyboard/docs/navigate.html) - A demo of the navigation extension; press F1 to toggle modes.
+* [Calculator](https://mottie.github.io/Keyboard/docs/calculator.html) - My feeble attempt at making a scientific calculator.
 
 ## Playgrounds
 
 * [Basic Keyboard Playground](https://jsfiddle.net/Mottie/egb3a1sk/)
-* [Alt-keys](https://jsfiddle.net/Mottie/z2smeccv/).
+* [Alt-keys](https://jsfiddle.net/Mottie/k7741r7n/).
 * [Autocomplete](https://jsfiddle.net/Mottie/n6xeoLyp/).
 * [Caret](https://jsfiddle.net/Mottie/24n8wsak/) (includes extra css for password preview).
 * [Extender](https://jsfiddle.net/Mottie/eu7u0bad/).
@@ -73,51 +73,51 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Bootstrap dark theme](https://jsfiddle.net/Mottie/emLfqchq/) - This demo uses Bootswatch Dark theme.
 
 ### Layout
-* [Keyboard at bottom of page](https://jsfiddle.net/Mottie/egb3a1sk/493/) (jQuery UI position utility not loaded).
-* [Donation Form Demo](https://jsfiddle.net/Mottie/Em8sG/624/) - This demo adds a "next" and "prev" button to allow switching between inputs in a form.
-* [Different sized key](https://jsfiddle.net/Mottie/Em8sG/1255/) - position the key absolutely/relatively inside the keyset, it is possible to add different shaped keys as well, but you'll have to use a background image, and add a hover state.
-* [Enter serial number in sequence](https://jsfiddle.net/MK947/1030/) - see [issue #172](https://github.com/Mottie/Keyboard/issues/172).
-* [Make keyboard draggable](https://jsfiddle.net/Mottie/MK947/2383/) - add a bar across the top of the keyboard and use that as a handle to make the keyboard draggable.
-* [Swap layout based on external link](https://jsfiddle.net/Mottie/egb3a1sk/123/) - see [issue #333](https://github.com/Mottie/Keyboard/issues/333).
-* [Multiple keyboards with different styles](https://jsfiddle.net/Mottie/egb3a1sk/591/) - see [issue #378](https://github.com/Mottie/Keyboard/issues/378).
+* [Keyboard at bottom of page](https://jsfiddle.net/Mottie/qnoga7vj/) (jQuery UI position utility not loaded).
+* [Donation Form Demo](https://jsfiddle.net/Mottie/k22Lybw3/) - This demo adds a "next" and "prev" button to allow switching between inputs in a form.
+* [Different sized key](https://jsfiddle.net/Mottie/uw7hmL6q/) - position the key absolutely/relatively inside the keyset, it is possible to add different shaped keys as well, but you'll have to use a background image, and add a hover state.
+* [Enter serial number in sequence](https://jsfiddle.net/Mottie/zLtr6L02/) - see [issue #172](https://github.com/Mottie/Keyboard/issues/172).
+* [Make keyboard draggable](https://jsfiddle.net/Mottie/ec41uhgc/) - add a bar across the top of the keyboard and use that as a handle to make the keyboard draggable.
+* [Swap layout based on external link](https://jsfiddle.net/Mottie/j7r3L7e9/) - see [issue #333](https://github.com/Mottie/Keyboard/issues/333).
+* [Multiple keyboards with different styles](https://jsfiddle.net/Mottie/kjrbvawu/) - see [issue #378](https://github.com/Mottie/Keyboard/issues/378).
 
 ### Custom keys
-* [Custom Action Key](https://jsfiddle.net/Mottie/MK947/36/) - Add double exclamation points (`!!`) to the action key name only in the layout to make the key stand out.
-* [Lock/unlock physical keyboard input](https://jsfiddle.net/Mottie/MK947/1011/) - see [issue #144](https://github.com/Mottie/Keyboard/issues/144).
+* [Custom Action Key](https://jsfiddle.net/Mottie/hd2Lrom6/) - Add double exclamation points (`!!`) to the action key name only in the layout to make the key stand out.
 
 ### Manipulating text
-* [Select Text](https://jsfiddle.net/Mottie/Em8sG/1247/) - Select all text when keyboard opens.
-* [Capitalizing](https://jsfiddle.net/Mottie/Em8sG/3767/) - Captialize first letter and letters immediately after a '. ' (period + space) - see [issue #428](https://github.com/Mottie/Keyboard/issues/428).
-* [Wrap selected text](https://jsfiddle.net/Mottie/Em8sG/1256/) - this demo shows you how to wrap selected input. As if wrapping text with a `<strong>` tag.
-* [Numpad with fractional value keys](https://jsfiddle.net/MK947/1825/) ([limited use version](https://jsfiddle.net/Mottie/MK947/1875/)) - Include a toggle button to add or subtract fractional values from the current (see [issue #237](https://github.com/Mottie/Keyboard/issues/237)).
-* [Numpad limits to two decimal places](https://jsfiddle.net/Mottie/MK947/1874/) - Allow the user to enter any numbers, but limit to two decimal places - see [issue #243](https://github.com/Mottie/Keyboard/issues/243).
-* [Include units](https://jsfiddle.net/Mottie/MK947/2289/) - This demo automatically adds &amp; removes any units in the input (e.g. "100 km"). See [issue #270](https://github.com/Mottie/Keyboard/issues/270).
+* [Select Text](https://jsfiddle.net/Mottie/q1e5osps/) - Select all text when keyboard opens.
+* [Capitalizing](https://jsfiddle.net/Mottie/1vfa6gbk/) - Captialize first letter and letters immediately after a '. ' (period + space) - see [issue #428](https://github.com/Mottie/Keyboard/issues/428).
+* [Wrap selected text](https://jsfiddle.net/Mottie/3z5byru6/) - this demo shows you how to wrap selected input. As if wrapping text with a `<strong>` tag.
+* [Numpad with fractional value keys](https://jsfiddle.net/Mottie/z163aaub/) ([limited use version](https://jsfiddle.net/Mottie/smhgmsm8/)) - Include a toggle button to add or subtract fractional values from the current (see [issue #237](https://github.com/Mottie/Keyboard/issues/237)).
+* [Numpad limits to two decimal places](https://jsfiddle.net/Mottie/e1c8nqe2/) - Allow the user to enter any numbers, but limit to two decimal places - see [issue #243](https://github.com/Mottie/Keyboard/issues/243).
+* [Include units](https://jsfiddle.net/Mottie/66x8zogz/) - This demo automatically adds &amp; removes any units in the input (e.g. "100 km"). See [issue #270](https://github.com/Mottie/Keyboard/issues/270).
 * [Numpad with auto-inserted commas](http://jsfiddle.net/egb3a1sk/1616/) - see [issue #467](https://github.com/Mottie/Keyboard/issues/467).
 
 ### How-to
-* [Multiple inputs](https://jsfiddle.net/Mottie/Em8sG/1249/) - Stacking keyboards to make it appear there is one keyboard.
-* [Auto close after input](https://jsfiddle.net/Mottie/Em8sG/1252/) - Only one state can be entered.
-* [Restricted input](https://jsfiddle.net/Mottie/Em8sG/1248/) - A demo with long words, restricted input and no pasting allowed.
-* [Reset keyset](https://jsfiddle.net/Mottie/Em8sG/1250/) - Make sure the default keyset is showing when the keyboard opens.
-* [Add class to input when keyboard opens](https://jsfiddle.net/Mottie/Em8sG/1251/) - Ohh pretty red input!
-* [Using enterNavigation](https://jsfiddle.net/Mottie/Em8sG/2792/) - Use tab or enter to shift to the next input/textarea.
-* [Add clicky noise](https://jsfiddle.net/Mottie/MK947/722/) - This only adds a click sound while clicking or touching the virtual keyboard keys. See [issue #135](https://github.com/Mottie/Keyboard/issues/135).
-* [Using a keyboard within a dialog](https://jsfiddle.net/Mottie/egb3a1sk/133/) - Using jQuery UI Dialog. See [issue #335](https://github.com/Mottie/Keyboard/issues/335).
-* [Disable Accept & Bksp keys when preview is empty](https://jsfiddle.net/Mottie/egb3a1sk/178/).
+* [Multiple inputs](https://jsfiddle.net/Mottie/9t1nrrbh/) - Stacking keyboards to make it appear there is one keyboard.
+* [Auto close after input](https://jsfiddle.net/Mottie/ytxk89sL/) - Only one state can be entered.
+* [Restricted input](https://jsfiddle.net/Mottie/4vwndj18/) - A demo with long words, restricted input and no pasting allowed.
+* [Add class to input when keyboard opens](https://jsfiddle.net/Mottie/sLh7x1Lb/) - Ohh pretty red input!
+* [Using enterNavigation](https://jsfiddle.net/Mottie/4djve3fv/) - Use tab or enter to shift to the next input/textarea.
+* [Add clicky noise](https://jsfiddle.net/Mottie/w9zqog0h/) - This only adds a click sound while clicking or touching the virtual keyboard keys. See [issue #135](https://github.com/Mottie/Keyboard/issues/135).
+* [Using a keyboard within a dialog](https://jsfiddle.net/Mottie/nf6so7r0/) - Using jQuery UI Dialog. See [issue #335](https://github.com/Mottie/Keyboard/issues/335).
+* [Disable Accept & Bksp keys when preview is empty](https://jsfiddle.net/Mottie/u0g4u5c8/).
 * [Use with select2](https://jsfiddle.net/Mottie/egb3a1sk/1520/). See [Stackoverflow](http://stackoverflow.com/q/29298356/145346).
-* [Zoom in initially](https://jsfiddle.net/Mottie/f6d49/94/) for caret placement; using [AnythingZoomer](https://github.com/CSS-Tricks/AnythingZoomer).
-* [Toggle stickyShift](https://jsfiddle.net/Mottie/egb3a1sk/928/) with a long click on the shift key.
-* [Use with Bootstrap Typeahead](https://jsfiddle.net/Mottie/egb3a1sk/1025/) autocomplete script.
-* [Use inside Bootstrap modal](https://jsfiddle.net/Mottie/MK947/4328/). See [issue #462](https://github.com/Mottie/Keyboard/issues/462).
-* [Enable keyboard after it becomes visible](https://jsfiddle.net/Mottie/egb3a1sk/1118/). See [issue #426](https://github.com/Mottie/Keyboard/issues/426).
+* [Zoom in initially](https://jsfiddle.net/Mottie/azn1o859/) for caret placement; using [AnythingZoomer](https://github.com/CSS-Tricks/AnythingZoomer).
+* [Toggle stickyShift](https://jsfiddle.net/Mottie/omrzjmsp/) with a long click on the shift key.
+* [Use with Bootstrap Typeahead](https://jsfiddle.net/Mottie/j8hc5yLm/) autocomplete script.
+* [Use inside Bootstrap modal](https://jsfiddle.net/Mottie/jLu8ysh0/). See [issue #462](https://github.com/Mottie/Keyboard/issues/462).
+* [Enable keyboard after it becomes visible](https://jsfiddle.net/Mottie/sL8cgrx6/). See [issue #426](https://github.com/Mottie/Keyboard/issues/426).
 
 ### Use with editors
-* [Use with Codemirror](https://jsfiddle.net/Mottie/MK947/4021/) - Not fully implemented! See [issue #306](https://github.com/Mottie/Keyboard/issues/306#issuecomment-133707121); thanks [jsbain](https://github.com/jsbain)!
-* [Use with Ace editor](https://jsfiddle.net/MK947/4104/) - see [issue #306](https://github.com/Mottie/Keyboard/issues/306#issuecomment-158651377); thanks [@knod](https://github.com/knod)!
+* [Use with Codemirror](https://jsfiddle.net/Mottie/bzvta4yv/) - Not fully implemented! See [issue #306](https://github.com/Mottie/Keyboard/issues/306#issuecomment-133707121); thanks [jsbain](https://github.com/jsbain)!
+* [Use with Ace editor](https://jsfiddle.net/Mottie/7kpae2xv/) - see [issue #306](https://github.com/Mottie/Keyboard/issues/306#issuecomment-158651377); thanks [@knod](https://github.com/knod)!
 
 ### Implemented
 * [Touch key auto-repeat](https://jsfiddle.net/Mottie/Em8sG/1253/) - Simulate keydown repeating character with touchstart/mousedown. This is now built into version 1.9+.
 * [Move caret with virtual arrow keys](https://jsfiddle.net/MK947/1351/) - Action keys added in version 1.17.10.
+* [Lock/unlock physical keyboard input](https://jsfiddle.net/Mottie/93e9zn5e/) - see [issue #144](https://github.com/Mottie/Keyboard/issues/144).
+* [Reset keyset](https://jsfiddle.net/Mottie/4gL8z40n/) - Make sure the default keyset is showing when the keyboard opens - implemented, see `resetDefault` option.
 
 ## **Known Problems**
 
