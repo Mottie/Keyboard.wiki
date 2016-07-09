@@ -108,6 +108,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Use with Bootstrap Typeahead](https://jsfiddle.net/Mottie/j8hc5yLm/) autocomplete script.
 * [Use inside Bootstrap modal](https://jsfiddle.net/Mottie/jLu8ysh0/). See [issue #462](https://github.com/Mottie/Keyboard/issues/462).
 * [Enable keyboard after it becomes visible](https://jsfiddle.net/Mottie/sL8cgrx6/). See [issue #426](https://github.com/Mottie/Keyboard/issues/426).
+* [Double click meta keys to activate](http://jsfiddle.net/Mottie/egb3a1sk/1687/). See [issue #474](https://github.com/Mottie/Keyboard/issues/474).
 
 ### Use with editors
 * [Use with Codemirror](https://jsfiddle.net/Mottie/bzvta4yv/) - Not fully implemented! See [issue #306](https://github.com/Mottie/Keyboard/issues/306#issuecomment-133707121); thanks [jsbain](https://github.com/jsbain)!
