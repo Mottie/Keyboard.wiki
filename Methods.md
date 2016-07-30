@@ -1,4 +1,4 @@
-Sections: <a href="#callbacks">Event Callbacks</a> | <a href="#switchinput">switchInput</a> | <a href="#validate">validate</a> | <a href="#buildkey">buildKey</a> | <a href="#variables">Callback Variables</a> | <a href="#wiki-functions">Callback Functions</a>
+Sections: <a href="#callbacks">Event Callbacks</a> |  <a href="#beforeinsert">beforeInsert</a> | <a href="#switchinput">switchInput</a> | <a href="#validate">validate</a> | <a href="#buildkey">buildKey</a> | <a href="#variables">Callback Variables</a> | <a href="#wiki-functions">Callback Functions</a>
 
 ## <a name="callbacks">**visible**, **hidden**, **change**, **beforeClose**, **canceled** or **accepted** callbacks</a> - [Function]
 
@@ -104,6 +104,22 @@ $.extend($.keyboard.events, {
 
 * All of the above events are triggered on the input/textarea element.
 * There is one exception, the `kbRepeater` evnet which is triggered on the key being held down. This allows it to repeat the key within the input/textarea.
+
+## <a name="beforeinsert">**beforeInsert**</a> - [Function]
+
+* This callback function (added in v1.26) allows you to intercept the value before it is inserted into the input or textarea.
+* This function is unlike the other callbacks (except the `validate` callback) in that it is only a callback - there is not triggered event.
+* It works for both physical and virtual typing.
+* The parameters include the same three passed to the triggered callbacks: `event` (either `keypress` or whatever the [[`keyBinding`|Usability#keybinding]] is set to use.
+* The last parameter is the actual character(s) about to be inserted.
+* Always return a value from this function. It can be an alterated string or a boolean `false` to prevent the text from being entered.
+
+    ```js
+    beforeInsert: function(e, keyboard, el, txt) {
+      // replace "A" with "Z"; all other keys are returned
+      return txt === "A" ? "Z" : txt;
+    }
+    ```
 
 ## <a name="switchinput">**switchInput**</a> - [Function]
 
@@ -227,7 +243,7 @@ $('#keyboard').keyboard({
 
 ## <a name="buildkey">**buildKey**</a> - [Function]
 
-This function is called during the initial build of a keyboard layout. It is intended to allow you to modify the HTML of the key because any HTML inside the `display` option is converted into
+This function is called during the initial build of a keyboard layout. It is intended to allow you to modify the HTML of the key because any HTML inside the `display` option is converted into text.
 
 The extra values should be considered as read only as changing them will not effect the behavior of the key, unless the attributes of the `$key` are modified.
 

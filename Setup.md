@@ -121,7 +121,8 @@ $('#keyboard').keyboard({
   // set this to ISO 639-1 language code to override language set by the layout
   // http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
   // language defaults to "en" if not found
-  language     : null, // string or array
+  language     : null,  // string or array
+  rtl          : false, // language direction right-to-left
 
   // *** choose layout ***
   layout       : 'qwerty',
@@ -149,9 +150,14 @@ $('#keyboard').keyboard({
 
   // give the preview initial focus when the keyboard becomes visible
   initialFocus : true,
+  // Avoid focusing the input the keyboard is attached to
+  noFocus: false,
 
   // if true, keyboard will remain open even if the input loses focus.
   stayOpen     : false,
+
+  // if true, keyboard will not close if you press escape.
+  ignoreEsc: false,
 
   // *** change keyboard language & look ***
   display : {
@@ -173,6 +179,7 @@ $('#keyboard').keyboard({
     'dec'    : '.:Decimal',
     // down, then left arrow - enter symbol
     'e'      : '\u21b5:Enter',
+    'empty'  : '\u00a0', // &nbsp;
     'enter'  : 'Enter:Enter',
     // \u2190 = left arrow (move caret)
     'left'   : '\u2190',
@@ -196,6 +203,14 @@ $('#keyboard').keyboard({
     'tab'    : '\u21e5 Tab:Tab',
     // replaced by an image
     'toggle' : ' ',
+
+    // added to titles of keys
+    // accept key status when acceptValid:true
+    'valid': 'valid',
+    'invalid': 'invalid',
+    // combo key states
+    'active': 'active',
+    'disabled': 'disabled'
   },
 
   // Message added to the key title while hovering, if the mousewheel plugin exists
@@ -206,6 +221,8 @@ $('#keyboard').keyboard({
     input          : 'ui-widget-content ui-corner-all',
     // keyboard container
     container      : 'ui-widget-content ui-widget ui-corner-all ui-helper-clearfix',
+    // keyboard container extra class (same as container, but separate)
+    popup: '',
     // default state
     buttonDefault  : 'ui-state-default ui-corner-all',
     // hovered button
@@ -230,10 +247,15 @@ $('#keyboard').keyboard({
 
   // Prevent keys not in the displayed keyboard from being typed in
   restrictInput: false,
+  // Additional allowed characters while restrictInput is true
+  restrictInclude: '', // e.g. 'a b foo \ud83d\ude38'
 
   // Check input against validate function, if valid the accept button
   // is clickable; if invalid, the accept button is disabled.
   acceptValid  : true,
+  // Auto-accept when input is valid; requires `acceptValid`
+  // set `true` & validate callback
+  autoAcceptOnValid: false,
 
   // if acceptValid is true & the validate function returns a false, this option
   // will cancel a keyboard close only after the accept button is pressed
@@ -272,6 +294,11 @@ $('#keyboard').keyboard({
 
   // Prevent pasting content into the area
   preventPaste : false,
+
+  // caret stays this many pixels from the edge of the input
+  // while scrolling left/right; use "c" or "center" to center
+  // the caret while scrolling
+  scrollAdjustment: 10,
 
   // Set the max number of characters allowed in the input, setting it to
   // false disables this option
@@ -315,6 +342,7 @@ $('#keyboard').keyboard({
   initialized   : function(e, keyboard, el) {},
   beforeVisible : function(e, keyboard, el) {},
   visible       : function(e, keyboard, el) {},
+  beforeInsert  : function(e, keyboard, el, textToAdd) { return textToAdd; },
   change        : function(e, keyboard, el) {},
   beforeClose   : function(e, keyboard, el, accepted) {},
   accepted      : function(e, keyboard, el) {},

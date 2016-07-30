@@ -1,3 +1,24 @@
+### Version 1.26.0 (7/29/2016)
+
+* Core:
+  * Add `autoAcceptOnValid` with virtual typing.
+  * Prevent JS error when `usePreview` is `false`.
+  * Add `beforeInsert` callback method.
+  * Add `event.preventDefault` after focusing on input. See [#468](https://github.com/Mottie/Keyboard/issues/468).
+* Readme: Update demo links.
+* Docs: Update jQuery (v3.1.0).
+* Misc:
+  * Add `composer.json`; See [issue #466](https://github.com/Mottie/Keyboard/issues/466).
+  * Fix caps in `composer.json`.
+
+### Version 1.25.29 (5/29/2016)
+
+* Core:
+  * Prevent JS error if keyboard closes before "keyup".
+  * Add `autoAcceptOnValid` option.
+* Readme: Add link to react.js component.
+* Testing: Update to jQuery 3.0.0-rc1; update migrate.
+
 ### Version 1.25.28 (5/23/2016)
 
 * Readme: Add link to gemfile. Thanks to [scicasoft](https://github.com/scicasoft) for creating it!

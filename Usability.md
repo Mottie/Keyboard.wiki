@@ -39,7 +39,7 @@ Options:
 ## **initialized**, **beforeVisible**, **visible**, **change**, **beforeClose**, **accepted**, **canceled**, **restricted**, **hidden** or **validate** [Function]
 
 * Callback function called.
-* See the Methods section for more details.
+* See the [[Methods]] page for more details.
 
 <a name="acceptvalid"></a>
 ## **acceptValid** - [Boolean]
