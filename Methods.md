@@ -121,7 +121,7 @@ $.extend($.keyboard.events, {
     }
     ```
 
-* Here is a simple demo remaping qwerty to use the Greek alphabet: https://jsfiddle.net/Mottie/xkk95vf6/
+* Here is a simple demo remapping qwerty to use the Greek alphabet: https://jsfiddle.net/Mottie/xkk95vf6/
 
 ## <a name="switchinput">**switchInput**</a> - [Function]
 
