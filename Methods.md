@@ -110,7 +110,7 @@ $.extend($.keyboard.events, {
 * This callback function (added in v1.26) allows you to intercept the value before it is inserted into the input or textarea.
 * This function is unlike the other callbacks (except the `validate` callback) in that it is only a callback - there is not triggered event.
 * It works for both physical and virtual typing.
-* The parameters include the same three passed to the triggered callbacks: `event` (either `keypress` or whatever the [[`keyBinding`|Usability#keybinding]] is set to use.
+* The parameters include the same three passed to the triggered callbacks: `event` (either `keypress` or whatever the [[keyBinding|Usability#keybinding]] is set to use.
 * The last parameter is the actual character(s) about to be inserted.
 * Always return a value from this function. It can be an alterated string or a boolean `false` to prevent the text from being entered.
 
