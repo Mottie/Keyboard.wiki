@@ -174,7 +174,7 @@ Sections:
 ## <a name="position">**position**</a> - [Object]
 
 * Set keyboard position.
-* The portion of the script uses the [jQuery UI positioning utility](http://jqueryui.com/position/).
+* The portion of the script uses the [jQuery UI positioning utility](http://jqueryui.com/position/) (optional script).
 * Adjust where the keyboard pops up relative to the input area.
 
     ```javascript
