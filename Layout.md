@@ -174,7 +174,8 @@ Sections:
 ## <a name="position">**position**</a> - [Object]
 
 * Set keyboard position.
-* The portion of the script uses the [jQuery UI positioning utility](http://jqueryui.com/position/) (optional script).
+* The portion of the script uses the [jQuery UI position utility](http://jqueryui.com/position/) (optional script).
+* If jQuery UI position utility is not loaded, this option is ignored. You will then need to position the keyboard manually. Example CSS is provided below which positions the keyboard at the bottom of the screen.
 * Adjust where the keyboard pops up relative to the input area.
 
     ```javascript
