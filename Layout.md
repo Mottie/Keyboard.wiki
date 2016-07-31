@@ -183,7 +183,7 @@ Sections:
       my : 'center top',
       at : 'center top',
       at2: 'center bottom', // used when "usePreview" is false (centers keyboard at the bottom of the input/textarea)
-      collision: 'fit fit'
+      collision: 'flipfit flipfit'
     }
     ```
 
