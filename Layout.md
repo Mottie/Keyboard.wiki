@@ -174,7 +174,7 @@ Sections:
 ## <a name="position">**position**</a> - [Object]
 
 * Set keyboard position.
-* The portion of the script uses the jQuery UI positioning utility.
+* The portion of the script uses the [jQuery UI positioning utility](http://jqueryui.com/position/).
 * Adjust where the keyboard pops up relative to the input area.
 
     ```javascript
@@ -220,7 +220,7 @@ Sections:
 * `collision` (string) value repositions the object when the positioned element overflows the window in some direction, it moves it to an alternative position. Similar to my and at, this accepts a single value or a pair for horizontal/vertical, eg. "flip", "fit", "fit flip", "fit none".
 * <del>`offset` (string) values are added to the left-top values to the calculated position, eg. "50 50" (left top) A single value such as "50" will apply to both</del> removed from the jQuery UI position utility.
 
-* For more information see the jQuery UI position utility [[documents|http://jqueryui.com/demos/position/]].
+* For more information see the jQuery UI position utility [[documents|http://jqueryui.com/position/]].
 * The default settings are shown above.
 
 If you don't want to use jQuery UI's position utility, this css will place the keyboard at the bottom of the page ([demo](https://jsfiddle.net/Mottie/egb3a1sk/493/))
