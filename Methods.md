@@ -123,6 +123,69 @@ $.extend($.keyboard.events, {
 
 * Here is a simple demo remapping qwerty to enter a Greek alphabet: https://jsfiddle.net/Mottie/xkk95vf6/
 
+    ```js
+    $(function() {
+      var remapGreek = {
+        // use key: value pairs to remap the keys
+        "A": "Α", "B": "Β", "D": "Δ", "E": "Ε", "H": "Η", "I": "Ι",
+        "K": "Κ", "L": "Λ", "M": "Μ", "N": "Ν", "O": "Ο", "P": "Π",
+        "R": "Ρ", "S": "Σ", "T": "Τ", "X": "Χ", "Y": "Υ", "Z": "Ζ",
+        "F": "Φ", "G": "Γ", "J": "Ξ", "C": "Ψ", "V": "Ω", "U": "Θ",
+
+        "a": "α", "b": "β", "d": "δ", "e": "ε", "h": "η", "i": "ι",
+        "k": "κ", "l": "λ", "m": "μ", "n": "ν", "o": "ο", "p": "π",
+        "r": "ρ", "s": "σ", "t": "τ", "x": "χ", "y": "υ", "z": "ζ",
+        "f": "φ", "g": "γ", "j": "ξ", "c": "ψ", "v": "ω", "u": "θ"
+      };
+
+      jQuery.keyboard.layouts['Greek-custom'] = {
+        "lang": ["el"],
+        // Greek
+        "normal": [
+          "\\ 1 2 3 4 5 6 7 8 9 0 ' ] {bksp}",
+          "{tab} : w ε ρ τ υ θ ι ο π + }",
+          "α σ δ φ γ η ξ κ λ \u0384 \u00A8 # {enter}",
+          "{shift} < ζ χ ψ ω β ν μ , . - {shift}",
+          "{accept} {alt} {space} {alt} {cancel}"
+        ],
+        "shift": [
+          "| ! \" # $ % & / ( ) = ? [ {bksp}",
+          "{tab} ; W Ε Ρ Τ Υ Θ Ι Ο Π + }",
+          "Α Σ Δ Φ Γ Η Ξ Κ Λ \u00A8 \u0385 @ {enter}",
+          "{shift} < Ζ Χ Ψ Ω Β Ν Μ ; : _ {shift}",
+          "{accept} {alt} {space} {alt} {cancel}"
+        ],
+        // latin characters
+        "alt": [
+          "\\ 1 2 3 4 5 6 7 8 9 0 ' ] {bksp}",
+          "{tab} q w e r t y u i o p + }",
+          "a s d f g h j k l \u0384 \u00A8 # {enter}",
+          "{shift} < z x c v b n m , . - {shift}",
+          "{accept} {alt} {space} {alt} {cancel}"
+        ],
+        "alt-shift" : [
+          "| ! \" # $ % & / ( ) = ? [ {bksp}",
+          "{tab} Q W E R T Y U I O P * {",
+          "A S D F G H J K L \u00A8 \u0385 @ {enter}",
+          "{shift} > Z X C V B N M ; : _ {shift}",
+          "{accept} {alt} {space} {alt} {cancel}"
+        ]
+      };
+
+      $('#keyboard').keyboard({
+        layout: 'Greek-custom',
+        beforeInsert: function(e, keyboard, el, textToAdd) {
+          return keyboard.altActive ?
+            // don't remap if alt is active
+            textToAdd :
+            // remap at all other times, but fallback
+            // for un-remapped values
+            remapGreek[textToAdd] || textToAdd;
+        }
+      });
+    });
+    ```
+
 ## <a name="switchinput">**switchInput**</a> - [Function]
 
 * This function is only called when the `enterNavigation` option is `true` and:

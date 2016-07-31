@@ -226,14 +226,55 @@ Sections:
           "f": "φ", "g": "γ", "j": "ξ", "c": "ψ", "v": "ω", "u": "θ"
         };
 
+        jQuery.keyboard.layouts['Greek-custom'] = {
+          "lang": ["el"],
+          // Greek
+          "normal": [
+            "\\ 1 2 3 4 5 6 7 8 9 0 ' ] {bksp}",
+            "{tab} : w ε ρ τ υ θ ι ο π + }",
+            "α σ δ φ γ η ξ κ λ \u0384 \u00A8 # {enter}",
+            "{shift} < ζ χ ψ ω β ν μ , . - {shift}",
+            "{accept} {alt} {space} {alt} {cancel}"
+          ],
+          "shift": [
+            "| ! \" # $ % & / ( ) = ? [ {bksp}",
+            "{tab} ; W Ε Ρ Τ Υ Θ Ι Ο Π + }",
+            "Α Σ Δ Φ Γ Η Ξ Κ Λ \u00A8 \u0385 @ {enter}",
+            "{shift} < Ζ Χ Ψ Ω Β Ν Μ ; : _ {shift}",
+            "{accept} {alt} {space} {alt} {cancel}"
+          ],
+          // latin characters
+          "alt": [
+            "\\ 1 2 3 4 5 6 7 8 9 0 ' ] {bksp}",
+            "{tab} q w e r t y u i o p + }",
+            "a s d f g h j k l \u0384 \u00A8 # {enter}",
+            "{shift} < z x c v b n m , . - {shift}",
+            "{accept} {alt} {space} {alt} {cancel}"
+          ],
+          "alt-shift" : [
+            "| ! \" # $ % & / ( ) = ? [ {bksp}",
+            "{tab} Q W E R T Y U I O P * {",
+            "A S D F G H J K L \u00A8 \u0385 @ {enter}",
+            "{shift} > Z X C V B N M ; : _ {shift}",
+            "{accept} {alt} {space} {alt} {cancel}"
+          ]
+        };
+
         $('#keyboard').keyboard({
-          layout: 'qwerty',
+          layout: 'Greek-custom',
           beforeInsert: function(e, keyboard, el, textToAdd) {
-            return remapGreek[textToAdd] || textToAdd;
+            return keyboard.altActive ?
+              // don't remap if alt is active
+              textToAdd :
+              // remap at all other times, but fallback
+              // for un-remapped values
+              remapGreek[textToAdd] || textToAdd;
           }
         });
       });
       ```
+
+     You will still need to create a custom layout to show the actual Greek characters on the virtual keyboard
 
 ## <a name="position">**position**</a> - [Object]
 
