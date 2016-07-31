@@ -7,7 +7,7 @@ Sections:
   <a href="#meta">Meta Keys</a> |
   <a href="#spacers">Spacers</a> |
   <a href="#naming">Naming</a> |
-  <a href="#remapping">Remapping</a> ) |
+  <a href="#remap">Remapping</a> ) |
 <a href="#position">position</a> |
 <a href="#reposition">reposition</a> |
 <a href="#css">css</a>
