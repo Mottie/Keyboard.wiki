@@ -224,7 +224,7 @@ Sections:
 * For more information see the jQuery UI position utility [[documents|http://jqueryui.com/position/]].
 * The default settings are shown above.
 
-If you don't want to use jQuery UI's position utility, this css will place the keyboard at the bottom of the page ([demo](https://jsfiddle.net/Mottie/egb3a1sk/493/))
+If you don't want to use jQuery UI's position utility, this css will place the keyboard at the bottom of the page ([demo](https://jsfiddle.net/Mottie/qnoga7vj/))
 
 ```css
 /* position keyboard at bottom of the screen */
