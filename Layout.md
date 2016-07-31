@@ -52,14 +52,16 @@ Sections:
 * To add additional key sets (e.g. `'shift'`) copy the same pattern as the default definition:
 
     ```javascript
-    // two rows; each row has four key sets. An {accept} or {check}, {shift} and {alt} key are required.
+    // two rows; each row has four key sets. An {accept} or {check}, {shift} and {alt}
+    // key are required.
     layout : 'custom',
     customLayout: {
       'default': ['r o w 1 {shift}', 'r o w 2 {a} {c}'],
       'shift'  : ['R O W 1 {shift}', 'R O W 2 {a} {c}']
     }
     // example: three rows and three key sets - shift & meta1 keyset rows included
-    // note: the {shift} needs to be included in both the default and shifted keysets, that's why there are two
+    // note: the {shift} needs to be included in both the default and shifted keysets,
+    // that's why there are two
     layout : 'custom',
     customLayout: {
       'default': ['a b c d e', 'f g h i j', '{shift} {meta1} {a} {c}'],
@@ -181,10 +183,13 @@ Sections:
 
     ```javascript
     position : {
-      of : null, // null (attach to input/textarea) or a jQuery object (attach elsewhere)
+      // null (attach to input/textarea) or a jQuery object (attach elsewhere)
+      of : null,
       my : 'center top',
       at : 'center top',
-      at2: 'center bottom', // used when "usePreview" is false (centers keyboard at the bottom of the input/textarea)
+      // at2 is used when "usePreview" is false (centers keyboard at the bottom
+      // of the input/textarea)
+      at2: 'center bottom',
       collision: 'flipfit flipfit'
     }
     ```
@@ -212,7 +217,9 @@ Sections:
         // Don't define the position property when the keyboard is initialized
         $('.keyboard').keyboard({
           layout: 'qwerty',
-          accepted: function(e, keyboard, el){ alert('The content "' + el.value + '" was accepted!'); }
+          accepted: function(e, keyboard, el){
+            alert('The content "' + el.value + '" was accepted!');
+          }
         });
         ```
 
@@ -256,9 +263,11 @@ If you don't want to use jQuery UI's position utility, this css will place the k
     css : {
       // input & preview styles
       input          : 'ui-widget-content ui-corner-all',
-      // keyboard container - this wraps the preview area (if `usePreview` is true) and all keys
+      // keyboard container - this wraps the preview area (if `usePreview` is true)
+      // and all keys
       container      : 'ui-widget-content ui-widget ui-corner-all ui-helper-clearfix',
-      // default keyboard button state, these are applied to all keys, the remaining css options are toggled as needed
+      // default keyboard button state, these are applied to all keys, the remaining
+      // css options are toggled as needed
       buttonDefault  : 'ui-state-default ui-corner-all',
       // hovered button
       buttonHover    : 'ui-state-hover',
