@@ -2,10 +2,12 @@ Sections:
 * Options:
 <a href="#layout">layout</a> |
 <a href="#customLayout">customLayout</a>
-( <a href="#action">action keys</a> |
-  <a href="#meta">meta Keys</a> |
-  <a href="#spacers">spacers</a> |
-  <a href="#naming">key names</a> ) |
+( Layout Keys:
+  <a href="#action">Action</a> |
+  <a href="#meta">Meta Keys</a> |
+  <a href="#spacers">Spacers</a> |
+  <a href="#naming">Naming</a> |
+  <a href="#remapping">Remapping</a> ) |
 <a href="#position">position</a> |
 <a href="#reposition">reposition</a> |
 <a href="#css">css</a>
@@ -15,24 +17,27 @@ Sections:
 ## <a name="layout">**layout**</a> - [String]
 
 * Specify which keyboard layout to use.
-* `'qwerty'` - Standard QWERTY layout (Default).
-* `'international'` - Standard US-international QWERTY layout.
 * `'alpha'` - Alphabetical layout.
-* `'dvorak'` - Dvorak Simplified layout.
 * `'colemak'` - Colemak layout.
+* `'custom'` - Uses a custom layout as defined by the `customLayout` option.
+* `'dvorak'` - Dvorak Simplified layout.
+* `'international'` - Standard US-international QWERTY layout.
 * `'num'` - Numerical (ten-key) layout.
 * `'numpad'` - Numerical layout with left & right caret keys (added by extender extension).
-* `'custom'` - Uses a custom layout as defined by the `customLayout` option.
+* `'qwerty'` - Standard U.S. QWERTY layout.
 * Default value is `'qwerty'`
 
 ## <a name="customLayout">**customLayout**</a> - [Object]
 
 * Specify a custom layout
 * **This was completely changed in version 1.5.3!**
+
+### Setup
+
 * The layout is defined as an object with arrays.
 * The object is set up as a `key : value` pair.
-* The key is the name of the key set: `'default'` (no modifier), `'shift'`, `'alt'`, `'alt-shift'`, `'meta#'`.
-* **Please note that `default` (without quotes) is a [reserved javascript word](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Reserved_Words), so make sure to INCLUDE quotes (`'default'`)**
+* The key is the name of the key set: `'normal'` (no modifier), `'shift'`, `'alt'`, `'alt-shift'`, `'meta#'`.
+* **Please note that `normal` is replacing `default` (without quotes) because it is a [reserved javascript word](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Reserved_Words), so if you must use it, make sure to INCLUDE quotes (`'default'`)**
 * The value is an array containing blocks of strings that represent a keyboard row.
 * Inside each block are the defined keys, which must be separated from each other with a space.
 * The keys are added from top to bottom and left to right, so set it up appropriately.
@@ -42,10 +47,10 @@ Sections:
     ```javascript
     // two row keyboard
     layout : 'custom',
-    customLayout: { 'default': ['r o w 1 {c}', 'r o w 2 {a}'] }
+    customLayout: { 'normal': ['r o w 1 {c}', 'r o w 2 {a}'] }
     // example: four rows; no shift/alt key sets
     layout : 'custom',
-    customLayout: { 'default': ['r o w 1', 'r o w 2', 'r o w 3', '{accept} {cancel}'] }
+    customLayout: { 'normal': ['r o w 1', 'r o w 2', 'r o w 3', '{accept} {cancel}'] }
     ```
 
 * The default key set is shown above and must be defined in every custom layout.
@@ -56,7 +61,7 @@ Sections:
     // key are required.
     layout : 'custom',
     customLayout: {
-      'default': ['r o w 1 {shift}', 'r o w 2 {a} {c}'],
+      'normal' : ['r o w 1 {shift}', 'r o w 2 {a} {c}'],
       'shift'  : ['R O W 1 {shift}', 'R O W 2 {a} {c}']
     }
     // example: three rows and three key sets - shift & meta1 keyset rows included
@@ -64,114 +69,171 @@ Sections:
     // that's why there are two
     layout : 'custom',
     customLayout: {
-      'default': ['a b c d e', 'f g h i j', '{shift} {meta1} {a} {c}'],
+      'normal' : ['a b c d e', 'f g h i j', '{shift} {meta1} {a} {c}'],
       'shift'  : ['A B C D E', 'F G H I J', '{shift} {meta1} {a} {c}'],
       'meta1'  : ['1 2 3 4 5', '6 7 8 9 0', '{shift} {meta1} {a} {c}']
     }
     ```
 
-* In the list below where two special/"Action" keys are shown, both keys have the same action but different appearances.
+### Layout keys
+
+#### Action
+
+* In the list below where two special ("Action") keys are shown, both keys have the same action but different appearances.
 * You can define your own key functions by adding the action key name to the `$.keyboard.keyaction` variable.
 
-* <a name="action">Default special/"Action" keys</a> include:
+* Default special ("Action") keys include:
 
-    * `{a}`, `{accept}` - (required) Updates element value and closes keyboard.
-    * `{alt}`, `{altgr}` - (optional/required) AltGr for International keyboard which switches the key set. Required for alt keysets.
-    * `{b}`, `{bksp}` - (optional) Backspace. Deletes characters to the left of the caret.
-    * `{c}`, `{cancel}` - (optional) Clears changes and closes keyboard (clicking outside or hitting escape does this as well)
-    * `{clear}` - (optional) Clear input window - used in num pad
-    * `{combo}` - (optional) Toggle combo (diacritic) key
-    * `{dec}` - (optional) Decimal for numeric entry, only allows one decimal point in the window (meant for use in num pad)
-    * `{del}` - (optional) Delete. Deletes characters to the right of the caret.
-    * `{default}` - (optional) Changes the keyset back to the original (i.e. "normal" or "default" keyset) - deprecated because "default" is a reserved javascript word.
-    * `{e}`, `{enter}` - (optional) Enter/New Line. {e} is the narrow enter key.
-    * `{empty}`, `{empty:#}` - (optional) empty (blank) key. Include a numerical value to set the width of the key (behaves the same as `{sp:#}`)
-    * `{left}` - (optional) Adds a left arrow key which moves the caret left within the input.
-    * `{lock}` - (optional) Adds a cap lock key. The state of this key is not 100% reliable.
-    * `{meta1}`, `{meta2}` ... `{meta#}` - (optional/required) meta keys that change the key set (no limit on numbers).
-    * `{next}` - (optional) Switch to next keyboard input/textarea.
-    * `{normal}` - (optional) Changes the keyset back to the original (i.e. "normal" or "default" keyset).
-    * `{prev}` - (optional) Switch to previous keyboard input/textarea.
-    * `{right}` - (optional) Adds a right arrow key which move the caret right within the input.
-    * `{s}`, `{shift}` - (optional/required) Shift/Capslock. Required to show shifted keysets.
-    * `{sign}` - (optional) Change sign of numeric entry (positive or negative)
-    * `{sp:#}` - (optional) Replace # with a numerical value, adds blank space in the keyboard. A value of 1 ~ width of one key (which is actually 2em).
-    * `{space}` - (optional) Spacebar
-    * `{t}`, `{tab}` - (optional) Tab. {t} is the narrow tab key.
-    * `{toggle}` - (optional) Enable or disable the keyboard.
+| Key                      | Description |
+|--------------------------|-------------|
+| `{a}` or `{accept}`      | Updates element value and closes keyboard. |
+| `{alt}` or `{altgr}`     | AltGr for International keyboard which switches the key set. Required for alt keysets. |
+| `{b}` or `{bksp}`        | Backspace. Deletes characters to the left of the caret. |
+| `{c}` or `{cancel}`      | Clears changes and closes keyboard (clicking outside or hitting escape does this as well). |
+| `{clear}`                | Clear input window - used in num pad. |
+| `{combo}`                | Toggle combo (diacritic) key. |
+| `{dec}`                  | Decimal for numeric entry, only allows one decimal point in the window (meant for use in num pad). |
+| `{del}`                  | Delete. Deletes characters to the right of the caret. |
+| `{default}`              | DEPRECATED! Changes the keyset back to the original set (i.e. "normal" or "default" keyset) - the use of "default" is deprecated because it is a reserved javascript word. |
+| `{e}` or `{enter}`       | Enter/New Line. Mostly for textareas, but Shift + Enter will accept and close in an input. |
+| `{empty}` or `{empty:#}` | Empty (blank) key. Include a numerical value to set the width of the key (behaves the same as `{sp:#}`). |
+| `{left}`                 | Adds a left arrow key which moves the caret left within the input. |
+| `{lock}`                 | Adds a cap lock key. The state of this key is not 100% reliable. |
+| `{meta1}`, `{meta2}` ... `{meta#}` | Meta keys that change the key set. There is no limit on the number of meta sets that can be included in a layout. |
+| `{next}`                 | Switch to next keyboard input/textarea. |
+| `{normal}`               | Changes the keyset back to the original (i.e. "normal" or "default" keyset). |
+| `{prev}`                 | Switch to previous keyboard input/textarea. |
+| `{right}`                | Adds a right arrow key which move the caret right within the input. |
+| `{s}` or `{shift}`       | Shift/Capslock. Required to show shifted keysets. |
+| `{sign}`                 | Change sign of numeric entry (positive or negative). |
+| `{sp:#}`                 | Replace # with a numerical `em` value. This adds a blank space in the keyboard. A value of 1 is approximately the width of one key (which is actually 2em). |
+| `{space}`                | The Spacebar. |
+| `{t}` or `{tab}`         | Tab. |
+| `{toggle}`               | Enable or disable the keyboard. |
 
-* <a name="meta">Meta keys</a>
+\* Note: The single letter alternative (e.g. `{a}` instead of `{accept}`) is the narrow version of the same key as defined by the [[display|Language#display]] option.
 
-    * These keys are independent of the `{shift}` and `{alt}` keys, but essentially do the same thing - they change the key set.
-    * Meta key sets also include `{shift}` and `{alt}` key sets.
-    * While hovering over any key, scrolling the mousewheel will allow access to all keys from other key sets in the same position.
-    * You can add ANY NUMBER of meta key sets.
-    * To add a new meta key set, add the name 'meta' plus a number (no spaces) in the `customLayout` definition, then define the key set.
-    * Adding the display meta# name is optional, but the key added will be named 'meta#'.
-    * The meta key that switches the key set must match the name defined in the customLayout, but be surrounded by curly brackets {}
-    * For example, if I add a `'meta1'` key set in the custom layout, then the meta key that activates the set will be called `{meta1}` - added to the array. See the example below and view the demo source for another example.
+#### Meta
 
-        ```javascript
-        $('#meta').keyboard({
-          layout : 'custom',
-          display : {
-            'meta1'  : '\u2666', // Diamond
-            'meta2'  : '\u2665'  // Heart
-          },
-          customLayout : {
-            'default' : [ 'd e f a u l t', '{meta1} {meta2} {accept} {cancel}' ],
-            'meta1'   : [ 'm y m e t a 1', '{meta1} {meta2} {accept} {cancel}' ],
-            'meta2'   : [ 'M Y M E T A 2', '{meta1} {meta2} {accept} {cancel}' ]
+* These keys are independent of the `{shift}` and `{alt}` keys, but essentially do the same thing - they change the key set.
+* Meta key sets also include `{shift}` and `{alt}` key sets.
+* While hovering over any key, scrolling the mousewheel will allow access to all keys from other key sets in the same position.
+* You can add ANY NUMBER of meta key sets.
+* To add a new meta key set, add the name 'meta' plus a number (no spaces) in the `customLayout` definition, then define the key set.
+* Adding the display meta# name is optional, but the key added will be named 'meta#'.
+* The meta key that switches the key set must match the name defined in the customLayout, but be surrounded by curly brackets {}
+* For example, if I add a `'meta1'` key set in the custom layout, then the meta key that activates the set will be called `{meta1}` - added to the array. See the example below and view the demo source for another example.
+
+    ```javascript
+    $('#meta').keyboard({
+      layout : 'custom',
+      display : {
+        'meta1'  : '\u2666', // Diamond
+        'meta2'  : '\u2665'  // Heart
+      },
+      customLayout : {
+        'normal'  : [ 'd e f a u l t', '{meta1} {meta2} {accept} {cancel}' ],
+        'meta1'   : [ 'm y m e t a 1', '{meta1} {meta2} {accept} {cancel}' ],
+        'meta2'   : [ 'M Y M E T A 2', '{meta1} {meta2} {accept} {cancel}' ]
+      }
+    });
+    ```
+
+#### Spacers
+
+* `{sp:#}`:
+  * In verisons prior to 1.9.9, a span of zero dimensions with a side margin of #em was added, i.e. `{sp:1}` would add a "margin: 0 1em" which adds 1em to the left and right making it 2em wide.
+  * Because newer versions of Firefox do not seem to render a zero dimension span at all, the plugin now sets the span width.
+  * A `{sp:1}` setting now becomes a span of "2em" width, to keep this consistent with the way this method worked previously.
+  * In case this causes problems, one additional change was made so the space can now be set using pixels: `{sp:20px}` which makes the width 20 pixels.
+  * Additionally, non-western formats are now supported. Using `{sp:1,5}` or `{sp:1,5em}` will set the span to 3em's in width.
+
+      ```javascript
+      // examples supported in version 1.9.9+; showing set widths
+      // 1em     2em    2.2em    2.6em    4em      2.4em      10px
+      '{sp:.5} {sp:1} {sp:1.1} {sp:1,3} {sp:2em} {sp:1,2em} {sp:10px}'
+      ```
+
+* `{empty}`:
+  * This `{empty}` special key inserts a blank unclickable key into the keyboard. Using `{sp:1}` does not add a key, but a blank space between keys.
+  * Added in version 1.17.0.
+
+* `{empty:#}`
+  * The empty can also include a width using the same method as the `{sp:#}` settings.
+  * Added in v1.18.3.
+
+#### Naming
+
+* As of version 1.5.4, all keys can be assigned a name (text put into the title attribute).
+* If a tooltip plugin is used on the page, just target '.ui-keyboard-button' and get the tooltip from the title.
+* Keys defined in the `display` option follow this format "Key Name:Key's Label". The "Key Name" is what is actually shown on the virtual keyboard, while "Key's Label" is added to the key's title attribute. The "Key's Label" can include spaces.
+
+    ```javascript
+    display: {
+      'accept' : 'Accept:Accept the Content',
+      'meta1'  : '\u2666:Alternate character set',  // Diamond
+      'meta2'  : '\u2665:Some other character set', // Heart
+    }
+    ```
+
+* The key names defined in the `customLayout` cannot include spaces, the script will assume you want a new key. So only in the `customLayout` follow this format "key:Key_Label" - **replace all spaces with an underscore**. Here is an example:
+
+    ```javascript
+    customLayout: {
+      'normal' : [
+        '! @:this_is_an_at_symbol # $ % ^ & *:this_is_an_asterisk ( ) - + {bksp}'
+      ]
+    }
+    ```
+
+* View demo.js source for more examples; look for it in the Meta demo.
+
+#### Remap
+
+* Keys can be remapped so that when the user inputs a value from a physical keyboard, it remaps to a value in the virtual keyboard.
+* For example, pressing the <kbd>a</kbd> key on a physical QWERTY keyboard will activate and enter a greek letter alpha `α` in the input/textarea. See the main demo ["Custom: Mapped Keys" example](https://mottie.github.io/Keyboard/#map).
+* This can be accomplished in two different ways:
+  * Within the custom layout add the physical keyboard key to remap after the virtual key within parentheses
+
+      ```js
+      '\u03b1(a)' // typing "a" on physical keyboard enters "α" into input/textarea
+      ```
+
+    A tooltip can also be included by adding a colon followed by the tooltip text using an underscore in place of any spaces
+
+    ```js
+    // typing "a" on physical keyboard enters "α" into input/textarea
+    // hovering over the key will show a tooltip of "lower case alpha (type a)"
+    '\u03b1(a):lower_case_alpha_(type_a)'
+    ```
+
+    this method can be tedious and make the layout more difficult to read.
+
+  * Use the [`beforeInsert` callback function](https://github.com/Mottie/Keyboard/wiki/Methods#beforeinsert) (added in v1.26.0) to intercept and replace the value that is typed in by the user using either the physical or virtual keyboard. See [this example](https://jsfiddle.net/Mottie/xkk95vf6/).
+
+      ```js
+      $(function() {
+        var remapGreek = {
+          // use key: value pairs to remap the keys
+          "A": "Α", "B": "Β", "D": "Δ", "E": "Ε", "H": "Η", "I": "Ι",
+          "K": "Κ", "L": "Λ", "M": "Μ", "N": "Ν", "O": "Ο", "P": "Π",
+          "R": "Ρ", "S": "Σ", "T": "Τ", "X": "Χ", "Y": "Υ", "Z": "Ζ",
+          "F": "Φ", "G": "Γ", "J": "Ξ", "C": "Ψ", "V": "Ω", "U": "Θ",
+
+          "a": "α", "b": "β", "d": "δ", "e": "ε", "h": "η", "i": "ι",
+          "k": "κ", "l": "λ", "m": "μ", "n": "ν", "o": "ο", "p": "π",
+          "r": "ρ", "s": "σ", "t": "τ", "x": "χ", "y": "υ", "z": "ζ",
+          "f": "φ", "g": "γ", "j": "ξ", "c": "ψ", "v": "ω", "u": "θ"
+        };
+
+        $('#keyboard').keyboard({
+          layout: 'qwerty',
+          beforeInsert: function(e, keyboard, el, textToAdd) {
+            return remapGreek[textToAdd] || textToAdd;
           }
         });
-        ```
-
-* <a name="spacers">Spacers</a>
-    * `{sp:#}`:
-        * In verisons prior to 1.9.9, a span of zero dimensions with a side margin of #em was added, i.e. `{sp:1}` would add a "margin: 0 1em" which adds 1em to the left and right making it 2em wide.
-        * Because newer versions of Firefox do not seem to render a zero dimension span at all, the plugin now sets the span width.
-        * A `{sp:1}` setting now becomes a span of "2em" width, to keep this consistent with the way this method worked previously.
-        * In case this causes problems, one additional change was made so the space can now be set using pixels: `{sp:20px}` which makes the width 20 pixels.
-        * Additionally, non-western formats are now supported. Using `{sp:1,5}` or `{sp:1,5em}` will set the span to 3em's in width.
-
-            ```javascript
-            // examples supported in version 1.9.9+; showing set widths
-            // 1em     2em    2.2em    2.6em    4em      2.4em      10px
-            '{sp:.5} {sp:1} {sp:1.1} {sp:1,3} {sp:2em} {sp:1,2em} {sp:10px}'
-            ```
-
-    * `{empty}`:
-        * This `{empty}` special key inserts a blank unclickable key into the keyboard. Using `{sp:1}` does not add a key, but a blank space between keys.
-        * Added in version 1.17.0.
-
-    * `{empty:#}`
-        * The empty can also include a width using the same method as the `{sp:#}` settings.
-        * Added in v1.18.3.
-
-* <a name="naming">Key Names</a>:
-    * As of version 1.5.4, all keys can be assigned a name (text put into the title attribute).
-    * If a tooltip plugin is used on the page, just target '.ui-keyboard-button' and get the tooltip from the title.
-    * Keys defined in the `display` option follow this format "Key Name:Key's Label". The "Key Name" is what is actually shown on the virtual keyboard, while "Key's Label" is added to the key's title attribute. The "Key's Label" can include spaces.
-
-        ```javascript
-        display: {
-          'accept' : 'Accept:Accept the Content',
-          'meta1'  : '\u2666:Alternate character set',  // Diamond
-          'meta2'  : '\u2665:Some other character set', // Heart
-        }
-        ```
-
-    * The key names defined in the `customLayout` cannot include spaces, the script will assume you want a new key. So only in the `customLayout` follow this format "key:Key_Label" - **replace all spaces with an underscore**. Here is an example:
-
-        ```javascript
-        customLayout: {
-          'default' : [
-            '! @:this_is_an_at_symbol # $ % ^ & *:this_is_an_asterisk ( ) - + {bksp}'
-          ]
-        }
-        ```
-
-    * View demo.js source for more examples; look for it in the Meta demo.
+      });
+      ```
 
 ## <a name="position">**position**</a> - [Object]
 
