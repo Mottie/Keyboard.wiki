@@ -24,6 +24,7 @@
 * `autoAccept` - [Boolean] Auto-accept content when clicking outside the keyboard (popup will close).
 * `cancelClose` - [Boolean] if acceptValid is true & the validate function returns false, this option will cancel the close by the accept button
 * `caretToEnd` [Boolean] Caret placed at the end of any text when keyboard becomes visible.
+* `closeByClickEvent` [Boolean] Allows the user to scroll the page without closing the keyboard.
 * `combos` [Object] Contains the list of diacritics. Not listed in the options, but you can add more if you wish.
 * `enterMod` - [String] Key pressed to go to the previous input/textarea.
 * `enterNavigation` - [Boolean] Press enter (shift-enter in textarea) to go to the next input field.

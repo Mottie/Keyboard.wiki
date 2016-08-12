@@ -164,6 +164,10 @@ $('#keyboard').keyboard({
   // if true, keyboard will not close if you press escape.
   ignoreEsc : false,
 
+  // if true, keyboard will only closed on click event instead of mousedown or
+  // touchstart. The user can scroll the page without closing the keyboard.
+  closeByClickEvent : false,
+
   // *** change keyboard language & look ***
   display : {
     // \u2714 = check mark - same action as accept
