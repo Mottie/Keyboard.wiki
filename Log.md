@@ -1,3 +1,9 @@
+### Version 1.26.1 (8/12/2016)
+
+* Add new setting `closeByClickEvent`. See [pull #476](https://github.com/Mottie/Keyboard/pull/476); thanks [@SeeeD](https://github.com/SeeeD)!
+* Core: Include `userClosed` default.
+* Docs: Switch to using `"normal"` instead of `"default"`.
+
 ### Version 1.26.0 (7/29/2016)
 
 * Core:
