@@ -33,7 +33,8 @@ Options:
 <a href="#tabnavigation">tabNavigation</a> |
 <a href="#usecombos">useCombos</a> |
 <a href="#usepreview">usePreview</a> |
-<a href="#usewheel">useWheel</a>
+<a href="#usewheel">useWheel</a> |
+<a href="#userclosed">userClosed</a>
 
 <a name="callbacks"></a>
 ## **initialized**, **beforeVisible**, **visible**, **change**, **beforeClose**, **accepted**, **canceled**, **restricted**, **hidden** or **validate** [Function]
@@ -400,6 +401,16 @@ Options:
 * If `true`, if the user scrolls the mousewheel over a virtual key, keys values in the same position in other keysets will be visible & usable.
 * Even if this option is set to `true`, it still depends on the existence of the mousewheel plugin.
 * Default is `true`.
+
+
+<a name="userclosed"></a>
+## **userClosed** [Boolean]
+
+* Prevents the keyboard from closing when the user clicks or presses outside the keyboard.
+* When `true` the keyboard will close when the user presses "Accept", "Cancel" or hits the <kbd>Esc</kbd> key.
+* When `false` clicking or pressing outside the keyboard will cause it to close.
+* This option is useful if the user needs to scroll the page using a mouse or touch event, or if multiple keyboards are in use.
+* Note: that the `autoAccept` option *must be* set to `true` or the keyboard will close and changes will be lost.
 
 ***
 Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

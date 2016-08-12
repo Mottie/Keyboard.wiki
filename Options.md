@@ -49,6 +49,7 @@
 * `useCombos` [Boolean] Allows users to type in key combos to add characters with diacritics.
 * `usePreview` - [Boolean] Include a preview input or use the original.
 * `useWheel` [Boolean] Enable/disable mousewheel functionality (enabling still depends on the mousewheel plugin).
+* `userClosed` [Boolean] Prevents the keyboard from closing when the user clicks or presses outside the keyboard.
 
 ## Deprecated
 

@@ -128,7 +128,7 @@ $('#keyboard').keyboard({
   layout       : 'qwerty',
   customLayout : { 'normal': ['{cancel}'] },
 
-  position     : {
+  position : {
     // optional - null (attach to input/textarea) or a jQuery object
     // (attach elsewhere)
     of : null,
@@ -140,24 +140,29 @@ $('#keyboard').keyboard({
   },
 
   // allow jQuery position utility to reposition the keyboard on window resize
-  reposition   : true,
+  reposition : true,
 
   // preview added above keyboard if true, original input/textarea used if false
-  usePreview   : true,
+  usePreview : true,
 
   // if true, the keyboard will always be visible
-  alwaysOpen   : false,
+  alwaysOpen : false,
 
   // give the preview initial focus when the keyboard becomes visible
   initialFocus : true,
   // Avoid focusing the input the keyboard is attached to
-  noFocus: false,
+  noFocus : false,
 
   // if true, keyboard will remain open even if the input loses focus.
-  stayOpen     : false,
+  stayOpen : false,
+
+  // Prevents the keyboard from closing when the user clicks or
+  // presses outside the keyboard. The `autoAccept` option must
+  // also be set to true when this option is true or changes are lost
+  userClosed : false,
 
   // if true, keyboard will not close if you press escape.
-  ignoreEsc: false,
+  ignoreEsc : false,
 
   // *** change keyboard language & look ***
   display : {
@@ -237,32 +242,32 @@ $('#keyboard').keyboard({
 
   // *** Useability ***
   // Auto-accept content when clicking outside the keyboard (popup will close)
-  autoAccept   : false,
+  autoAccept : false,
   // Auto-accept content even if the user presses escape
   // (only works if `autoAccept` is `true`)
   autoAcceptOnEsc : false,
 
   // Prevents direct input in the preview window when true
-  lockInput    : false,
+  lockInput : false,
 
   // Prevent keys not in the displayed keyboard from being typed in
-  restrictInput: false,
+  restrictInput : false,
   // Additional allowed characters while restrictInput is true
-  restrictInclude: '', // e.g. 'a b foo \ud83d\ude38'
+  restrictInclude : '', // e.g. 'a b foo \ud83d\ude38'
 
   // Check input against validate function, if valid the accept button
   // is clickable; if invalid, the accept button is disabled.
-  acceptValid  : true,
+  acceptValid : true,
   // Auto-accept when input is valid; requires `acceptValid`
   // set `true` & validate callback
-  autoAcceptOnValid: false,
+  autoAcceptOnValid : false,
 
   // if acceptValid is true & the validate function returns a false, this option
   // will cancel a keyboard close only after the accept button is pressed
-  cancelClose  : true,
+  cancelClose : true,
 
   // Use tab to navigate between input fields
-  tabNavigation: false,
+  tabNavigation : false,
 
   // press enter (shift-enter in textarea) to go to the next input field
   enterNavigation : true,
@@ -279,18 +284,18 @@ $('#keyboard').keyboard({
   // Set this to append the keyboard immediately after the input/textarea it
   // is attached to. This option works best when the input container doesn't
   // have a set width and when the "tabNavigation" option is true
-  appendLocally: false,
+  appendLocally : false,
 
   // Append the keyboard to a desired element. This can be a jQuery selector
   // string or object
-  appendTo: 'body',
+  appendTo : 'body',
 
   // If false, the shift key will remain active until the next key is (mouse)
   // clicked on; if true it will stay active until pressed again
-  stickyShift  : true,
+  stickyShift : true,
 
   // caret placed at the end of any text when keyboard becomes visible
-  caretToEnd   : false,
+  caretToEnd : false,
 
   // Prevent pasting content into the area
   preventPaste : false,
@@ -298,35 +303,35 @@ $('#keyboard').keyboard({
   // caret stays this many pixels from the edge of the input
   // while scrolling left/right; use "c" or "center" to center
   // the caret while scrolling
-  scrollAdjustment: 10,
+  scrollAdjustment : 10,
 
   // Set the max number of characters allowed in the input, setting it to
   // false disables this option
-  maxLength    : false,
+  maxLength : false,
 
   // allow inserting characters @ caret when maxLength is set
-  maxInsert    : true,
+  maxInsert : true,
 
   // Mouse repeat delay - when clicking/touching a virtual keyboard key, after
   // this delay the key will start repeating
-  repeatDelay  : 500,
+  repeatDelay : 500,
 
   // Mouse repeat rate - after the repeatDelay, this is the rate (characters
   // per second) at which the key is repeated. Added to simulate holding down
   // a real keyboard key and having it repeat. I haven't calculated the upper
   // limit of this rate, but it is limited to how fast the javascript can
   // process the keys. And for me, in Firefox, it's around 20.
-  repeatRate   : 20,
+  repeatRate : 20,
 
   // resets the keyboard to the default keyset when visible
   resetDefault : false,
 
   // Event (namespaced) on the input to reveal the keyboard. To disable it,
   // just set it to an empty string ''.
-  openOn       : 'focus',
+  openOn : 'focus',
 
   // When the character is added to the input
-  keyBinding   : 'mousedown',
+  keyBinding : 'mousedown',
 
   // enable/disable mousewheel functionality
   // enabling still depends on the mousewheel plugin
@@ -335,7 +340,7 @@ $('#keyboard').keyboard({
   // combos (emulate dead keys)
   // http://en.wikipedia.org/wiki/Keyboard_layout#US-International
   // if user inputs `a the script converts it to à, ^o becomes ô, etc.
-  useCombos    : true,
+  useCombos : true,
 
   // *** Methods ***
   // Callbacks - add code inside any of these callback functions as desired
@@ -351,10 +356,10 @@ $('#keyboard').keyboard({
   hidden        : function(e, keyboard, el) {},
 
   // called instead of base.switchInput
-  switchInput   : function(keyboard, goToNext, isAccepted) {},
+  switchInput : function(keyboard, goToNext, isAccepted) {},
 
   // used if you want to create a custom layout or modify the built-in keyboard
-  create        : function(keyboard) { return keyboard.buildKeyboard(); },
+  create : function(keyboard) { return keyboard.buildKeyboard(); },
 
   // build key callback (individual keys)
   buildKey : function( keyboard, data ) {
@@ -389,7 +394,7 @@ $('#keyboard').keyboard({
   // ( like this "keyboard.$preview.val('');" ), if desired
   // The validate function is called after each input, the "isClosing" value
   // will be false; when the accept button is clicked, "isClosing" is true
-  validate    : function(keyboard, value, isClosing) {
+  validate : function(keyboard, value, isClosing) {
     return true;
   }
 
