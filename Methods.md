@@ -309,7 +309,7 @@ $('#keyboard').keyboard({
   change: function(event, keyboard, el) {
     console.log('changes canceled, value restored to ' + el.value);
   },
-  visible: function(event, keyboard) {
+  visible: function(event, keyboard, el) {
     // the "change" event is not fired on the preview input, use "input" instead
     keyboard.$preview.on('input', function(){
       console.log('user has used the physical keyboard to type in the preview');
