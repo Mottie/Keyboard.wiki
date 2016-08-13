@@ -294,9 +294,9 @@ $('#keyboard').keyboard({
 
 ## <a name="change">**change**</a> - [Function]
 
-* The change callback is called on every keyboard interaction no matter the setting of the usePreview option.
+* The change callback is called on every keyboard interaction no matter the setting of the `usePreview` option.
 * This callback is not called if the accept or cancel button is used.
-* Check the `keyboard.last.virtual` value to determine if the change was from the virtual (`true`) or physical (`false`) keyboard.
+* Check the `keyboard.last.virtual` value to determine if the change was triggered from the virtual (`true`) or physical (`false`) keyboard.
 * It is important to note these differences from the change events:
   * The "change" **event** is *never triggered* on the preview (if `usePreview` is true).
   * The "change" **event** is *not triggered* on the original input (not the preview) until after the content has been accepted or canceled.
