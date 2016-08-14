@@ -154,6 +154,10 @@ $('#keyboard').keyboard({
     }
     ```
 
+* Return `false` to prevent text from being inserted.
+* Return `\b` to perform a backspace (delete the character to the left of the caret).
+* Return `{d}` to perform a delete (delete the character to the right of the caret).
+
 * Here is a simple demo remapping qwerty to enter a Greek alphabet: https://jsfiddle.net/Mottie/xkk95vf6/
 
     ```js
