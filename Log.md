@@ -1,3 +1,9 @@
+### Version 1.26.2 (8/19/2016)
+
+* Core:
+  * Internally bind to `inputRestrict` event for callback.
+  * Merge & tweak `closeByClickEvent` bug fix. Closes [pull #477](https://github.com/Mottie/Keyboard/pull/477); thanks [@SeeeD](https://github.com/SeeeD)!
+
 ### Version 1.26.1 (8/12/2016)
 
 * Add new setting `closeByClickEvent`. See [pull #476](https://github.com/Mottie/Keyboard/pull/476); thanks [@SeeeD](https://github.com/SeeeD)!
