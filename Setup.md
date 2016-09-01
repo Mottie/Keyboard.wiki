@@ -20,14 +20,14 @@ Sections:
 
 ```html
 <!-- jQuery -->
-<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.6/jquery.min.js"></script>
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
 
 <!-- jQuery UI theme or Bootstrap (optional, if you create a custom theme) -->
-<link href="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/themes/ui-lightness/jquery-ui.css" rel="stylesheet">
+<link href="http://ajax.googleapis.com/ajax/libs/jqueryui/1.12.0/themes/ui-lightness/jquery-ui.css" rel="stylesheet">
 <link href="css/bootstrap.min.css" rel="stylesheet">
 
 <!-- jQuery UI position utility (optional, if you position the keyboard yourself) -->
-<script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/jquery-ui.min.js"></script>
+<script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.12.0/jquery-ui.min.js"></script>
 
 <!-- keyboard widget css & script -->
 <link href="css/keyboard.css" rel="stylesheet">
@@ -494,7 +494,7 @@ $('#keyboard')
   // keyboard plugin - see the full list of options above.
   .keyboard(options1)
   // jQuery UI autocomplete
-  // go to http://jqueryui.com/demos/autocomplete/ for a complete
+  // go to http://jqueryui.com/autocomplete/ for a complete
   // list of options
   .autocomplete(options2)
   // keyboard autocomplete extension
@@ -755,7 +755,7 @@ $('#keyboard')
   })
   // For a better idea of what the theme letters represent, try out the mobile
   // demo, or go directly to the jQuery Mobile theming overview page:
-  // http://jquerymobile.com/demos/1.0rc1/docs/api/themes.html
+  // http://demos.jquerymobile.com/1.4.5/theme-classic/
   .addMobile({
     // keyboard wrapper theme
     container   : { theme:'b', cssClass:'ui-body' },
