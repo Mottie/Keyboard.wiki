@@ -497,9 +497,90 @@ $('#keyboard')
   // go to http://jqueryui.com/demos/autocomplete/ for a complete
   // list of options
   .autocomplete(options2)
-  // keyboard autocomplete extension, there are no options.
-  .addAutocomplete();
+  // keyboard autocomplete extension
+  .addAutocomplete({
+    // set position of autocomplete popup
+    position: {
+      of: null,
+      my: 'right top',
+      at: 'left top',
+      collision: 'flip'
+    },
+    // custom autocomplete widget settings
+    data: '',
+    events: ''
+  });
 ```
+
+If you create a custom autocomplete widget, like [this example from the jQuery UI docs](https://jqueryui.com/autocomplete/#categories),
+You'll need to also set the custom data and event names (added v1.26.3).
+These *usually* match the custom widget name - see [this demo](https://jsfiddle.net/Mottie/pf79f43c/).
+
+```js
+$(function() {
+  $.widget("custom.catcomplete", $.ui.autocomplete, {
+    _create: function() {
+      this._super();
+      this.widget().menu("option", "items", "> :not(.ui-autocomplete-category)");
+    },
+    _renderMenu: function(ul, items) {
+      var that = this,
+        currentCategory = "";
+      $.each(items, function(index, item) {
+        var li;
+        if (item.category != currentCategory) {
+          ul.append("<li class='ui-autocomplete-category'>" + item.category + "</li>");
+          currentCategory = item.category;
+        }
+        li = that._renderItemData(ul, item);
+        if (item.category) {
+          li.attr("aria-label", item.category + " : " + item.label);
+        }
+      });
+    }
+  });
+  var data = [
+    { label: "anders", category: "" },
+    { label: "andreas", category: "" },
+    { label: "antal", category: "" },
+    { label: "annhhx10", category: "Products" },
+    { label: "annk K12", category: "Products" },
+    { label: "annttop C13", category: "Products" },
+    { label: "anders andersson", category: "People" },
+    { label: "andreas andersson", category: "People" },
+    { label: "andreas johnson", category: "People" }
+  ];
+
+  $('#keyboard')
+    .keyboard()
+    .catcomplete({
+      delay: 0,
+      source: data
+    })
+    .addAutocomplete({
+      // custom autocomplete has unique data
+      // To find the name, enter $('#keyboard').data()
+      // in the console and look for a matching widget
+      // data name.
+      data: 'catcomplete',
+      events: 'catcomplete',
+      // add autocomplete window positioning
+      // options here (using position utility)
+      position: {
+        of: null,
+        my: 'right top',
+        at: 'left top',
+        collision: 'flip'
+      }
+    })
+    // activate the typing extension
+    .addTyping({
+      showTyping: true,
+      delay: 250
+    });
+});
+```
+
 
 <a name="caret"></a>
 ## **Caret**

@@ -55,7 +55,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 
 * [Basic Keyboard Playground](https://jsfiddle.net/Mottie/egb3a1sk/)
 * [Alt-keys](https://jsfiddle.net/Mottie/k7741r7n/).
-* [Autocomplete](https://jsfiddle.net/Mottie/n6xeoLyp/).
+* [Autocomplete](https://jsfiddle.net/Mottie/n6xeoLyp/) ([custom autocomplete widget](https://jsfiddle.net/Mottie/pf79f43c/)).
 * [Caret](https://jsfiddle.net/Mottie/24n8wsak/) (includes extra css for password preview).
 * [Extender](https://jsfiddle.net/Mottie/eu7u0bad/).
 * [Keyset](https://jsfiddle.net/Mottie/c2nmeop2/).
