@@ -1,3 +1,11 @@
+### Version 1.26.3 (8/31/2016)
+
+* Autocomplete:
+  * Allow for custom widgets
+  * Code cleanup.
+  * Custom widgets have custom events.
+  * [demo](https://jsfiddle.net/Mottie/pf79f43c/).
+
 ### Version 1.26.2 (8/19/2016)
 
 * Core:
