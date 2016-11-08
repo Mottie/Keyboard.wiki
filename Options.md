@@ -12,6 +12,9 @@
 * `display` - [Object] Button language / symbol options.
 * `language` - [Array] or [String] Set this to the ISO 639-1 language code to override the language set by the layout (defaults to "en")
 * `wheelMessage` - [String] Message to tell users about the hidden feature.
+* `comboRegex` - [RegExp] Regular expression used to match set diacritic combinations.
+* `combos` [Object] List of diacritic combinations (simplified version; see `combos` under [[Usability]] for more detail).
+* `rtl` [Boolean] Flag which when `true`, indicates that a language is in the direction from right-to-left.
 
 ## [[Usability]]
 
@@ -19,9 +22,9 @@
 * `alwaysOpen` - [Boolean] Keyboard will always remain visible.
 * `appendLocally` - [Boolean] Append the keyboard locally (next to the input), so tabNavigation will work
 * `appendTo` - [String] or [Object] jQuery selector string or object pointing to where you want the keyboard to be appended.
+* `autoAccept` - [Boolean] Auto-accept content when clicking outside the keyboard (popup will close).
 * `autoAcceptOnEsc` - [Boolean] Auto-accept content even if the user presses escape (only works if `autoAccept` is `true`).
 * `autoAcceptOnValid` - [Boolean] Auto-accept immediately when content is valid (requires `acceptValid` & `validate`).
-* `autoAccept` - [Boolean] Auto-accept content when clicking outside the keyboard (popup will close).
 * `cancelClose` - [Boolean] if acceptValid is true & the validate function returns false, this option will cancel the close by the accept button
 * `caretToEnd` [Boolean] Caret placed at the end of any text when keyboard becomes visible.
 * `closeByClickEvent` [Boolean] Allows the user to scroll the page without closing the keyboard.
@@ -51,6 +54,22 @@
 * `usePreview` - [Boolean] Include a preview input or use the original.
 * `useWheel` [Boolean] Enable/disable mousewheel functionality (enabling still depends on the mousewheel plugin).
 * `userClosed` [Boolean] Prevents the keyboard from closing when the user clicks or presses outside the keyboard.
+
+## [[Methods]] (callback options)
+
+* `accepted` [Function] Executed only after the contents of the input have been accepted.
+* `beforeClose` [Function] Executed immediately before the keyboard is closed.
+* `beforeInsert` [Function] Intercept and change the value before it is inserted into the input or textarea.
+* `beforeVisible` [Function] Executed immediately before the keyboard become visible.
+* `buildKey` [Function] Executed during the initial build of a keyboard layout & allows you to modify the HTML of the key.
+* `canceled` [Function] Executed only if the user cancels the keyboard changes.
+* `change` [Function] Executed on every keyboard interaction no matter the setting of the usePreview option.
+* `hidden` [Function] Executed immediately before the keyboard become hidden.
+* `initialized` [Function] Executed after the keyboard has initialized.
+* `restricted` [Function] Executed when the `restrictInput` option is `true` and the user entered an invalid key on "keypress".
+* `switchInput` [Function] Executed when the `enterNavigation` option is `true` and the user presses enter (input only) or shift+enter.
+* `validate` [Function] Executed when the user modifies the input value. Return `true` for valid entries.
+* `visible` [Function] Executed after the keyboard has become visible.
 
 ## Deprecated
 

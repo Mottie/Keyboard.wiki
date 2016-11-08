@@ -20,6 +20,7 @@ jQuery.keyboard.language.sq = {
 	comboRegex   : [RegExp],
 	combos       : [Object],
 	rtl          : [Boolean]
+}
 ```
 
 <a name="language"></a>

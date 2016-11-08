@@ -1,3 +1,15 @@
+### Version 1.26.5 (9/30/2016)
+
+* Core:
+  * Revert addition of `preventDefault` in [issue #468](https://github.com/Mottie/Keyboard/issues/468).
+  * Fix `{empty}` keys inserting a colon.
+* AltKeysPopup: Do not unbind all events after init. Fixes [issue #460](https://github.com/Mottie/Keyboard/issues/460).
+* CSS:
+  * Make CSS more readable.
+  * Prevent multi touch from zooming. See [issue #484](https://github.com/Mottie/Keyboard/issues/484).
+  * Fix a few CSS issues introduced in the previous changes. YAY!
+* Docs: Update jQuery, jQuery UI &amp; bootstrap.
+
 ### Version 1.26.4 (9/14/2016)
 
 * Core: Empty buttons do not get the action class.

@@ -9,6 +9,7 @@ Options:
 <a href="#autoacceptonvalid">autoAcceptOnValid</a> |
 <a href="#cancelclose">cancelClose</a> |
 <a href="#carettoend">caretToEnd</a> |
+<a href="#closeByClickEvent">closeByClickEvent</a> |
 <a href="#combos">combos</a> |
 <a href="#entermod">enterMod</a> |
 <a href="#enternavigation">enterNavigation</a> |

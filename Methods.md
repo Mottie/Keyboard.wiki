@@ -27,17 +27,17 @@ Callbacks: [accepted](#accepted) | [beforeClose](#beforeclose) | [beforeInsert](
 ```js
 // Using triggered events - set up to target all inputs on the page!
 $('.ui-keyboard-input').bind('accepted', function(e, keyboard, el){
-	var txt = 'Input ID of ' + el.id + ' has the accepted content of ' + el.value;
-	alert(txt);
+  var txt = 'Input ID of ' + el.id + ' has the accepted content of ' + el.value;
+  alert(txt);
 });
 
 // Binding to the "beforeClose" event - it has an extra parameter ("accepted")
 $('.ui-keyboard-input').bind('beforeClose', function(e, keyboard, el, accepted){
-	var txt = "Virtual Keyboard for " + el.id + " is about to close, and it's contents were ";
-	txt += (accepted ? 'accepted' : 'ignored');
-	txt += '. Current content = ' + el.value;
-	txt += '. Original content = ' + keyboard.originalContent;
-	alert(txt);
+  var txt = "Virtual Keyboard for " + el.id + " is about to close, and it's contents were ";
+  txt += (accepted ? 'accepted' : 'ignored');
+  txt += '. Current content = ' + el.value;
+  txt += '. Original content = ' + keyboard.originalContent;
+  alert(txt);
 });
 ```
 
@@ -47,21 +47,21 @@ $('.ui-keyboard-input').bind('beforeClose', function(e, keyboard, el, accepted){
 
 ```js
 $.keyboard.events = {
-	// keyboard events
-	kbChange        : 'keyboardChange',
-	kbBeforeClose   : 'beforeClose',
-	kbBeforeVisible : 'beforeVisible',
-	kbVisible       : 'visible',
-	kbInit          : 'initialized',
-	kbInactive      : 'inactive',
-	kbHidden        : 'hidden',
-	kbRepeater      : 'repeater',
-	kbKeysetChange  : 'keysetChange',
-	// input events
-	inputAccepted   : 'accepted',
-	inputCanceled   : 'canceled',
-	inputChange     : 'change',
-	inputRestricted : 'restricted'
+  // keyboard events
+  kbChange        : 'keyboardChange',
+  kbBeforeClose   : 'beforeClose',
+  kbBeforeVisible : 'beforeVisible',
+  kbVisible       : 'visible',
+  kbInit          : 'initialized',
+  kbInactive      : 'inactive',
+  kbHidden        : 'hidden',
+  kbRepeater      : 'repeater',
+  kbKeysetChange  : 'keysetChange',
+  // input events
+  inputAccepted   : 'accepted',
+  inputCanceled   : 'canceled',
+  inputChange     : 'change',
+  inputRestricted : 'restricted'
 };
 ```
 
@@ -69,9 +69,9 @@ Please do not omit any of the definitions in the example above otherwise they wi
 
 ```js
 $.extend($.keyboard.events, {
-	kbInit    : 'keyboard-has-initialized-prepare-for-world-domination',
-	kbVisible : 'rawr-here-we-go',
-	kbHidden  : 'okay-maybe-next-week'
+  kbInit    : 'keyboard-has-initialized-prepare-for-world-domination',
+  kbVisible : 'rawr-here-we-go',
+  kbHidden  : 'okay-maybe-next-week'
 });
 ```
 
@@ -94,9 +94,9 @@ $.extend($.keyboard.events, {
 
 ```js
 $('#keyboard').keyboard({
-	accepted : function(event, keyboard, el) {
-		console.log('The content "' + el.value + '" was accepted!');
-	}
+  accepted : function(event, keyboard, el) {
+    console.log('The content "' + el.value + '" was accepted!');
+  }
 });
 ```
 
@@ -595,6 +595,75 @@ See the [[Setup]] page for more examples on how to use the typing extension.
 * This function will insert text into the keyboard at the current caret position.
 * If you want to backspace, then use "bksp" and nothing else to remove the character to the left of the current caret position.
 
+## caret
+
+* This method does not use the `keyboard` object, but instead requires calling an internal function.
+* Use `$.keyboard.caret(input, param1, param2);`.
+* Nothing will happen if the input is hidden.
+* The first parameter must be the jQuery object of the input to target. Use the keyboard object shortcuts if available:
+
+```js
+var kb = $('#keyboard').getkeyboard();
+// target the preview (equivalent to kb.$el when usePreview is false)
+// set the text selection of characters 3 through 5.
+$.keyboard.caret(kb.$preview, 2, 5);
+```
+
+* **`param2`**
+
+  * This parameter is only used if a numeric caret end value is set to enable text selection. Otherwise, the value is copied from `param1` so the text selection end matches the start.
+
+* **`param1`**
+  * Set only `param1` to the start & end numeric value of the caret position:
+
+      ```js
+      // set caret start & end after second character
+      $.keyboard.caret(kb.$preview, 2);
+      ```
+
+  * Set only `param1` to the a string value of `"start"` to set the caret before the first character:
+
+      ```js
+      // equivalent to $.keyboard.caret(kb.$preview, 0);
+      $.keyboard.caret(kb.$preview, 'start');
+      ```
+
+  * Set only `param1` to the a string value of `"end"` to set the caret after the last character:
+
+      ```js
+      // equivalent to $.keyboard.caret(kb.$preview, kb.$preview.val().length);
+      // any string passed to this function, other than "start" will set the
+      // caret to the end.
+      $.keyboard.caret(kb.$preview, 'end');
+      ```
+
+  * Set only `param1` as an object containing both `start` and `end` values:
+
+      ```js
+      // get caret start & end after second character
+      $.keyboard.caret(kb.$preview, {
+        start: 2,
+        end: 5
+      });
+      ```
+
+* If no parameters are passed, an object containing information and special functions is returned:
+
+    ```js
+    var caret = $.keyboard.caret(kb.$preview);
+    /* returned object = {
+      // caret starting position
+      start: 0,
+      // caret ending position
+      end:   0,
+      // the selected text; is an empty string if start & end are the same
+      text:  "",
+      // replace string function. The selected text is replaced by the
+      // value in the "str" parameter
+      replaceStr: function(str) {}
+    } */
+    ```
+
 ## checkCombos
 
 * Use `keyboard.checkCombos()`
@@ -644,7 +713,7 @@ See the [[Setup]] page for more examples on how to use the typing extension.
 * This function is needed if you plan to change the keyboard layout when using the same input. See the [layout demo](http://mottie.github.com/Keyboard/layouts.html).
 
    ```js
-    keyboard=$('#keyboard').keyboard().getkeyboard();
+    keyboard = $('#keyboard').keyboard().getkeyboard();
     keyboard.destroy();
     ```
 
