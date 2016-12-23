@@ -1,8 +1,12 @@
+### Version 1.26.7 (12/23/2016)
+
+* Core: prevent form submission on hidden input. Fixes [issue #500](https://github.com/Mottie/Keyboard/issues/500).
+
 ### Version 1.26.6 (11/28/2016)
 
 * Core:
   * Move caret call before blur prevents jumping. See [pull #499](https://github.com/Mottie/Keyboard/pull/499); thanks [@bastih](https://github.com/bastih)!
-  * Prevent default only on locked input. See [isse #495](https://github.com/Mottie/Keyboard/issues/495) & [pull #497](https://github.com/Mottie/Keyboard/pull/497); thanks [@uNmAnNeR](https://github.com/uNmAnNeR)!
+  * Prevent default only on locked input. See [issue #495](https://github.com/Mottie/Keyboard/issues/495) & [pull #497](https://github.com/Mottie/Keyboard/pull/497); thanks [@uNmAnNeR](https://github.com/uNmAnNeR)!
   * Minor linting update.
   * Include select elements in tab navigation. Fixes [issue #489](https://github.com/Mottie/Keyboard/issues/489).
 * Scramble:
