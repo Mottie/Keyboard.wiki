@@ -9,7 +9,7 @@
 ### A: Yes! Change the css. In the keyboard.css file look for these lines:
 
 ```css
-.ui-keyboard div { font-size: 1.1em; }
+.ui-keyboard span { font-size: 1.1em; }
 .ui-keyboard-button { height: 2em; width: 2em; margin: .1em; cursor: pointer; }
 ```
 
