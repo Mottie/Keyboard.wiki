@@ -50,7 +50,7 @@ This map contains the following keys:
     * `'shift'` contains the upper case keyset.
     * `'alt'` contains the keys that are available when the user presses AltGr (Windows) or the Option key (Macintosh).
     * `'alt-shift'` contains the keys that are available when the user presses both the AltGr/Option and Shift key.
-    * `'meta#'` can contain even more alternate keysets (e.g. `meta1` or `meta9999`); there is no limit to the number of alternate keysets, but it must be named "meta" followed by a number.
+    * `'meta#'` can contain even more alternate keysets (e.g. `meta1` or `meta9999`); there is no limit to the number of alternate keysets, but it must be named "meta" followed by a number. As of v1.26.8, the `#` can include any letter, underscore or dash (e.g. `meta_symbols` or `meta-greek`)
 
 Example layout:
 

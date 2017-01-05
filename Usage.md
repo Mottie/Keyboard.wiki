@@ -1,6 +1,7 @@
 Sections:
 [Get keyboard Object](#getobject) |
 [Open keyboard](#openkeyboard) |
+[Switch keyset](#switchkeyset) |
 [Add Content](#addcontent) |
 [Simulate Typing](#typingcontent) |
 [Enable/Disable](#enabledisable)
@@ -10,7 +11,7 @@ Sections:
 
 The following methods are equivalent:
 
-```javascript
+```js
 var keyboard = $('#keyboard').getkeyboard();
 var keyboard = $('#keyboard').data('keyboard');
 ```
@@ -26,16 +27,49 @@ The examples below use the following button HTML
 
 Open the keyboard by clicking on a button:
 
-```javascript
+```js
 $('button.open').click(function(){
   $('#keyboard').getkeyboard().reveal();
 });
 ```
 
+<a name="switchkeyset"></a>
+## Switch keyset
+
+Pass a string to the `showKeySet` function.
+
+* Use `normal` for the default keyset.
+* Use `shift` to show the shift keyset.
+* Use `alt` to show the alt keyset.
+* Use `meta{name}` to show the meta keyset.
+  * In version 1.26.8, `{name}` includes any of the following characters: `A-Za-z0-9_-`, e.g. `metakeys`, `meta_greek`, `meta1` or `meta-astrology`.
+  * In older versions, the `{name}` placeholder must be followed by at least one number, then `A-Za-z0-9_`, e.g. `meta1`, `meta1test` or `meta0_symbols`.
+
+Combine any of the above keyset names with a `+` symbol separating each one. For example,
+* `shift+meta_symbols`
+* `meta-1+shift+alt`
+* The order in which the keysets are listed does not matter.
+
+```js
+$('button.show-altgr').click(function(){
+  var keyboard = $('#keyboard').data('keyboard');
+  keyboard.showKeySet('alt+shift');
+});
+```
+
+If the keyset does not exist, any of the matching keyset names will be used, or it will fallback to the `normal` keyset.
+
+For example:
+* Using `shift+meta1`, but `meta1` does not exist, then the `normal+shift` keyset will be shown.
+* Using `shift+alt+meta_keys` but the `meta_keys` only has a `shift` keyset defined, then the `meta_keys+shift` keyset will be shown.
+* Using `random text`, will default to the `normal` keyset.
+
+See the [Methods](Methods#showkeysetmeta) page for more examples.
+
 <a name="addcontent"></a>
 ## Open keyboard, then immediately add content
 
-```javascript
+```js
 $('button.open').click(function(){
   var keyboard = $('#keyboard').getkeyboard();
   keyboard
@@ -44,12 +78,28 @@ $('button.open').click(function(){
 });
 ```
 
+Please note that the `insertText` function __does not__ trigger a change event on the input. If you require this event, you will need to trigger it manually.
+
+```js
+$('button.open').click(function(){
+  var keyboard = $('#keyboard').getkeyboard();
+  keyboard
+    .reveal()
+    .insertText('Anybody want a peanut?')
+    // added in v1.26.8; insertText returns the keyboard object
+    // this will trigger the change event on the original input
+    .$el.trigger('change');
+});
+```
+
+As of v1.26.8, the `insertText()` function will return the keyboard object to allow further chaining. See [issue #506](https://github.com/Mottie/Keyboard/issues/506).
+
 <a name="typingcontent"></a>
 ## Open keyboard, then simulate typing in content
 
 This needs the typing extension loaded and initialized - see the [[Setup]] page for more details.
 
-```javascript
+```js
 $('button.open').click(function(){
   var keyboard = $('#keyboard').getkeyboard();
   keyboard

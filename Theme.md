@@ -17,7 +17,7 @@
     * `'ui-keyboard-keyset-shift'` - Shift active (upper case keys).
     * `'ui-keyboard-keyset-alt'` - Alt key set.
     * `'ui-keyboard-keyset-alt-shift'` - Alt plus shift key set
-    * `'ui-keyboard-keyset-meta#'` - Meta key set (# can be any number)
+    * `'ui-keyboard-keyset-meta#'` - Meta key set (# can be any number; or letter, underscore or dash as of v1.26.8)
     * `'ui-keyboard-keyset-meta#-shift'` - Meta shift active (upper case keys).
     * `'ui-keyboard-keyset-meta#-alt'` - Meta alt key set.
     * `'ui-keyboard-keyset-meta#-alt-shift'` - Meta alt plus shift key set

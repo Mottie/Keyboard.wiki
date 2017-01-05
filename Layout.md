@@ -36,7 +36,7 @@ Sections:
 
 * The layout is defined as an object with arrays.
 * The object is set up as a `key : value` pair.
-* The key is the name of the key set: `'normal'` (no modifier), `'shift'`, `'alt'`, `'alt-shift'`, `'meta#'`.
+* The key is the name of the key set: `'normal'` (no modifier), `'shift'`, `'alt'`, `'alt-shift'`, `'meta'`.
 * **Please note that `normal` is replacing `default` (without quotes) because it is a [reserved javascript word](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Reserved_Words), so if you must use it, make sure to INCLUDE quotes (`'default'`)**
 * The value is an array containing blocks of strings that represent a keyboard row.
 * Inside each block are the defined keys, which must be separated from each other with a space.
@@ -99,7 +99,7 @@ Sections:
 | `{empty}` or `{empty:#}` | Empty (blank) key. Include a numerical value to set the width of the key (behaves the same as `{sp:#}`). |
 | `{left}`                 | Adds a left arrow key which moves the caret left within the input. |
 | `{lock}`                 | Adds a cap lock key. The state of this key is not 100% reliable. |
-| `{meta1}`, `{meta2}` ... `{meta#}` | Meta keys that change the key set. There is no limit on the number of meta sets that can be included in a layout. |
+| `{meta1}`, `{meta2}` ... `{meta#}` | Meta keys that change the key set. There is no limit on the number of meta sets that can be included in a layout. In v1.26.8, meta keys can now be named without numbers, e.g. `meta-specials` or `meta_symbolic_alphabet`; the key must always start with "meta" in the name. |
 | `{next}`                 | Switch to next keyboard input/textarea. |
 | `{normal}`               | Changes the keyset back to the original (i.e. "normal" or "default" keyset). |
 | `{prev}`                 | Switch to previous keyboard input/textarea. |
@@ -121,6 +121,7 @@ Sections:
 * You can add ANY NUMBER of meta key sets.
 * To add a new meta key set, add the name 'meta' plus a number (no spaces) in the `customLayout` definition, then define the key set.
 * Adding the display meta# name is optional, but the key added will be named 'meta#'.
+* In v1.26.8, meta keys no longer require a numeric value. You can name meta keys as follows: `meta_greek_alphabet` or `meta-symbols`. Use `meta` followed by any of the following characters `A-Za-z0-9_-`.
 * The meta key that switches the key set must match the name defined in the customLayout, but be surrounded by curly brackets {}
 * For example, if I add a `'meta1'` key set in the custom layout, then the meta key that activates the set will be called `{meta1}` - added to the array. See the example below and view the demo source for another example.
 
@@ -129,12 +130,12 @@ Sections:
       layout : 'custom',
       display : {
         'meta1'  : '\u2666', // Diamond
-        'meta2'  : '\u2665'  // Heart
+        'meta_x' : '\u2665'  // Heart
       },
       customLayout : {
-        'normal'  : [ 'd e f a u l t', '{meta1} {meta2} {accept} {cancel}' ],
-        'meta1'   : [ 'm y m e t a 1', '{meta1} {meta2} {accept} {cancel}' ],
-        'meta2'   : [ 'M Y M E T A 2', '{meta1} {meta2} {accept} {cancel}' ]
+        'normal'  : [ 'd e f a u l t', '{meta1} {meta_x} {accept} {cancel}' ],
+        'meta1'   : [ 'm y m e t a 1', '{meta1} {meta_x} {accept} {cancel}' ],
+        'meta_x'  : [ 'M Y M E T A 2', '{meta1} {meta_x} {accept} {cancel}' ]
       }
     });
     ```
@@ -172,7 +173,7 @@ Sections:
     display: {
       'accept' : 'Accept:Accept the Content',
       'meta1'  : '\u2666:Alternate character set',  // Diamond
-      'meta2'  : '\u2665:Some other character set', // Heart
+      'meta_2' : '\u2665:Some other character set', // Heart
     }
     ```
 

@@ -2,6 +2,10 @@ Sections: [Events](#events) | [Callbacks](#callbacks) | [Method Variables](#vari
 
 Callbacks: [accepted](#accepted) | [beforeClose](#beforeclose) | [beforeInsert](#beforeinsert) | [beforeVisible](#beforevisible) | [buildKey](#buildkey) | [canceled](#canceled) | [change](#change) | [hidden](#hidden) | [initialized](#initialized) | [restricted](#restricted) | [switchInput](#switchinput) | [validate](#validate) | [visible](#visible)
 
+Method Variables: [Objects](#objects) | [Values](#values) | [States](#states)
+
+Method Functions: [reveal](#reveal) | [redraw](#redraw) | [accept](#accept) | [close](#close) | [insertText](#inserttext) | [caret](#caret) | [checkCombos](#checkcombos) | [checkMaxLength](#checkmaxlength) | [showKeySet](#showkeysetmeta) | [toggle](#toggle) | [destroy](#destroy)
+
 # Events
 
 * Triggered Events (all event namespacing was removed in v1.21.0):
@@ -549,13 +553,13 @@ Note that if the variable has a `$` in the name, then it is a jQuery object.
 * `keyboard.isCurrent()` - function returns `true` when the keyboard is the current; Needed to figure out which one has focus when multiple keyboards are open (`alwaysOpen: true`).
 * `keyboard.shiftActive` - `true` when the shift key is active; `false` when not active.
 * `keyboard.altActive` - `true` when the alt key is active; `false` when not active.
-* `keyboard.metaActive` - `false` when the meta key is no active, and contains the meta key name when it is active (e.g. `meta99`)
+* `keyboard.metaActive` - `false` when the meta key is no active, and contains the meta key name when it is active (e.g. `meta99` or `meta_symbols`)
 * `keyboard.capsLock` - `true` when the caps lock key is active; `false` when not active. Please note that this particular value is not 100% reliable as it isn't possible to detect the actual state of this key.
 * `keyboard.enabled` - `true` when the keyboard (all keys and preview) are enabled; set to `false` then call the `keyboard.toggle()` function to disable the keyboard keys & input.
 
 # <a name="functions">Callback Functions</a>
 
-Most of these functions are **NOT chainable**, except for the reveal & redraw functions (e.g. `keyboard.insertText('hello').close()` will NOT work).
+Many of these functions are **NOT chainable**; each entry will specify if it is or is not chainable.
 
 See the [[Setup]] page for more examples on how to use the typing extension.
 
@@ -563,42 +567,61 @@ See the [[Setup]] page for more examples on how to use the typing extension.
 
 * Use `keyboard.reveal()`
 * Opens the keyboard.
-* This function is chainable, e.g. `keyboard.reveal().insertText('hello')` will work.
+* This function is **chainable**, e.g. `keyboard.reveal().insertText('hello')` will work.
 * <del>Added in v1.19.0, to change the current layout, call this function with a `true` flag:</del>
-* Removed `true` flag in v1.25.22. Use `redraw` instead.
+* Removed `true` flag in v1.25.22. Use `redraw()` instead.
 
 ## redraw
 
 * Extracted the code from `keyboard.reveal()` in v1.25.22 to change the current layout.
 * Use `keyboard.redraw()`
+* In v1.26.8, pass the `redraw` function a new layout name.
 * Removes previous keyboard & rebuilds it after you change the layout.
-* This function is chainable.
+* This function is **chainable**.
 
     ```js
     keyboard.options.layout = 'french-azerty-1';
     keyboard.redraw();
     ```
 
+   In v1.26.8, the above code can now be combined to make chaining easier
+
+    ```js
+    keyboard.redraw('french-azerty-1').caret('end');
+    ```
+
 ## accept
 
 * Use `keyboard.accept()`
 * This function will accept the keyboard contents, then close the keyboard.
+* This function is **not chainable**.
 
 ## close
 
 * Use `keyboard.close()`
 * This function will reject the keyboard contents, then close the keyboard.
+* This function is **not chainable**.
 
 ## insertText
 
 * Use `keyboard.insertText("text")`
 * This function will insert text into the keyboard at the current caret position.
 * If you want to backspace, then use "bksp" and nothing else to remove the character to the left of the current caret position.
+* This function is **chainable** as of v1.26.8.
 
 ## caret
 
-* This method does not use the `keyboard` object, but instead requires calling an internal function.
+* In v1.26.8, a new function was added to allow chaining:
+  * Use `keyboard.caret(param1, param2)`.
+  * This `keyboard.caret()` function is **chainable**.
+  * Use it in a chain as follows: `keyboard.reveal().caret(4,5).insertText('test').caret('end');`. This method **will* require setting the [`initialFocus` option](Usability#initialfocus) to `false` to prevent issues with the caret position.
+  * This helper function calls the `$.keyboard.caret()` function described below.
+  * The `input` required by the `$.keyboard.caret()` function is assumed to be the `keyboard.$preview`; which is automatically set to be the same as `keyboard.$el` when the `usePreview` option is `false`.
+  * The `param1` and `param2` are the exact same parameters to be used by the `$.keyboard.caret()` function. See below for more details.
+
+* This core method does not use the `keyboard` object, but instead requires calling an internal function.
 * Use `$.keyboard.caret(input, param1, param2);`.
+* This `$.keyboard.caret()` function is **not chainable**.
 * Nothing will happen if the input is hidden.
 * The first parameter must be the jQuery object of the input to target. Use the keyboard object shortcuts if available:
 
@@ -607,6 +630,8 @@ var kb = $('#keyboard').getkeyboard();
 // target the preview (equivalent to kb.$el when usePreview is false)
 // set the text selection of characters 3 through 5.
 $.keyboard.caret(kb.$preview, 2, 5);
+// or in v1.26.8+ use
+kb.caret(2, 5);
 ```
 
 * **`param2`**
@@ -668,18 +693,21 @@ $.keyboard.caret(kb.$preview, 2, 5);
 
 * Use `keyboard.checkCombos()`
 * This function will check the current keyboard contents for letter combinations and convert them (e.g. ~ + o becomes &#x00f5;).
+* This function is **not chainable** as it returns the modified input value.
 
 ## checkMaxLength
 
 * Use `keyboard.checkMaxLength()`
 * This function will check the length of the current keyboard contents and remove any excess.
 * Nothing will happen if the `maxLength` option is `false`.
+* This function is **chainable**.
 
 ## showKeySet(meta)
 
 * This method was simplified in v1.23.2.
 * Use `keyboard.showKeySet(meta)`
 * The "meta" variable is needed to tell the function which keyset(s) to show. The order of the keyset names does not matter.
+* This function is **chainable**.
 * See the examples below:
 
     Example: show **shift** key set
@@ -700,16 +728,20 @@ $.keyboard.caret(kb.$preview, 2, 5);
     keyboard.showKeySet('meta2+shift');
     ```
 
+More details can be found on the [Usage](Usage#switchkeyset) page about the `meta` key naming changes in v1.26.8.
+
 ## toggle
 
 * Use `keyboard.toggle()`
 * This function sets the keyboard state to match the `keyboard.enabled` state; when `false`, all keys (except the toggle key) & input are disabled.
 * Add a `{toggle}` button to your layout to allow the user to change this state.
+* This function is **chainable**.
 
 ## destroy
 
 * Use `keyboard.destroy()`
 * This function completely removes the keyboard and events from the input.
+* This function is **not chainable**.
 * This function is needed if you plan to change the keyboard layout when using the same input. See the [layout demo](http://mottie.github.com/Keyboard/layouts.html).
 
    ```js
