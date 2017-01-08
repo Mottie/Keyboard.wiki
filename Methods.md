@@ -4,7 +4,7 @@ Callbacks: [accepted](#accepted) | [beforeClose](#beforeclose) | [beforeInsert](
 
 Method Variables: [Objects](#objects) | [Values](#values) | [States](#states)
 
-Method Functions: [reveal](#reveal) | [redraw](#redraw) | [accept](#accept) | [close](#close) | [insertText](#inserttext) | [caret](#caret) | [checkCombos](#checkcombos) | [checkMaxLength](#checkmaxlength) | [showKeySet](#showkeysetmeta) | [toggle](#toggle) | [destroy](#destroy)
+Method Functions: [reveal](#reveal) | [redraw](#redraw) | [accept](#accept) | [close](#close) | [getKeySet](#getkeyset) | [insertText](#inserttext) | [caret](#caret) | [checkCombos](#checkcombos) | [checkMaxLength](#checkmaxlength) | [showKeySet](#showkeysetmeta) | [toggle](#toggle) | [destroy](#destroy)
 
 # Events
 
@@ -701,6 +701,16 @@ kb.caret(2, 5);
 * This function will check the length of the current keyboard contents and remove any excess.
 * Nothing will happen if the `maxLength` option is `false`.
 * This function is **chainable**.
+
+## getKeySet()
+
+* This method was added in v1.26.9.
+* Use `keyboard.getKeySet()` to get the current keyset.
+* The returned value will be a string containing the current keyset.
+* Keyset names are always returned in alphabetical order and include `alt`, `shift` and the named `meta` keyset; or any combination of the three.
+* Example values: `alt`, `alt+shift`, `shift+meta_greek` and `alt+shift+meta_1`.
+* This method will return the current keyset, even if the keyboard is closed.
+* This function is **not chainable**.
 
 ## showKeySet(meta)
 
