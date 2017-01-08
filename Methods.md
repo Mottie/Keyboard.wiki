@@ -4,7 +4,7 @@ Callbacks: [accepted](#accepted) | [beforeClose](#beforeclose) | [beforeInsert](
 
 Method Variables: [Objects](#objects) | [Values](#values) | [States](#states)
 
-Method Functions: [reveal](#reveal) | [redraw](#redraw) | [accept](#accept) | [close](#close) | [getKeySet](#getkeyset) | [insertText](#inserttext) | [caret](#caret) | [checkCombos](#checkcombos) | [checkMaxLength](#checkmaxlength) | [showKeySet](#showkeysetmeta) | [toggle](#toggle) | [destroy](#destroy)
+Method Functions: [reveal](#reveal) | [redraw](#redraw) | [accept](#accept) | [close](#close) | [insertText](#inserttext) | [caret](#caret) | [checkCombos](#checkcombos) | [checkMaxLength](#checkmaxlength) | [getKeySet](#getkeyset) | [showKeySet](#showkeysetmeta) | [toggle](#toggle) | [destroy](#destroy)
 
 # Events
 
