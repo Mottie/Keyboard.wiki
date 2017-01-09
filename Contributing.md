@@ -1,4 +1,4 @@
-Sections: [Layout File](#layout-file) | [Map](#map) | [Language](#language) | [Saving & Using](#saving--using-your-file)
+Sections: [Layout File](#layout-file) | [Map](#map) | [Language](#language) | [Set a License](#license) | [Saving & Using](#saving)
 
 ## Layout file
 
@@ -192,7 +192,14 @@ Notes
     };
     ```
 
-## Saving & Using your file
+## <a name="license">Set a License</a>
+
+* Add the license you wish to set on your contributed layout and/or language files.
+* If one is not set, it will be assumed to be set as [WTFPL](https://en.wikipedia.org/wiki/WTFPL), as is set with almost all of the other layout and language files.
+
+Please note that the keyboard plugin itself has an MIT license set on it.
+
+## <a name="saving">Saving & Using your file</a>
 
 * As mentioned previously, make sure to save the file using "UTF-8 NO BOM" encoding. The "NO BOM" part is only important for Windows users.
 * You can name the file anything you want, just make sure to load it after the keyboard plugin is loaded:

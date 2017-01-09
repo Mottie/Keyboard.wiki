@@ -1,3 +1,9 @@
+### Version 1.26.10 (1/8/2017)
+
+* Add Burmese language &amp; layout files. See [pull #507](https://github.com/Mottie/Keyboard/pull/507); thanks [@laminko](https://github.com/laminko)!
+* Update Burmese files.
+* Add Contributing & license files.
+
 ### Verison 1.26.9 (1/7/2017)
 
 * Core:
