@@ -1,3 +1,9 @@
+### Version 1.26.12 (1/11/2017)
+
+* Core:
+  * `enterNavigation` include virtual shift to switch input.
+  * Fix click to switch input in IE11. See [issue #138](https://github.com/Mottie/Keyboard/issues/138).
+
 ### Version 1.26.11 (1/10/2017)
 
 * Core: fix function bypass before keyboard visible.
