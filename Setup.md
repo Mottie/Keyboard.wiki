@@ -3,17 +3,18 @@ Sections:
 <a href="#css">CSS</a> |
 <a href="#html">HTML</a> |
 <a href="#script">Script</a> |
-<a href="#extensions">Extensions</a> (
-  <a href="#altkeyspopup">AltKeysPopup</a>,
-  <a href="#autocomplete">Autocomplete</a>,
-  <a href="#caret">Caret</a>,
-  <a href="#extender">Extender</a>,
-  <a href="#previewkeyset">Preview Keyset</a>,
-  <a href="#mobile">Mobile</a>,
-  <a href="#navigation">Navigation</a>,
-  <a href="#scramble">Scramble</a>,
-  <a href="#typing">Typing</a>
-)
+<a href="#extensions">Extensions</a>
+
+Extensions:
+<a href="#altkeyspopup">AltKeysPopup</a> |
+<a href="#autocomplete">Autocomplete</a> |
+<a href="#caret">Caret</a> |
+<a href="#extender">Extender</a> |
+<a href="#previewkeyset">Preview Keyset</a> |
+<a href="#mobile">Mobile</a> |
+<a href="#navigation">Navigation</a> |
+<a href="#scramble">Scramble</a> |
+<a href="#typing">Typing</a>
 
 <a name="pagehead"></a>
 ## **Page Head**
@@ -109,6 +110,16 @@ button.ui-keyboard-accept.ui-keyboard-invalid-input:hover { background: #a00; }
   automatically -->
 <textarea id="keyboard" placeholder="Enter Text..."></textarea>
 ```
+
+When adding a chained set of inputs (e.g. telephone number), add a "keyboard-init-focus" class on the input that will get the initial focus.
+
+```html
+<input type="text" class="keyboard-init-focus" />
+<input type="text" />
+<input type="text" />
+```
+
+Then set the [`initialFocus` option](Usability#initialfocus) to `false`.
 
 <a name="script"></a>
 ## **Script**
@@ -460,8 +471,28 @@ $('#keyboard')
   .addAltKeyPopup({
     // time to hold down a button in milliseconds to trigger a popup
     holdTime : 500,
-    // event triggered when popup is visible
-    popupVisible : 'popup-visible'
+    // events triggered when popup is visible & hidden
+    popupVisible  : 'popup-visible',
+    popupHidden   : 'popup-hidden',
+    // optional reposition popup callback function
+    popupPosition : function(keyboard, data) {
+      console.log(data);
+      /*
+      {
+        $kb         : Keyboard element (jQuery object),
+        $key        : Clicked key element (jQuery object),
+        $popup      : Popup container (jQuery object),
+        kbHeight    : Keyboard element outer height,
+        kbWidth     : Keyboard element outer width,
+        popupHeight : Popup container height,
+        popupWidth  : Popup container width,
+        popupLeft   : Popup container left position,
+        popupTop    : Popup container top position
+      }
+      example (shift popup left 100px):
+      data.$popup.css('left', data.popupLeft - 100);
+      */
+    }
   })
   // optional: use popup visible event to do something to the overlay,
   // popup container or buttons

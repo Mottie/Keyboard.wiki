@@ -539,6 +539,7 @@ Note that if the variable has a `$` in the name, then it is a jQuery object.
   * `end` - caret end position.
   * `$key` - jQuery object of the last key pressed (empty array if physical keyboard was used).
   * `key` - text of last key pressed (may not reflect accurately if mousewheel was used).
+  * `keyPress` - `event.which` value of the last physical key typed; set as an empty string for virtual keys.
   * `preVal` - previous preview input value.
   * `val` - last (current) preview input value.
   * `layout` - last layout used by the keyboard (see [#333](https://github.com/Mottie/Keyboard/issues/333)).

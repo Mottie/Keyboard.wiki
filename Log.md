@@ -1,3 +1,12 @@
+### Version 1.26.13 (1/13/2017)
+
+* Core:
+  * Add kb.last.keyPress value.
+  * Fix noFocus being ignored.
+  * resolve initial focus issue. Fixes [issue #482](https://github.com/Mottie/Keyboard/issues/482).
+* AltKeysPopup:
+  * Allow reinitialize & add popupPosition callback. Fixes [issue #511](https://github.com/Mottie/Keyboard/issues/511).
+
 ### Version 1.26.12 (1/11/2017)
 
 * Core:

@@ -228,6 +228,10 @@ Options:
 
 * When a keyboard is initially open, the input will get focus when this option is set to `true`.
 * If set to `false`, focus will not be applied to the input. The user will need to manually click inside the input to begin manual typing; but clicking on the virtual keyboard will enter and give focus to the input.
+* If chaining multiple inputs:
+  * Set this option to `false`, then add a "keyboard-init-focus" class to the input which is to get the initial focus.
+  * See [phone number](https://jsfiddle.net/Mottie/bwpc31nj/) or [serial number](https://jsfiddle.net/Mottie/zLtr6L02/) demo.
+  * Use `$.keyboard.css.initialFocus = "keyboard-init-focus";` to alter the class name.
 
 <a name="keybinding"></a>
 ## **keyBinding** - [String]
