@@ -1,3 +1,10 @@
+### Version 1.26.14 (1/24/2017)
+
+* Core:
+  * Ensure autoaccept saves last value. Fixes [issue #515](https://github.com/Mottie/Keyboard/issues/515).
+* Autocomplete:
+  * Save selected value to `last` variable.
+
 ### Version 1.26.13 (1/13/2017)
 
 * Core:
