@@ -1,3 +1,9 @@
+### Version 1.26.15 (1/26/2017)
+
+* Autocomplete:
+  * Save the correct selected value. Fixes [issue #516](https://github.com/Mottie/Keyboard/issues/516).
+  * Prevent stackoverflow of triggered events.
+
 ### Version 1.26.14 (1/24/2017)
 
 * Core:
