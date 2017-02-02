@@ -1,3 +1,8 @@
+### Version 1.26.16 (2/2/2017)
+
+* Autocomplete:
+  * Pass value to main element in `usePreview`. Fixes [issue #517](https://github.com/Mottie/Keyboard/issues/517).
+
 ### Version 1.26.15 (1/26/2017)
 
 * Autocomplete:
