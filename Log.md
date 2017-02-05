@@ -1,3 +1,10 @@
+### Version 1.26.17 (2/4/2017)
+
+* Core:
+  * Fix empty `openOn`. See [issue #519](https://github.com/Mottie/Keyboard/issues/519).
+* Autocomplete:
+  * Get value from preview or original input. Fixes [issue #520](https://github.com/Mottie/Keyboard/issues/520).
+
 ### Version 1.26.16 (2/2/2017)
 
 * Autocomplete:
