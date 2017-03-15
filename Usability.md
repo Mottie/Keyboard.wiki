@@ -9,7 +9,7 @@ Options:
 <a href="#autoacceptonvalid">autoAcceptOnValid</a> |
 <a href="#cancelclose">cancelClose</a> |
 <a href="#carettoend">caretToEnd</a> |
-<a href="#closeByClickEvent">closeByClickEvent</a> |
+<a href="#closebyclickevent">closeByClickEvent</a> |
 <a href="#combos">combos</a> |
 <a href="#entermod">enterMod</a> |
 <a href="#enternavigation">enterNavigation</a> |
@@ -423,6 +423,3 @@ Options:
 * When `false` clicking or pressing outside the keyboard will cause it to close.
 * This option is useful if the user needs to scroll the page using a mouse or touch event, or if multiple keyboards are in use.
 * Note: that the `autoAccept` option *must be* set to `true` or the keyboard will close and changes will be lost.
-
-***
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

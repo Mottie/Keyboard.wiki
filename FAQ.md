@@ -25,6 +25,3 @@
 ## **<a name="contributing">Q: How can I contribute a keyboard layout?</a>**
 
 ### A: I'm glad you asked! Details can be found on the [[Contributing]] page.
-
-***
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

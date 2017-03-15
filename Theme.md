@@ -237,6 +237,3 @@ The "altKeysPopup" extension will create an overlay and popup container within t
   </div>
 </div>
 ```
-
-***
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

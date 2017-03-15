@@ -396,6 +396,3 @@ If you don't want to use jQuery UI's position utility, this css will place the k
 # **<a name="contribute">Contribute a layout</a>**
 
 If you would like to contribute a layout to this project, please check out the [[Contributing]] page for more details.
-
-***
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

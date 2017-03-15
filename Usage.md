@@ -124,6 +124,3 @@ $('button.toggle').click(function(){
   keyboard.toggle();
 });
 ```
-
-***
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

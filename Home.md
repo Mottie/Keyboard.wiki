@@ -54,12 +54,12 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 ## Playgrounds
 
 * [Basic Keyboard Playground](https://jsfiddle.net/Mottie/egb3a1sk/)
-* [Alt-keys](https://jsfiddle.net/Mottie/k7741r7n/).
+* [Alt-keys Popup](https://jsfiddle.net/Mottie/k7741r7n/).
 * [Autocomplete](https://jsfiddle.net/Mottie/n6xeoLyp/) ([custom autocomplete widget](https://jsfiddle.net/Mottie/pf79f43c/)).
 * [Caret](https://jsfiddle.net/Mottie/24n8wsak/) (includes extra css for password preview).
 * [Extender](https://jsfiddle.net/Mottie/eu7u0bad/) & [Extender with multiple layouts](https://jsfiddle.net/Mottie/gn3qcxLn/); see [#505](https://github.com/Mottie/Keyboard/issues/505) &amp; [#510](https://github.com/Mottie/Keyboard/issues/510).
-* [Keyset](https://jsfiddle.net/Mottie/c2nmeop2/).
-* [Navigate](https://jsfiddle.net/Mottie/c6ftvy7r/).
+* [Navigation](https://jsfiddle.net/Mottie/c6ftvy7r/).
+* [Preview Keysets](https://jsfiddle.net/Mottie/c2nmeop2/).
 * [Scramble](https://jsfiddle.net/Mottie/65apbufj/).
 * [Typing](https://jsfiddle.net/Mottie/4180axxn/).
 * Sorry, no Mobile extension demo because it doesn't like jsFiddle.
@@ -75,6 +75,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 ### Layout
 * [Keyboard at bottom of page](https://jsfiddle.net/Mottie/qnoga7vj/) (jQuery UI position utility not loaded).
 * [Donation Form Demo](https://jsfiddle.net/Mottie/k22Lybw3/) - This demo adds a "next" and "prev" button to allow switching between inputs in a form.
+* [Change "Next" button text to "Submit" on last input](http://jsfiddle.net/Mottie/egb3a1sk/2371/) - see [issue #524](https://github.com/Mottie/Keyboard/issues/524).
 * [Different sized key](https://jsfiddle.net/Mottie/uw7hmL6q/) - position the key absolutely/relatively inside the keyset, it is possible to add different shaped keys as well, but you'll have to use a background image, and add a hover state.
 * [Enter serial number in sequence](https://jsfiddle.net/Mottie/zLtr6L02/) - see [issue #172](https://github.com/Mottie/Keyboard/issues/172).
 * [Enter phone number in sequence](https://jsfiddle.net/Mottie/bwpc31nj/) (set up for U.S. phone numbers).
@@ -111,6 +112,8 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Use inside Bootstrap modal](https://jsfiddle.net/Mottie/jLu8ysh0/). See [issue #462](https://github.com/Mottie/Keyboard/issues/462).
 * [Enable keyboard after it becomes visible](https://jsfiddle.net/Mottie/sL8cgrx6/). See [issue #426](https://github.com/Mottie/Keyboard/issues/426).
 * [Double click meta keys to activate](http://jsfiddle.net/Mottie/egb3a1sk/1687/). See [issue #474](https://github.com/Mottie/Keyboard/issues/474).
+* [Use with Handsontable](https://jsfiddle.net/Mottie/stqxoox2/). See [issue #523](https://github.com/Mottie/Keyboard/issues/523).
+* [Open calculator in a popup window](https://jsfiddle.net/Mottie/ct2qkzj0/).
 
 ### Use with editors
 * [Use with Codemirror](https://jsfiddle.net/Mottie/bzvta4yv/) - Not fully implemented! See [issue #306](https://github.com/Mottie/Keyboard/issues/306#issuecomment-133707121); thanks [jsbain](https://github.com/jsbain)!
@@ -135,5 +138,3 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * Caret code by C. F., Wong (Cloudgen): [MIT License](http://www.opensource.org/licenses/mit-license.php).
 * Layout files: Most are under [WTFPL](http://sam.zoy.org/wtfpl/), unless the file itself specifies otherwise.
 
-***
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

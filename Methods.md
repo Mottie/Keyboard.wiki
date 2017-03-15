@@ -759,6 +759,3 @@ More details can be found on the [Usage](Usage#switchkeyset) page about the `met
     keyboard = $('#keyboard').keyboard().getkeyboard();
     keyboard.destroy();
     ```
-
-***
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]

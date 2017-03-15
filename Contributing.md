@@ -223,6 +223,3 @@ Please note that the keyboard plugin itself has an MIT license set on it.
 <!-- keyboard layouts -->
 <script src="layouts/albanian.js"></script>
 ```
-
-***
-Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Usage]] | [[Options]] ( [[Layout]], [[Language]], [[Usability]], [[Actions]] ) | [[Methods]] | [[Theme]] | [[Log]]
