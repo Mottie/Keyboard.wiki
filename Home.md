@@ -114,6 +114,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Double click meta keys to activate](http://jsfiddle.net/Mottie/egb3a1sk/1687/). See [issue #474](https://github.com/Mottie/Keyboard/issues/474).
 * [Use with Handsontable](https://jsfiddle.net/Mottie/stqxoox2/). See [issue #523](https://github.com/Mottie/Keyboard/issues/523).
 * [Open calculator in a popup window](https://jsfiddle.net/Mottie/ct2qkzj0/).
+* [Dynamically resize keys based on the viewport](https://jsfiddle.net/Mottie/dge9hbpg/). See [issue #538](https://github.com/Mottie/Keyboard/issues/538).
 
 ### Use with editors
 * [Use with Codemirror](https://jsfiddle.net/Mottie/bzvta4yv/) - Not fully implemented! See [issue #306](https://github.com/Mottie/Keyboard/issues/306#issuecomment-133707121); thanks [jsbain](https://github.com/jsbain)!

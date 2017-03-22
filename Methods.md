@@ -739,6 +739,13 @@ kb.caret(2, 5);
     keyboard.showKeySet('meta2+shift');
     ```
 
+    Example: return to **normal** (default) key set
+
+    ```js
+    keyboard.showKeySet('normal');
+    ```
+
+
 More details can be found on the [Usage](Usage#switchkeyset) page about the `meta` key naming changes in v1.26.8.
 
 ## toggle
