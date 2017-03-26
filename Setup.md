@@ -344,7 +344,7 @@ $('#keyboard').keyboard({
   openOn : 'focus',
 
   // When the character is added to the input
-  keyBinding : 'mousedown',
+  keyBinding : 'mousedown touchstart',
 
   // enable/disable mousewheel functionality
   // enabling still depends on the mousewheel plugin
