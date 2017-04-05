@@ -142,12 +142,12 @@ Type: Object ([jQuery position utility settings](http://api.jqueryui.com/positio
 
 Custom autocomplete widget data key. Any custom autocomplete widget has unique data. To find the name, enter `$('#keyboard').data()` in the console and look for a matching widget data name. Add that name to this setting. In the setup example above, the data is set to "catcomplete", matching the name of the customized autocomplete widget.
 
-Default: `""`
+Default: `""`<br>
 Type: String
 
 ### event
 
 Custom autocomplete widget event prefix. Any custom autocomplete widget adds unique event names. The event name should always match the widget data key, and falls back to use the data key name when this option is undefined. This option was added just-in-case a different event prefix is needed.
 
-Default: `"autocomplete"`
+Default: `"autocomplete"`<br>
 Type: String
