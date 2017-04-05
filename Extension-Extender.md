@@ -107,7 +107,7 @@ button.ui-keyboard-extender span {
 
 ### layout
 
-Default: `"numpad"`
+Default: `"numpad"`<br>
 Type: String
 
 Name of the layout to be used by the extender. The extender container is placed inside of the `keyboard.$keyboard` container.
@@ -116,7 +116,7 @@ Any already defined layouts can be used, but **only the normal (default) keyset 
 
 ### showing
 
-Default: `false`
+Default: `false`<br>
 Type: Boolean
 
 This options sets the current (or initial) view of the extender layout.
@@ -127,7 +127,7 @@ You can programmically toggle the extender layout using the `extender_toggle()` 
 
 ### reposition
 
-Default: `true`
+Default: `true`<br>
 Type: Boolean
 
 When set to `true`, the keyboard will automatically reposition the keyboard; but only:

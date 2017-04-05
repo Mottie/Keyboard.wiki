@@ -62,49 +62,49 @@ $('#keyboard')
 
 ### container
 
-Default: `{ theme:'b', cssClass:'ui-body' }`
+Default: `{ theme:'b', cssClass:'ui-body' }`<br>
 Type: Object
 
 Set the keyboard wrapper theme and class.
 
 ### input
 
-Default: `{ theme:'b', cssClass:'' }`
+Default: `{ theme:'b', cssClass:'' }`<br>
 Type: Object
 
 Set the keyboard duplicate input style.
 
 ### buttonMarkup
 
-Default: `{ theme:'b', cssClass:'ui-btn', shadow:'true', corners:'true' }`
+Default: `{ theme:'b', cssClass:'ui-btn', shadow:'true', corners:'true' }`<br>
 Type; Object
 
 Set the theme for all regular buttons.
 
 ### buttonHover
 
-Default: `{ theme:'b', cssClass:'ui-btn-hover' }`
+Default: `{ theme:'b', cssClass:'ui-btn-hover' }`<br>
 Type: Object
 
 Set the theme for all buttons when they are being hovered.
 
 ### buttonAction
 
-Default: `{ theme:'b', cssClass:'ui-btn-active' }`
+Default: `{ theme:'b', cssClass:'ui-btn-active' }`<br>
 Type: Object
 
 Set the theme added to the action buttons (e.g. tab, shift, accept, cancel); parameters here will override the settings in the `buttonMarkup` option.
 
 ### buttonActive
 
-Default: `{ theme:'b', cssClass:'ui-btn-active' }`
+Default: `{ theme:'b', cssClass:'ui-btn-active' }`<br>
 Type: Object
 
 Set the theme added to a button when it is active (e.g. when shift is down); All extra parameters will be ignored
 
 ### allthemes
 
-Default: `'a b c'`
+Default: `'a b c'`<br>
 Type: String
 
 Modify this option if there are more than 3 mobile themes being used.

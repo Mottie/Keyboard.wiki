@@ -64,7 +64,7 @@ $('#keyboard')
 
 ### sets
 
-Default: `[ 'normal', 'shift', 'alt', 'alt-shift' ]`
+Default: `[ 'normal', 'shift', 'alt', 'alt-shift' ]`<br>
 Type: Array
 
 Set the keyset names, including meta keysets, which the extension will process. The extension adds data-attributes for each of the named keysets which are then applied using css as shown in the css example above.

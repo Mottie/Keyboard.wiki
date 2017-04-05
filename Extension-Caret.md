@@ -88,21 +88,21 @@ $('#qwerty')
 
 ### caretClass
 
-Default: `""`
+Default: `""`<br>
 Type: String
 
 Extra class name added to the caret element. A class name of "ui-keyboard-caret" class is always added.
 
 ### charAttr
 
-Default: `"data-character"`
+Default: `"data-character"`<br>
 Type: String
 
 The named data-attribute which will contain the character or characters next to the caret. The contents of this data-attribute are modified by the `charIndex` value.
 
 ### charIndex
 
-Default: `1`
+Default: `1`<br>
 Type: Number
 
 Set the number of characters next to the caret. The set number of characters will be added to the `charAttr` data-attribute.
@@ -118,21 +118,21 @@ Set the number of characters next to the caret. The set number of characters wil
 
 ### offsetX
 
-Default: `0`
+Default: `0`<br>
 Type: Number
 
 Adjust the caret position horizontal offset in pixels. Use positive or negative numbers.
 
 ### offsetY
 
-Default: `0`
+Default: `0`<br>
 Type: Number
 
 Adjust the caret position vertical offset in pixels. Use positive or negative numbers.
 
 ### adjustHt
 
-Default: `0`
+Default: `0`<br>
 Type: Number
 
 Adjust the caret height in pixels. Use positive or negative numbers.

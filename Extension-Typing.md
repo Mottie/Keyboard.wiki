@@ -49,7 +49,7 @@ $('#keyboard')
 
 ### showTyping
 
-Default: `true`
+Default: `true`<br>
 Type: Boolean
 
 When `false`, only the typing within the input is simulated.
@@ -59,7 +59,7 @@ When `true`:
 
 ### lockTypeIn
 
-Default: `false`
+Default: `false`<br>
 Type: Boolean
 
 When `false`, user interaction with the physical keyboard is allowed; simulated typing will continue until complete or the keyboard is closed.
@@ -69,14 +69,14 @@ When `true`:
 
 ### delay
 
-Default: `250`
+Default: `250`<br>
 Type: Number
 
-Set a delay between each simulated typing event using the `typeIn` function. As of core v1.26.17, this setting can be set to zero, but please be aware that the simulated hover highlighting of the key is effected by this value and 
+Set a delay between each simulated typing event using the `typeIn` function. As of core v1.26.17, this setting can be set to zero, but please be aware that the simulated hover highlighting of the key is effected by this value and
 
 ### hoverDelay
 
-Default: `250`
+Default: `250`<br>
 Type: Number
 
 Sets the length of time the key highlight is applied. When the `delay` value is less than this `hoverDelay`, setting, the lower of the two values becomes the hover delay. This prevents the highlight from still being visible after a value has been inserted.

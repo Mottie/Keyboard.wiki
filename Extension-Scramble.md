@@ -56,21 +56,21 @@ $('#keyboard')
 
 ### targetKeys
 
-Default: `/[a-z\d]/i`
+Default: `/[a-z\d]/i`<br>
 Type: Regular Expression (RegExp)
 
 Regular expression used to target specific keys to scramble. Keys with only a single character will be tested with this regular expression.
 
 ### byRow
 
-Default: `true`
+Default: `true`<br>
 Type: Boolean
 
 Scramble keys by row, otherwise scramble all keys randomly.
 
 ### byKeySet
 
-Default: `false`
+Default: `false`<br>
 Type: Boolean
 
 When `false`, keys in each keyset are scrambled separately.
@@ -79,7 +79,7 @@ If `true`, the keys in one keyset are scambled; then the same randomization is c
 
 ### randomizeOnce
 
-Default: `true`
+Default: `true`<br>
 Type: Boolean
 
 When `false`, the keys are scrambled each time the keyboard becomes visible.
@@ -88,7 +88,7 @@ If `true`, randomization only occurs the first time the keyboard becomes visible
 
 ### randomizeInput
 
-Default: `false`
+Default: `false`<br>
 Type: Boolean
 
 When `false`, randomization of keys occurs as set by the `randomizeOnce` setting.
@@ -97,7 +97,7 @@ If `true`, randomization occurs after each user input; As expected, only the use
 
 ### init
 
-Default: `null`
+Default: `null`<br>
 Type: Null or Function
 
 This callback function is executed after the keyboard scramble extension has completed initialization. The only parameter provided is the keyboard object which can be obtained by using the `getkeyboard()` function (e.g. `var keyboard = $('input').getkeyboard();`)

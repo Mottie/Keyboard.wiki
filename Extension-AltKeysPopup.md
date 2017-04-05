@@ -120,28 +120,28 @@ $('#keyboard')
 
 ### holdTime
 
-Default: `500`
+Default: `500`<br>
 Type: Number
 
 Sets the time in milliseconds the user must hold down the target button before the popup appears
 
 ### popupVisible
 
-Default: `"popup-visible"`
+Default: `"popup-visible"`<br>
 Type: String
 
 Event triggered on the input when a popup becomes visible
 
 ### popupHidden
 
-Default: `"popup-hidden"`
+Default: `"popup-hidden"`<br>
 Type: String
 
 Event triggered on the input when a popup is hidden
 
 ### popupPosition
 
-Default: `null`
+Default: `null`<br>
 Type: Function or null
 
 Optional reposition popup callback function; this is called after the popup has been positioned by the jQuery UI position utility (if included)

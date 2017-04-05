@@ -68,14 +68,14 @@ $('#keyboard')
 
 ### Position
 
-Default: `[0,0]`
+Default: `[0,0]`<br>
 Type: Number
 
 Set start position `[row-number, key-index]` when navigation first becomes active.
 
 ### toggleMode
 
-Default: `false`
+Default: `false`<br>
 Type: Boolean
 
 When set to `true`, navigation of the virtual keyboard using navigation keys (arrow, page up/down, home & end) is active.
@@ -84,7 +84,7 @@ When `false`, navigation is disabled. The navigation keys only work inside the i
 
 ### focusClass
 
-Default: `"hasFocus"`
+Default: `"hasFocus"`<br>
 Type: String
 
 CSS class added to the keyboard container when the toggle mode is active. In the css provided, the container border is changed to a light blue when active.
