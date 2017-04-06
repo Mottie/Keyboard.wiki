@@ -1,3 +1,12 @@
+### Version 1.26.19 (4/3/2017)
+
+* Core:
+  * Prevent max call stack error. Fixes [issue #542](https://github.com/Mottie/Keyboard/issues/542).
+* Docs:
+  * Update jQuery to v3.2.0.
+* Autocomplete:
+  * Physical keyboard typing works again. Previously, only a mouse move would cause an update.
+
 ### Version 1.26.18 (3/15/2017)
 
 * Core:
