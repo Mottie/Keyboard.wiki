@@ -81,6 +81,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Enter phone number in sequence](https://jsfiddle.net/Mottie/bwpc31nj/) (set up for U.S. phone numbers).
 * [Make keyboard draggable](https://jsfiddle.net/Mottie/ec41uhgc/) - add a bar across the top of the keyboard and use that as a handle to make the keyboard draggable.
 * [Swap layout based on external link](https://jsfiddle.net/Mottie/j7r3L7e9/) - see [issue #333](https://github.com/Mottie/Keyboard/issues/333).
+* [Swap layout based on custom action keys](http://jsfiddle.net/Mottie/856ar8u3/) - see issues [#532](https://github.com/Mottie/Keyboard/issues/532) &amp [#547](https://github.com/Mottie/Keyboard/issues/547).
 * [Multiple keyboards with different styles](https://jsfiddle.net/Mottie/kjrbvawu/) - see [issue #378](https://github.com/Mottie/Keyboard/issues/378).
 
 ### Custom keys

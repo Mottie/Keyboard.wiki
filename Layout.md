@@ -353,6 +353,7 @@ If you don't want to use jQuery UI's position utility, this css will place the k
 ## <a name="reposition">**reposition**</a> - [Boolean]
 
 * Allow jQuery UI position utility to reposition the keyboard on window resize.
+* In v1.26.20, when `true` this option will allow the repositioning of the keyboard on keyset change (see [issue #547](https://github.com/Mottie/Keyboard/issues/547)).
 * This only applies if the `postion` option is not `false` and the jQuery UI position utility is included on the page.
 * Default setting is `true`.
 

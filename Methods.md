@@ -4,7 +4,7 @@ Callbacks: [accepted](#accepted) | [beforeClose](#beforeclose) | [beforeInsert](
 
 Method Variables: [Objects](#objects) | [Values](#values) | [States](#states)
 
-Method Functions: [reveal](#reveal) | [redraw](#redraw) | [accept](#accept) | [close](#close) | [insertText](#inserttext) | [caret](#caret) | [checkCombos](#checkcombos) | [checkMaxLength](#checkmaxlength) | [getKeySet](#getkeyset) | [showKeySet](#showkeysetmeta) | [toggle](#toggle) | [destroy](#destroy)
+Method Functions: [reveal](#reveal) | [redraw](#redraw) | [accept](#accept) | [close](#close) | [insertText](#inserttext) | [caret](#caret) | [checkCombos](#checkcombos) | [checkMaxLength](#checkmaxlength) | [getKeySet](#getkeyset) | [showKeySet](#showkeysetmeta) | [reposition](#reposition) | [toggle](#toggle) | [destroy](#destroy)
 
 # Events
 
@@ -745,8 +745,17 @@ kb.caret(2, 5);
     keyboard.showKeySet('normal');
     ```
 
-
 More details can be found on the [Usage](Usage#switchkeyset) page about the `meta` key naming changes in v1.26.8.
+
+## reposition
+
+* This method was added in v1.26.20.
+* Use `keyboard.reposition()`
+* This function will reposition the keyboard, but only when all of the following conditions are met:
+  * The jQuery UI position utility is loaded.
+  * The [[`position`|Layout#position]] option is not set to `false`.
+  * The keyboard is visible.
+* This function is **chainable**.
 
 ## toggle
 
