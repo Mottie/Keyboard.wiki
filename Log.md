@@ -1,3 +1,7 @@
+### Version 1.26.21 (4/25/2017)
+
+* AltKeysPopup: properly close popup when keyboard hides. Fixes [issue #553](https://github.com/Mottie/Keyboard/issues/553).
+
 ### Version 1.26.20 (4/24/2017)
 
 * Core:
