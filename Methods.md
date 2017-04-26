@@ -291,6 +291,7 @@ The extra values should be considered as read only as changing them will not eff
   * Using <kbd>Esc</kbd>
   * Clicking outside the keyboard
   * Clicking the cancel button.
+  * Closing the keyboard programmatically through [close()](#close) method.
 
 ```js
 $('#keyboard').keyboard({
