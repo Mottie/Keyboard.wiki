@@ -1,3 +1,8 @@
+### Version 1.26.22 (4/28/2017)
+
+* AltKeysPopup: remove old highlight on hover. Fixes [issue #556](https://github.com/Mottie/Keyboard/issues/556).
+* Navigation: properly highlight key on reveal. Fixes [issue #557](https://github.com/Mottie/Keyboard/issues/557).
+
 ### Version 1.26.21 (4/25/2017)
 
 * AltKeysPopup: properly close popup when keyboard hides. Fixes [issue #553](https://github.com/Mottie/Keyboard/issues/553).
