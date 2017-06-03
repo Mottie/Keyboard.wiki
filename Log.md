@@ -1,3 +1,18 @@
+### Version 1.26.23 (6/2/2017)
+
+* Core:
+  * Remove keybindings from preview. Fixes [issue #565](https://github.com/Mottie/Keyboard/issues/565).
+  * Resolve [issue #549](https://github.com/Mottie/Keyboard/issues/549) - Raising keypress by functional keys is Firefox. See [pull #550](https://github.com/Mottie/Keyboard/pull/550); thanks [@Vick-edit](https://github.com/Vick-edit)!
+* Docs:
+  * Update jQuery.
+* Language:
+  * Add Ethiopic layout and Amharic language. See [pull #562](https://github.com/Mottie/Keyboard/pull/562); thanks [@PietroLiuzzo](https://github.com/PietroLiuzzo)!
+  * Update Ethiopic dist files.
+* Meta:
+  * Add AUTHORS file.
+  * Update dependencies & fix uglify options.
+  * package.json: provide the unminified code as main. See [pull #564](https://github.com/Mottie/Keyboard/pull/564); thanks [@simon04](https://github.com/simon04)!
+
 ### Version 1.26.22 (4/28/2017)
 
 * AltKeysPopup: remove old highlight on hover. Fixes [issue #556](https://github.com/Mottie/Keyboard/issues/556).
