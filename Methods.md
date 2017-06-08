@@ -80,7 +80,7 @@ $.extend($.keyboard.events, {
 ```
 
 * All of the above events are triggered on the input/textarea element.
-* There is one exception, the `kbRepeater` evnet which is triggered on the key being held down. This allows it to repeat the key within the input/textarea.
+* There is one exception, the `kbRepeater` event which is triggered on the key being held down. This allows it to repeat the key within the input/textarea.
 
 # Callbacks
 
