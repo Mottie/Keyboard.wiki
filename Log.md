@@ -1,3 +1,7 @@
+### Version 1.26.24 (7/5/2017)
+
+* Revert virtual enter navigation commit. Fixes [issue #572](https://github.com/Mottie/Keyboard/issues/572).
+
 ### Version 1.26.23 (6/2/2017)
 
 * Core:
