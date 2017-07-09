@@ -1,3 +1,7 @@
+### Version 1.26.25 (7/9/2017)
+
+* Clear timer3 timeout on keyboard destroy. See [pull #573](https://github.com/Mottie/Keyboard/pull/573); thanks [@martin-vavra](https://github.com/martin-vavra)!
+
 ### Version 1.26.24 (7/5/2017)
 
 * Revert virtual enter navigation commit. Fixes [issue #572](https://github.com/Mottie/Keyboard/issues/572).
