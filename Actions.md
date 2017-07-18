@@ -1,5 +1,5 @@
 Sections:
-<a href="#addaction">Add Acion Keys</a> |
+<a href="#addaction">Add Action Keys</a> |
 <a href="#modifyaction">Modify Action Keys</a> |
 <a href="#defaultaction">Default Actions</a>
 
