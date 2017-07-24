@@ -39,6 +39,7 @@
 * `maxLength` - [Boolean/Number] Set a maximum length to the content.
 * `noFocus` [Boolean] Avoid focusing the input the keyboard is attached to.
 * `openOn` - [String] Event used to open the keyboard.
+* `preventDoubleEventTime` [Number] Time in milliseconds to ignore incoming events after a previously fired event.
 * `preventPaste` - [Boolean] Prevents pasting content into the input/textarea by either (ctrl-v) or the right-click menu.
 * `repeatDelay` - [Number] Time in milliseconds to pause before starting key repeat (mouse/touch only).
 * `repeatRate` - [Number] Rate of characters per second to add mouse/touch keys to the input area.

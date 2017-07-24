@@ -21,6 +21,7 @@ Options:
 <a href="#maxlength">maxLength</a> |
 <a href="#nofocus">noFocus</a> |
 <a href="#openon">openOn</a> |
+<a href="#preventdoubleeventtime">preventDoubleEventTime</a> |
 <a href="#preventpaste">preventPaste</a> |
 <a href="#repeatdelay">repeatDelay</a> |
 <a href="#repeatrate">repeatRate</a> |
@@ -298,6 +299,13 @@ Options:
 * This string contains the event(s) that open the keyboard.
 * To disable this, set this value to an empty string "".
 * Default is `focus`.
+
+<a name="preventdoubleeventtime"></a>
+## **preventDoubleEventTime** [Number]
+
+* Time in milliseconds (ms) to ignore an event after a previously fired event in case a "similar" event is fired more than once, e.g. a touchstart and mousedown firing on the same key.
+* Set this value to a low number (maybe less than 300 ms) to prevent skipping events from fast typers.
+* Default is `100` (ms).
 
 <a name="preventpaste"></a>
 ## **preventPaste** - [Boolean]
