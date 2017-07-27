@@ -52,6 +52,8 @@ $('#keyboard')
   .addNavigation({
     // set start position [row-number, key-index]
     position   : [0,0],
+    // selected key wraps from the end of the row to the beginning, and vice versa
+    rowLooping : false,
     // true = navigate the virtual keyboard, false = navigate in input/textarea
     toggleMode : false,
     // css class added to the keyboard when toggle mode is on
@@ -72,6 +74,17 @@ Default: `[0,0]`<br>
 Type: Number
 
 Set start position `[row-number, key-index]` when navigation first becomes active.
+
+### rowLooping
+
+Default: `false`<br>
+Type: Boolean
+
+When `true`, pressing right when the furthest right key is selected will change
+the selected key to the first key in the row and when on the furthest left key
+is selected in a row, pressing left will wrap to the last key in the row.
+
+When `false`, no looping occurs.
 
 ### toggleMode
 
