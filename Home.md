@@ -116,6 +116,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Use with Handsontable](https://jsfiddle.net/Mottie/stqxoox2/). See [issue #523](https://github.com/Mottie/Keyboard/issues/523).
 * [Open calculator in a popup window](https://jsfiddle.net/Mottie/ct2qkzj0/).
 * [Dynamically resize keys based on the viewport](https://jsfiddle.net/Mottie/dge9hbpg/). See [issue #538](https://github.com/Mottie/Keyboard/issues/538).
+* [Type on hover](http://jsfiddle.net/Mottie/n4fg7km8/). See [issue #589](https://github.com/Mottie/Keyboard/issues/589).
 
 ### Use with editors
 * [Use with Codemirror](http://jsfiddle.net/Mottie/vyuuas1o/) - May not be fully implemented! See issues [#306](https://github.com/Mottie/Keyboard/issues/306#issuecomment-133707121) and [#551](https://github.com/Mottie/Keyboard/issues/551); thanks [jsbain](https://github.com/jsbain) and [@Tophgirl](https://github.com/Tophgirl)!
