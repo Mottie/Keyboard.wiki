@@ -47,7 +47,7 @@ Options:
 <a name="acceptvalid"></a>
 ## **acceptValid** - [Boolean]
 
-* Continually check input against the validate function.
+* Continually check input against the [[validate function|Methods#validate]].
 * When `true`, the current input will be checked using the validate function after each input
   * If the input is valid, the accept button will be clickable.
   * If the input is not valid, the accept button is disabled.

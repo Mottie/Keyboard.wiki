@@ -1,3 +1,19 @@
+### Version 1.27.0-beta (9/6/2017)
+
+* Core:
+  * Restore minimum jQuery to v1.4.3. Fixes [issue #586](https://github.com/Mottie/Keyboard/issues/586).
+  * Prevent max call stack size error. Fixes [issue #542](https://github.com/Mottie/Keyboard/issues/542).
+  * Always return keyboard object.
+  * Add *contenteditable* support
+    * Fixes issues [#208](https://github.com/Mottie/Keyboard/issues/208) &amp; [#540](https://github.com/Mottie/Keyboard/issues/540).
+    * The `usePreview` option has been disabled (for now).
+    * Use the same [public API](https://github.com/Mottie/Keyboard/wiki/Methods) to manipulate contenteditable, textarea and input elements.
+    * Note: Not all extensions or options have been tested on contenteditable elements. Please report any issues.
+* Navigation:
+  * Fix `getMaxIndex` function &amp; define `kbcss` only once. See [PR #588](https://github.com/Mottie/Keyboard/pull/588); thanks [@tlu200](https://github.com/tlu200)!
+* Misc:
+  * Update Typescript section; See [PR #592](https://github.com/Mottie/Keyboard/pull/592); thanks [@bsurai](https://github.com/bsurai)!
+
 ### Version 1.26.26 (7/27/2017)
 
 * Navigation:

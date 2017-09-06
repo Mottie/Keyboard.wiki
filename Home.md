@@ -4,6 +4,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 
 * An on-screen virtual keyboard embedded within the browser window which will popup when a specified entry field is focused.
 * The user can then type and preview their input before Accepting or Canceling.
+* Attach a keyboard to inputs, textareas or **contenteditable** elements (added in v1.27.0).
 * Add custom keyboard layouts easily.
 * Add up to four standard key sets to each layout that use the shift and alt keys (default, shift, alt and alt-shift).
 * Add any number of optional modifier keys (meta keys) to add more key sets.
@@ -17,14 +18,14 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 
     * ' + vowel ( vowel with acute accent, e.g. ' + e = é )
     * \` + vowel ( vowel with grave accent, e.g., \` + e = è )
-    * " + vowel ( vowel with diaeresis, e.g., " + e = ë )
+    * " + vowel ( vowel with diaresis, e.g., " + e = ë )
     * ^ + vowel ( vowel with circumflex accent, e.g., ^ + e = ê )
     * ~ + certain letters ( letter with tilde, e.g. ~ + n = ñ, ~ + o = õ )
 
 * Enable, disable or add more diacritic functionality as desired.
 * Use callbacks and event triggers that occur when the keyboard is open or closed and when the content has been accepted or canceled.
 * ARIA support (may not be fully implemented).
-* As jQuery UI is a dependancy, this plugin's styling will automatically match the selected jQuery UI theme with the exception of the required CSS listed below.
+* As jQuery UI is an *optional* dependency, this plugin's styling will automatically match the selected jQuery UI theme with the exception of the required CSS listed below.
 * Built in watermarking. Emulates HTML5 placeholder if the browser doesn't support it.
 * Typing extension allows you to simulate typing into the keyboard for demo purposes or to assist user input.
 * Autocomplete extension will integrate this keyboard plugin with jQuery UI's autocomplete widget.

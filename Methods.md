@@ -417,7 +417,7 @@ This callback was added to change the enter navigation behaviour. For example, i
 This function is unlike the other callbacks in that it is only a callback - there is no triggered event, so you can not use `bind('validate')` because this function needs to return a flag of true or false to the plugin. This function is called at two points:
 
 * During user input
-  * But only if the `acceptValid` option is true.
+  * But only if the [[`acceptValid`|Usability#acceptvalid]] option is true.
   * It will validate the content while the user is typing.
   * If the function returns `true` because the content is valid, the accept button will have the class of "ui-keyboard-valid-input".
   * If the function returns `false` because the content is invalid the accept button will have the class of "ui-keyboard-invalid-input".

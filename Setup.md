@@ -119,6 +119,12 @@ When adding a chained set of inputs (e.g. telephone number), add a "keyboard-ini
 
 Then set the [`initialFocus` option](Usability#initialfocus) to `false`.
 
+Support for content editable elements was added in v1.27.0.
+
+```html
+<div id="my-editable-content" contenteditable></div>
+```
+
 <a name="script"></a>
 ## **Script**
 
@@ -152,6 +158,7 @@ $('#keyboard').keyboard({
   reposition : true,
 
   // preview added above keyboard if true, original input/textarea used if false
+  // always disabled for contenteditable elements
   usePreview : true,
 
   // if true, the keyboard will always be visible
