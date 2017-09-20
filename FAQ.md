@@ -2,6 +2,7 @@
 
 <a href="#changesize">Change Size</a> |
 <a href="#mobiledelay">Slow on Mobile</a> |
+<a href="#bsmodal">Use in Bootstrap Modal</a> |
 <a href="#contributing">Contributing</a>
 
 ## **<a name="changesize">Q: Is there an easy way to change the size of the keyboard?</a>**
@@ -21,6 +22,29 @@
 
 * The <a href="Usability#keybinding">keyBinding</a> option is set to `'mousedown touchstart'` by default. It seems that including the 'mousedown' event causes some lagging issues.
 * Optimally, I would actually recommend using [jQuery's Pointer Events Polyfill](https://github.com/jquery/PEP) (PEP), then all that needs to be added to the keyBinding option is `'pointerdown'`. And it is then usable by both desktop &amp; mobile browsers.
+
+## **<a name="bsmodal">Q: How do I use the keyboard in a Bootstrap Modal?</a>**
+
+### A: Append the keyboard to the modal window.
+
+* Bootstrap continuously shifts focus to elements inside the modal window. Meaning, if you add a keyboard to a Bootstrap modal element, you can't focus on the preview input (see [issue #599](https://github.com/Mottie/Keyboard/issues/599)).
+* To fix this problem, append the keyboard to the modal inside of the `beforeVisible` callback ([demo](https://jsfiddle.net/Mottie/mo2zm1ed/)):
+
+    ```js
+    $(function() {
+
+      $('.keyboard').keyboard({
+        layout: "qwerty", // string or array
+        beforeVisible: function(e, keyboard, el) {
+          var inModal = $(el).parents('.modal').length > 0;
+          if (inModal) {
+            keyboard.$keyboard.appendTo($(el).parents('.modal-body'));
+          }
+        }
+      });
+
+    });
+    ```
 
 ## **<a name="contributing">Q: How can I contribute a keyboard layout?</a>**
 
