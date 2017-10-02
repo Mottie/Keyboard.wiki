@@ -1,3 +1,14 @@
+### Version 1.27.1-beta (10/2/2017)
+
+* Core:
+  * Fix contenteditable inside iframes.
+  * Clean up caret right action function.
+  * Preserve caret on sign change. See [issue #607](https://github.com/Mottie/Keyboard/issues/607).
+  * Prevent caret function call on non form elements. Fixes [issue #607](https://github.com/Mottie/Keyboard/issues/607).
+  * Prevent adding empty strings into acceptedKeys array. Fixes [issue #606](https://github.com/Mottie/Keyboard/issues/606).
+* Meta:
+  * Remove extra filetypes from bower main entry. Fixes [issue #600](https://github.com/Mottie/Keyboard/issues/600).
+
 ### Version 1.27.0-beta (9/6/2017)
 
 * Core:
