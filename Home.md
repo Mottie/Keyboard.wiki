@@ -94,6 +94,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Wrap selected text](https://jsfiddle.net/Mottie/3z5byru6/) - this demo shows you how to wrap selected input. As if wrapping text with a `<strong>` tag.
 * [Numpad with fractional value keys](https://jsfiddle.net/Mottie/z163aaub/) ([limited use version](https://jsfiddle.net/Mottie/smhgmsm8/)) - Include a toggle button to add or subtract fractional values from the current (see [issue #237](https://github.com/Mottie/Keyboard/issues/237)).
 * [Numpad limits to two decimal places](https://jsfiddle.net/Mottie/e1c8nqe2/) - Allow the user to enter any numbers, but limit to two decimal places - see [issue #243](https://github.com/Mottie/Keyboard/issues/243).
+* [Numpad limits integer and fractional parts](https://jsfiddle.net/Mottie/kgd3d9uc/) - Set max integer and max decimal parts separately - see [issue #608](https://github.com/Mottie/Keyboard/issues/608).
 * [Include units](https://jsfiddle.net/Mottie/66x8zogz/) - This demo automatically adds &amp; removes any units in the input (e.g. "100 km"). See [issue #270](https://github.com/Mottie/Keyboard/issues/270).
 * [Numpad with auto-inserted commas](http://jsfiddle.net/egb3a1sk/1616/) - see [issue #467](https://github.com/Mottie/Keyboard/issues/467).
 * [Remap keys using `beforeInsert`](https://jsfiddle.net/Mottie/xkk95vf6/) - see [issue #470](https://github.com/Mottie/Keyboard/issues/470).
