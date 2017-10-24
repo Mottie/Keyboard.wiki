@@ -303,7 +303,7 @@ $('#keyboard').keyboard({
 
 ## <a name="change">**change**</a> - [Function]
 
-* The change callback is called on every keyboard interaction no matter the setting of the `usePreview` option.
+* The change callback function is called on **every keyboard interaction** no matter the setting of the `usePreview` option.
 * This callback is not called if the accept or cancel button is used.
 * Check the `keyboard.last.virtual` value to determine if the change was triggered from the virtual (`true`) or physical (`false`) keyboard.
 * It is important to note these differences from the change events:
@@ -314,15 +314,29 @@ $('#keyboard').keyboard({
   * Try out [this demo](https://jsfiddle.net/Mottie/yogabvrm/) to better understand the differences.
 
 ```js
+// this demo: https://jsbin.com/bahejuy/edit?console,output
 $('#keyboard').keyboard({
   change: function(event, keyboard, el) {
-    console.log('changes canceled, value restored to ' + el.value);
+    console.log('> This change callback is called on every user interaction');
+    console.log('  A `keyboardChange` event was also triggered on the original input');
+    console.log('  The value is now ' + keyboard.$preview.val());
   },
   visible: function(event, keyboard, el) {
     // the "change" event is not fired on the preview input, use "input" instead
-    keyboard.$preview.on('input', function(){
-      console.log('user has used the physical keyboard to type in the preview');
+    keyboard.$preview.on('input', function() {
+      console.log('> User has used the physical keyboard to type in the preview');
+      console.log('  we don\'t know if the virtual keyboard was used');
     });
+    keyboard.$el.on('keyboardChange', function(event) {
+      var updatedKeyboard = $(this).getkeyboard(),
+        input = updatedKeyboard.last.virtual ? 'virtual' : 'physical';
+      console.log('> The ' + input + ' keyboard was used');
+    });
+  },
+  hidden: function(event, keyboard, el) {
+    console.log('> The keyboard is now hidden');
+    console.log('  A `change` event was fired on the original input');
+    console.log('  The value is now ' + el.value);
   }
 });
 ```
