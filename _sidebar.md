@@ -18,6 +18,7 @@
   * [[Scramble|Extension-Scramble]]
   * [[Typing|Extension-Typing]]
 * [[Methods]]
+* [[Contenteditable]]
 * [[Theme]]
 * [[Contributing]]
 * [[Log]]
