@@ -14,9 +14,9 @@ Pressing the <kbd>Enter</kbd> key will automatically add a line break wrapped in
 
 In the original method, the line break and a non-breaking space was inserted, then the caret was then moved to the right a single character. This added unnecessary spaces.
 
-When adding a div wrapped line break and moving the caret to the right, also has some problems with the caret position. When the user presses <kbd>Enter</kbd>, the same line break would continue to be nested in multiple divs. To solve this problem, the user would need to continue to press the left action key to move the caret to the before the added line break.
+When adding a div wrapped line break and moving the caret to the right, also has some problems with the caret position. When the user presses <kbd>Enter</kbd>, the same line break would continue to be nested in multiple divs. To solve this problem, the user would need to continue to press the left action key to move the caret to the before the added line break. **This was fixed in v1.27.3-beta** by ensuring the caret position was saved.
 
-Ultimately, it was decided to not move the caret after insertion of the line break; this causes the strange behavior of inserting line breaks after the caret. While this provides an unusual user experience, it does result in a predictable behavior. *Investigation for a "better" fix will continue*.
+Currently, a line break is inserted and the caret is moved after the insertion of the line break; but behaves oddly only after the second line break is added - it appears to move down instead of inserting a line break; what is actually happening is the break is nested in a second div. Now the problem is using the backspace to delete these newly added line breaks. What happens is any text node *after* the caret position (if you added a line break in the middle of a text node), will be shifted up through the wrapped line breaks. The line breaks will remain, but can be deleted by using the <kbd>Delete</kbd> key or using the right caret to move to the end and then using backspace. *Investigation for a "better" fix will continue*.
 
 ### Text Selection & Content length
 
