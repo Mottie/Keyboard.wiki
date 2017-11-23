@@ -1,3 +1,14 @@
+### Version 1.27.0 (11/22/2017)
+
+* Core: Replace references to jQuery with $. Fixes [issue #622](https://github.com/Mottie/Keyboard/issues/622)
+* Readme: Add license scan report and status. See [PR #625](https://github.com/Mottie/Keyboard/pull/625).
+
+### Version 1.27.3-beta (11/7/2017)
+
+* Core:
+  * Add missing wrapBR parameter.
+  * Save caret after inserting a line break. Backspacing on this line break causes other issues that will be addressed later.
+
 ### Version 1.27.2-beta (11/6/2017)
 
 * Core:
