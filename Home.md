@@ -118,8 +118,8 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Use with Handsontable](https://jsfiddle.net/Mottie/stqxoox2/). See [issue #523](https://github.com/Mottie/Keyboard/issues/523).
 * [Open calculator in a popup window](https://jsfiddle.net/Mottie/ct2qkzj0/).
 * [Dynamically resize keys based on the viewport](https://jsfiddle.net/Mottie/dge9hbpg/). See [issue #538](https://github.com/Mottie/Keyboard/issues/538).
-* [Type on hover](http://jsfiddle.net/Mottie/n4fg7km8/). See [issue #589](https://github.com/Mottie/Keyboard/issues/589).
 * [Close keyboard after a certain amount of time due to user inactivity](http://jsfiddle.net/Mottie/d3q97mss/). See [issue #612](https://github.com/Mottie/Keyboard/issues/612).
+* [Type on hover](http://jsfiddle.net/Mottie/n4fg7km8/). See [issue #589](https://github.com/Mottie/Keyboard/issues/589).
 * [Add text or trigger action on mouseover](http://jsfiddle.net/Mottie/0wft9tpv/). See [issue #626](https://github.com/Mottie/Keyboard/issues/626).
 
 ### Use with editors
