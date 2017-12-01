@@ -1,6 +1,12 @@
+### Version 1.27.1 (12/1/2017)
+
+* Core:
+  * Prevent bksp wrap to end. Fixes [issue #628](https://github.com/Mottie/Keyboard/issues/628).
+  * Allow using {space} in restrictInclude option. Fixes [issue #627](https://github.com/Mottie/Keyboard/issues/627).
+
 ### Version 1.27.0 (11/22/2017)
 
-* Core: Replace references to jQuery with $. Fixes [issue #622](https://github.com/Mottie/Keyboard/issues/622)
+* Core: Replace references to jQuery with $. Fixes [issue #622](https://github.com/Mottie/Keyboard/issues/622).
 * Readme: Add license scan report and status. See [PR #625](https://github.com/Mottie/Keyboard/pull/625).
 
 ### Version 1.27.3-beta (11/7/2017)
