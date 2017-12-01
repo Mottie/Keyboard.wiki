@@ -347,7 +347,7 @@ Options:
 * Additional list of characters or words that will be allowed when the `restrictInput` option is `true`.
 * For example, the main demo [`hex` input](http://mottie.github.io/Keyboard/#hex) keyset only shows 0-9 and "A" to "F". This option is used to include lower case "a" to "f".
 * Add as a string of space-separated values: e.g. `'a b foo \ud83d\ude38'`.
-* In version 1.27.1, you can include a space in this string, by using a `{space}` placeholder, e.g. 'a {space} b'.
+* In version 1.27.1, you can include a space in this string, by using a `{space}` placeholder, e.g. ``'a {space} b'``.
 * Default is `''` (empty string).
 
 <a name="restrictinput"></a>
