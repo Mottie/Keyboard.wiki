@@ -134,7 +134,8 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 
 ## **Known Problems**
 
-* Caps Lock: There is no reliable way to detect the state of the caps lock key. Although the plugin can detect the differences in the characters while actively typing, the shift key on the virtual keyboard may not reliably display this state.
+* All browsers: Only inputs of type "text", "search", "url", "telephone" and "password" <strong>support caret positioning</strong> ([ref](https://html.spec.whatwg.org/#do-not-apply)). Using this keyboard with any other input type will break  the caret left/right, backspace and delete keys (see [issue #241](https://github.com/Mottie/Keyboard/issues/241) for details).
+* Caps Lock: There is no reliable <em>cross-browser</em> way to detect the state of the caps lock key. Although the plugin can detect the differences in the characters while actively typing, the shift key on the virtual keyboard may not reliably display this state.
 * Autocomplete: When using the autocomplete extension and the suggestion window is open, pressing the up or down arrow keys too fast will reset the list.
 * IE: In a textarea with multiple (more than three) carriage returns, repositioning the caret near the end of the content will add the following clicked keys at the end.
 * Opera: When pressing the tab key while inside a textarea, all browsers but Opera add the tab to the virtual keyboard input.
@@ -144,4 +145,3 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * Keyboard code & extensions: [MIT License](http://www.opensource.org/licenses/mit-license.php).
 * Caret code by C. F., Wong (Cloudgen): [MIT License](http://www.opensource.org/licenses/mit-license.php).
 * Layout files: Most are under [WTFPL](http://sam.zoy.org/wtfpl/), unless the file itself specifies otherwise.
-
