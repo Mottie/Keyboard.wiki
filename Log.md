@@ -1,3 +1,14 @@
+### Version 1.27.3 (12/16/2017)
+
+* Core: Prevent JS error while checking `closeByClickEvent`. Fixes [issue #634](https://github.com/Mottie/Keyboard/issues/634).
+* Meta: Update dependencies.
+
+### Version 1.27.2 (12/6/2017)
+
+* Core:
+  * Prevent JS error on empty contenteditable.
+  * Fix contenteditable caret position at beginning of line.
+
 ### Version 1.27.1 (12/1/2017)
 
 * Core:

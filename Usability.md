@@ -123,7 +123,7 @@ Options:
 <a name="closebyclickevent"></a>
 ## **closeByClickEvent** - [Boolean]
 * Allows the user to scroll the page without closing the keyboard.
-* If `true` the keyboard can only be closed on click event instead of mousedown or touchstart (default).
+* If `true` the keyboard can only be closed on click event instead of mousedown or touchstart (default); or closed by targeting another input or textarea.
 * If `false` the keyboard will close on touchstart or mousedown (if the `userClosed` option isn't set).
 * Default is `false`.
 
