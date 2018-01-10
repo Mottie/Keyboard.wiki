@@ -1,9 +1,14 @@
-### Version 1.27.3 (12/16/2017)
+### Version 1.27.4 (2018-01-10)
+
+* Core: Pass correct clicked target to close event. Fixes [issue #639](https://github.com/Mottie/Keyboard/issues/639).
+* Autocomplete: Add destroy method
+
+### Version 1.27.3 (2017-12-16)
 
 * Core: Prevent JS error while checking `closeByClickEvent`. Fixes [issue #634](https://github.com/Mottie/Keyboard/issues/634).
 * Meta: Update dependencies.
 
-### Version 1.27.2 (12/6/2017)
+### Version 1.27.2 (2017-12-06)
 
 * Core:
   * Prevent JS error on empty contenteditable.

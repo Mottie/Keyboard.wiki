@@ -151,3 +151,16 @@ Custom autocomplete widget event prefix. Any custom autocomplete widget adds uni
 
 Default: `"autocomplete"`<br>
 Type: String
+
+## **Methods**
+
+### Destroy
+
+This method was added to autocomplete extension v1.11.4.
+
+Destroy the extension after destroying the autocomplete plugin as follows:
+
+```js
+$( "#keyboard" ).autocomplete( "destroy" );
+$( "#keyboard").getkeyboard().autocomplete_destroy();
+```
