@@ -19,6 +19,7 @@
 ## [[Usability]]
 
 * `acceptValid` - [Boolean] Check input against validate function; toggles the accept button (disabled if invalid).
+* `activeOnReadonly` - [Boolean] Displays the keyboard even when the input is readonly.
 * `alwaysOpen` - [Boolean] Keyboard will always remain visible.
 * `appendLocally` - [Boolean] Append the keyboard locally (next to the input), so tabNavigation will work
 * `appendTo` - [String] or [Object] jQuery selector string or object pointing to where you want the keyboard to be appended.

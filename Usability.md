@@ -1,6 +1,7 @@
 Options:
 <a href="#callbacks">callback methods</a> |
 <a href="#acceptvalid">acceptValid</a> |
+<a href="#activeonreadonly">activeOnReadonly</a> |
 <a href="#alwaysopen">alwaysOpen</a> |
 <a href="#appendlocally">appendLocally</a> |
 <a href="#appendto">appendTo</a> |
@@ -48,7 +49,7 @@ Options:
 ## **acceptValid** - [Boolean]
 
 * Continually check input against the [[validate function|Methods#validate]].
-* When `true`, the current input will be checked using the validate function after each input
+* When `true`, the current input will be checked using the validate function after each input.
   * If the input is valid, the accept button will be clickable.
   * If the input is not valid, the accept button is disabled.
 * When `false`, the input will not be checked until the input is accepted.
@@ -57,7 +58,7 @@ Options:
 <a name="activeOnReadonly"></a>
 ## **activeOnReadonly** - [Boolean]
 
-* Displays the keyboard even when the input is readonly
+* Displays the keyboard even when the input is readonly.
 * Default is `false`.
 
 <a name="alwaysopen"></a>
