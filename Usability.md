@@ -58,8 +58,6 @@ Options:
 ## **activeOnReadonly** - [Boolean]
 
 * Displays the keyboard even when the input is readonly
-* When `true`, readonly inputs will display a keyboard
-* When `false`, readonly inputs will not display a keyboard
 * Default is `false`.
 
 <a name="alwaysopen"></a>
