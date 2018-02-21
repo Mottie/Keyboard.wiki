@@ -55,7 +55,7 @@ Options:
 * When `false`, the input will not be checked until the input is accepted.
 * Default is `false`.
 
-<a name="activeOnReadonly"></a>
+<a name="activeonreadonly"></a>
 ## **activeOnReadonly** - [Boolean]
 
 * Displays the keyboard even when the input is readonly.
