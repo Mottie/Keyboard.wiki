@@ -25,7 +25,8 @@
 * `appendTo` - [String] or [Object] jQuery selector string or object pointing to where you want the keyboard to be appended.
 * `autoAccept` - [Boolean] Auto-accept content when clicking outside the keyboard (popup will close).
 * `autoAcceptOnEsc` - [Boolean] Auto-accept content even if the user presses escape (only works if `autoAccept` is `true`).
-* `autoAcceptOnValid` - [Boolean] Auto-accept immediately when content is valid (requires `acceptValid` & `validate`).
+* `autoAcceptOnValid` - [Boolean] Auto-accept immediately when content is valid (requires `acceptValid` & `validate` are `true`).
+* `checkValidOnInit` - [Boolean] Check validation when keyboard is open (requires `acceptValid` & `validate` are `true`).
 * `cancelClose` - [Boolean] if acceptValid is true & the validate function returns false, this option will cancel the close by the accept button
 * `caretToEnd` [Boolean] Caret placed at the end of any text when keyboard becomes visible.
 * `closeByClickEvent` [Boolean] Allows the user to scroll the page without closing the keyboard.

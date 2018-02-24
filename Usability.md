@@ -10,6 +10,7 @@ Options:
 <a href="#autoacceptonvalid">autoAcceptOnValid</a> |
 <a href="#cancelclose">cancelClose</a> |
 <a href="#carettoend">caretToEnd</a> |
+<a href="#checkvalidoninit">checkValidOnInit</a> |
 <a href="#closebyclickevent">closeByClickEvent</a> |
 <a href="#combos">combos</a> |
 <a href="#entermod">enterMod</a> |
@@ -126,6 +127,11 @@ Options:
 * When `false`, the caret should position at the caret location matching where the user clicked in the input/textarea, e.g. if "Waffles" is in the input, and the user clicks between the two f's, the keyboard will open and position the caret between the two f's in the preview window; at least in most modern browsers.
 * When `true`, the caret will always be positioned at the end when the keyboard becomes visible.
 * Default is `false`.
+
+<a name="checkvalidoninit"></a>
+## **checkValidOnInit** - [Boolean]
+* When `true`, the validate function is called to check the content and set the "accept" button state.
+* When `false`, the validate function is not called and the "accept" button state is not set. It will get set once the user begins interacting with the keyboard. 
 
 <a name="closebyclickevent"></a>
 ## **closeByClickEvent** - [Boolean]

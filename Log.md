@@ -1,3 +1,22 @@
+### Version 1.28.0 (2018-02-23)
+
+* Core:
+  * An `activeOnReadonly` option to open the keyboard. See [issue #653](https://github.com/Mottie/Keyboard/issues/653); Thanks [@BastienVerschaete](https://github.com/BastienVerschaete)!
+  * Combine keyboard checks. See [issue #653](https://github.com/Mottie/Keyboard/issues/653).
+  * Fix undefined variable.
+  * Remove `$allKeys` variable; use delegated binding. See [issue #649](https://github.com/Mottie/Keyboard/issues/649).
+  * Add `checkValidOnInit` option. Fixes [issue #650](https://github.com/Mottie/Keyboard/issues/650).
+* Docs:
+  * Update jQuery.
+* AltKeys:
+  * Disable keysets when popup is open. See [issue #654](https://github.com/Mottie/Keyboard/issues/654).
+* Autocomplete:
+  * Prevent exception with browser autocompletion. See [issue #651](https://github.com/Mottie/Keyboard/issues/651); Thanks [@vkurlyan](https://github.com/vkurlyan)!
+* Meta:
+  * Update dependencies.
+  * Update Authors.
+  * Add rudimentary linting.
+
 ### Version 1.27.4 (2018-01-10)
 
 * Core: Pass correct clicked target to close event. Fixes [issue #639](https://github.com/Mottie/Keyboard/issues/639).
