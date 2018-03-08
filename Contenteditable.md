@@ -129,7 +129,7 @@ Because the internal caret positioning algorithm modifies the text returned from
 ```js
 var $el = $('.keyboard'),
 	adjustedContentLength = $.keyboard.getEditableLength($el);
-console.log($el[0].textContent === adjustedContentLength); // false
+console.log($el[0].textContent.length === adjustedContentLength); // false
 ```
 
 A `getEditableLength` function is available to get the text content length (see above). It requires one parameter, the contenteditable container, and returns an adjusted numeric text content length, if passed a contenteditable element; or `null` if not.
