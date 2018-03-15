@@ -122,7 +122,9 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Type on hover](http://jsfiddle.net/Mottie/n4fg7km8/). See [issue #589](https://github.com/Mottie/Keyboard/issues/589).
 * [Add text or trigger action on mouseover](http://jsfiddle.net/Mottie/0wft9tpv/). See [issue #626](https://github.com/Mottie/Keyboard/issues/626).
 * [Edit table cell content using dynamically added input](http://jsfiddle.net/Mottie/kg5b7rdd/). See [issue #638](https://github.com/Mottie/Keyboard/issues/638).
-* [Attach keyboard to child iframe input](https://jsfiddle.net/Mottie/2efyqt3u/). See [issue #230](https://github.com/Mottie/Keyboard/issues/230); the iframe *must* be on the same domain!
+* iFrames (The iframe *must* be on the same domain as the parent!):
+  * [Attach keyboard to child iframe input](https://jsfiddle.net/Mottie/2efyqt3u/). See [issue #230](https://github.com/Mottie/Keyboard/issues/230).
+  * [Show keyboard in parent of iframe](http://jsfiddle.net/Mottie/zndkuotd/). See [issue #622](https://github.com/Mottie/Keyboard/issues/662). 
 
 ### Use with editors
 * [Use with Codemirror](http://jsfiddle.net/Mottie/vyuuas1o/) - May not be fully implemented! See issues [#306](https://github.com/Mottie/Keyboard/issues/306#issuecomment-133707121) and [#551](https://github.com/Mottie/Keyboard/issues/551); thanks [jsbain](https://github.com/jsbain) and [@Tophgirl](https://github.com/Tophgirl)!
