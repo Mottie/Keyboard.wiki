@@ -1,3 +1,12 @@
+### Version 1.28.1 (2018-03-26)
+
+* Core:
+  * Prevent double key action. Fixes [issue #659](https://github.com/Mottie/Keyboard/issues/659).
+  * Use hasClass instead of indexOf. Fixes [issue #660](https://github.com/Mottie/Keyboard/issues/660). See [pull #661](https://github.com/Mottie/Keyboard/pull/661); Thanks [@revgum](https://github.com/revgum)!
+* Meta:
+  * Remove lock files and update gitignore.
+  * Update authors list.
+
 ### Version 1.28.0 (2018-02-23)
 
 * Core:
