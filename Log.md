@@ -1,3 +1,11 @@
+### Version 1.28.2 (2018-04-19)
+
+* Core:
+  * Allow urls in display option. See [issue #555](https://github.com/Mottie/Keyboard/issues/555).
+* AltKeys:
+  * Switch to using `event.key`. Fixes [issue #664](https://github.com/Mottie/Keyboard/issues/664).
+  * Marked as breaking change (v2.0.0 of the extension) as this will only work in modern browsers.
+
 ### Version 1.28.1 (2018-03-26)
 
 * Core:
