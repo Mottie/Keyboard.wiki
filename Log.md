@@ -1,3 +1,10 @@
+### Version 1.28.3 (2018-04-23)
+
+* Core:
+  * Clear opening flag. Fixes [issue #668](https://github.com/Mottie/Keyboard/issues/668).
+* Meta:
+  * Update dependencies.
+
 ### Version 1.28.2 (2018-04-19)
 
 * Core:
