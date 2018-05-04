@@ -622,7 +622,7 @@ See the [[Setup]] page for more examples on how to use the typing extension.
 
 * Use `keyboard.insertText("text")`
 * This function will insert text into the keyboard at the current caret position.
-* If you want to backspace, then use "bksp" and nothing else to remove the character to the left of the current caret position.
+* If you want to backspace, then use "\b" and nothing else to remove the character to the left of the current caret position.
 * This function is **chainable** as of v1.26.8.
 
 ## caret
