@@ -1,3 +1,8 @@
+### Version 1.28.4 (2018-07-05)
+
+* Scramble:
+  * Use `crypto.getRandomValues` for scramble. See [pull #678](https://github.com/Mottie/Keyboard/pull/678); thanks [@lsching17](https://github.com/lsching17)!
+
 ### Version 1.28.3 (2018-04-23)
 
 * Core:
