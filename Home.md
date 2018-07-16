@@ -1,5 +1,22 @@
 Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/2010/01/on-screen-keyboard-widget-using-jquery.html), [jQuery plugins](http://plugins.jquery.com/project/virtual_keyboard) and on [Snipplr](http://snipplr.com/view/21577/virtual-keyboard-widget/).
 
+## Contents
+
+* [Features](#features-demo)
+* [Keyboard Layout Regerences](#keyboard-layout-references)
+* [Main Demos](#main-demos)
+* [Playgrounds](#playgrounds)
+* [More Demos](#more-demos)
+  * [Themes](#themes)
+  * [Layout](#layout)
+  * [Custom Keys](#custom-keys)
+  * [Manipulating text](#manipulating-text)
+  * [How-to](#how-to)
+  * [Use with editors](#use-with-editors)
+  * [Implemented](#implemented)
+* [Known Problems](#known-problems)
+* [Licensing](#licensing)
+
 ## **Features** ([Demo](http://mottie.github.com/Keyboard/))
 
 * An on-screen virtual keyboard embedded within the browser window which will popup when a specified entry field is focused.
