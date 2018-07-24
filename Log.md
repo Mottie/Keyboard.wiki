@@ -2,6 +2,8 @@
 
 * Core:
   * Add mousewheel throttle & key check. See [issue #665](https://github.com/Mottie/Keyboard/issues/665).
+* Meta:
+  * Add `CHANGELOG.md` file pointing to the wiki pages. See [issue #685](https://github.com/Mottie/Keyboard/issues/685).
 
 ### Version 1.28.4 (2018-07-05)
 
