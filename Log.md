@@ -1,3 +1,8 @@
+### Unreleased
+
+* Core:
+  * Add mousewheel throttle & key check. See [issue #665](https://github.com/Mottie/Keyboard/issues/665).
+
 ### Version 1.28.4 (2018-07-05)
 
 * Scramble:
