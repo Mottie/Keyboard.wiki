@@ -1,9 +1,25 @@
 ### Unreleased
 
+* ...
+
+### Version 1.28.6 (2018-09-15)
+
+* Core:
+  * Fix tab key insertion in textarea.
+* Typing:
+  * Prevent occasional focus error.
+* Meta:
+  * Update dependencies.
+
+### Version 1.28.5 (2018-07-28)
+
 * Core:
   * Add mousewheel throttle & key check. See [issue #665](https://github.com/Mottie/Keyboard/issues/665).
+  * Include enter when restrictInput true; fixes [issue #686](https://github.com/Mottie/Keyboard/issues/686).
+  * Reduce rebinding focus delay. See [issue #677](https://github.com/Mottie/Keyboard/issues/677).
 * Meta:
   * Add `CHANGELOG.md` file pointing to the wiki pages. See [issue #685](https://github.com/Mottie/Keyboard/issues/685).
+  * Update dependencies.
 
 ### Version 1.28.4 (2018-07-05)
 
