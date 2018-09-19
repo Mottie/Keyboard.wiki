@@ -285,7 +285,7 @@
 * Update Burmese files.
 * Add Contributing & license files.
 
-### Verison 1.26.9 (1/7/2017)
+### Version 1.26.9 (1/7/2017)
 
 * Core:
   * Chained functions stop when keyboard is hidden.
@@ -293,7 +293,7 @@
 * Docs:
   * Update `typeIn` code for meta demo.
 
-### Verison 1.26.8 (1/5/2017)
+### Version 1.26.8 (1/5/2017)
 
 * Core:
   * Meta keyset names no longer require a number. See [issue #504](https://github.com/Mottie/Keyboard/issues/504).
@@ -1037,7 +1037,7 @@
 
 ### Version 1.18.9 (6/1/2014)
 
-* Change keyboard collison fallback to "flipfit flipfit".
+* Change keyboard collision fallback to "flipfit flipfit".
 * Caret: prevent errors when input doesn't support caret positioning.
 * Fix js error when base.$keyboard is removed.
 * Scramble: now applied when keyboard is alwaysOpen. Fixes [issue #276](https://github.com/Mottie/Keyboard/issues/276).
@@ -1149,7 +1149,7 @@
 
 ### Version 1.17.16 (11/23/2013)
 
-* Position collison options are no longer overridden, if already set
+* Position collision options are no longer overridden, if already set
 
 ### Version 1.17.15 (11/17/2013)
 
@@ -1353,7 +1353,7 @@
 * Switching inputs should now work properly
   * Extra thanks to [david-hollifield](https://github.com/david-hollifield) for the help in fixing this bug!
   * Fixes [issues #86](https://github.com/Mottie/Keyboard/issues/86).
-* Modified the validate procressing to no longer disable the accept button.
+* Modified the validate processing to no longer disable the accept button.
   * The accept button now gets a class applied indicating if the input is valid (`ui-keyboard-valid-input`) or invalid (`ui-keyboard-invalid-input`).
   * Very basic css added to colorize the accept button for these states.
   * Fixes [issue #88](https://github.com/Mottie/Keyboard/issues/88).
@@ -1388,7 +1388,7 @@
 ### Version 1.9.19 (6/17/2012)
 
 * Modified script to add "ui-keyboard-autoaccepted" class name to the original input if the content was autoaccepted. Discussed in [issue #66](https://github.com/Mottie/Keyboard/issues/66).
-* Mulitple keyboards that are always open will not keep focus properly. Fixes issues [#69](https://github.com/Mottie/Keyboard/issues/69), [#73](https://github.com/Mottie/Keyboard/issues/73) and [#75](https://github.com/Mottie/Keyboard/issues/75).
+* Multiple keyboards that are always open will not keep focus properly. Fixes issues [#69](https://github.com/Mottie/Keyboard/issues/69), [#73](https://github.com/Mottie/Keyboard/issues/73) and [#75](https://github.com/Mottie/Keyboard/issues/75).
 * Fixed carriage return issue in a textarea in IE8 (hopefully). Thanks to [blookie](https://github.com/blookie) for reporting it and providing a fix in [issue #71](https://github.com/Mottie/Keyboard/issues/71).
 * IE should now close the keyboard after clicking accept. Base element will no longer maintain focus. Fix for [issue #72](https://github.com/Mottie/Keyboard/issues/72).
 * Reveal will no longer unbind all events when `openOn` is empty. Fix for [issue #74](https://github.com/Mottie/Keyboard/issues/74).
@@ -1520,7 +1520,7 @@
 * Fixed Navigation extension to not repeat keys. Fix for [issue #36](https://github.com/Mottie/Keyboard/issues/36).
 * Fixed Autocomplete extension to allow selecting an item on click. Fix for [issue #35](https://github.com/Mottie/Keyboard/issues/35).
 * Fixed key repeat problem reported in [issue #32](https://github.com/Mottie/Keyboard/issues/32).
-* The placeholder attribute in the preview window is no longer being removed. So, if the preview input loses focus, the placeholder message will return; but this will only work in broswers that support the HTML5 placeholder attribute. The plugin only adds this enhancement to the original input, if the browser doesn't support it. Requested by Attila.
+* The placeholder attribute in the preview window is no longer being removed. So, if the preview input loses focus, the placeholder message will return; but this will only work in browsers that support the HTML5 placeholder attribute. The plugin only adds this enhancement to the original input, if the browser doesn't support it. Requested by Attila.
 * Fixed the spacer key to now accept decimal numbers `{sp:1.3}`; previously only `{sp:1}` or `{sp:.5}` would work. Additionally, a new class name for these spacers was added - `ui-keyboard-spacer` with some css to prevent Opera from increasing the line-height of the row - reported by Attila, Thanks!
 * Opera should now also give the input/textarea focus when the keyboard opens. Reported by Attila.
 * Main demo page will now dynamically adjust in width, except in older IE.
@@ -1559,7 +1559,7 @@
  * These options work with the new mouse key repeat functionality.
  * Basically holding down a virtual keyboard key with your mouse or finger on a touch device, will now cause that key to repeat after an initial delay. Similar to what the real keyboard does while typing.
  * Adjust the `repeatDelay` to change the amount of time to pause before starting to repeat the key.
- * Adjust the `repeatRate` value to change the characters per second entered into the input area. Please note that due to the variation in javascript speeds between browsers, the maxiumum repeat rate my vary - in Firefox, it appears that there is no difference in rate with numbers above 20.
+ * Adjust the `repeatRate` value to change the characters per second entered into the input area. Please note that due to the variation in javascript speeds between browsers, the maximum repeat rate my vary - in Firefox, it appears that there is no difference in rate with numbers above 20.
  * This enhancement was added thanks to Pascal-bach's request in [issue #32](https://github.com/Mottie/Keyboard/issues/32).
 
 * Added css3 media queries to the keyboard.css file, so the keyboard should resize to match the available screen width.
@@ -1743,7 +1743,7 @@
 * Updated all demo pages to HTML5 formatting.
 
 ### Version 1.8.2 (5/11/2011)
-* Fixed a problem with decimals not working in Eurpoean format when `restrictedInput` is `true`.
+* Fixed a problem with decimals not working in European format when `restrictedInput` is `true`.
 * Fixed code that allows adding custom action keys. It now works properly when adding a corresponding display option. Examples added to the [[Actions]] wiki page.
 
 ### Version 1.8.1 (5/11/2011)
@@ -1751,9 +1751,9 @@
 * Fixed keyboard positioning to now include `offset` options... opps!
 
 ### Version 1.8 (4/21/2011)
-* This version is **NOT BACKWARDS COMPATABLE!**
+* This version is **NOT BACKWARDS COMPATIBLE!**
 * Added event namespacing
-    * If you used any custom binding events (i.e. keyboard 'visible', 'hidden' or content 'accepted', etc.), then just add '.keyboard' to the end of the event to make your script compatable with this version. Example:
+    * If you used any custom binding events (i.e. keyboard 'visible', 'hidden' or content 'accepted', etc.), then just add '.keyboard' to the end of the event to make your script compatible with this version. Example:
 
         ```js
         $('.ui-keyboard-input').bind('accepted.keyboard canceled.keyboard', function(event, elemnt){
@@ -1770,14 +1770,14 @@
 * Fixed an issue with the keyboard closing automatically when a key set doesn't exist.
 * Virtual keyboards with `restrictInput` enabled (set to true) will now allow the use of delete, backspace and some navigation keys (arrows, home & end).
 * Typing on the virtual keyboard should now keep the cursor in view (in a textarea). It may be a bit buggy in IE.
-* Updated the typing extension (also not backwards compatable):
+* Updated the typing extension (also not backwards compatible):
     * Fixed a bug introduced into the typing extension with the last update... it wouldn't change keysets properly while typing - oops!
     * It will now simulate typing on the virtual keyboard while typing on your real keyboard.
     * When the extension is enabled, pressing Shift or alt on your real keyboard will change the displayed keyset on the virtual keyboard; but when using the alt in Windows, you'll have to press it twice to return focus from the menu back into the keyboard window (see known issues above).
     * Two new options were added to the typing extension. `showTyping` and `delay`.
         * `showTyping` (default is true) will enable or disable the virtual keyboard typing simulation, but the "typeIn()" function simulation will continue to work as it did before.
         * `delay` will set the delay of the virtual keyboard highlighting that occurs while the user types on the real keyboard.
-* Fixed autocomplete extension problem with arrow key navigation reseting the list. It still does it, but very rarely.
+* Fixed autocomplete extension problem with arrow key navigation resetting the list. It still does it, but very rarely.
 * Changed mapped keys introduced in version 1.7.7 to allow entering the actual key to change instead of the "event.which" value (which ends up being different depending on your browser - see http://unixpapa.com/js/key.html).
     * Mapped keys will allow the user to type directly from the keyboard and enter the keys seen on the virtual keyboard.
     * When defining a keyboard layout, assign the map value along with the key as follows:
@@ -1829,7 +1829,7 @@
 ### Version 1.7.6 (4/6/2011)
 
 * Pressing the tab or enter key inside of an input will now be ignored. Previously it added a "\t" or "\r\n" respectively which sometimes appeared to be adding a space.
-* Made keyactions into a public method to make it easier to modify. For example, to make the enter key inside an input to automattically submit the form, do something like this:
+* Made keyactions into a public method to make it easier to modify. For example, to make the enter key inside an input to automatically submit the form, do something like this:
 
     ```js
     $.keyboard.keyaction.enter = function(base){
@@ -1846,8 +1846,8 @@
 * The "change" event now provides the event object from the change. To use it, bind to the keyboard change event as follows:
 
     ```js
-    $('.ui-keyboard-input').bind('change', function(event, elemnt, keyEvent){
-      var txt = event.type + ' event triggered on ' + $(elemnt).attr('name') +
+    $('.ui-keyboard-input').bind('change', function(event, element, keyEvent){
+      var txt = event.type + ' event triggered on ' + $(element).attr('name') +
         '; key code = ' + (keyEvent.which !== 1 ? keyEvent.which : keyEvent.text);
       console.debug(txt);
     });
@@ -1863,7 +1863,7 @@
 
 ### Version 1.7.4 (3/24/2011)
 
-* Fixed issue #4, no more inifintie loop in IE. Thanks pgambling!
+* Fixed issue #4, no more infinite loop in IE. Thanks pgambling!
 
 ### Version 1.7.3 (3/20/2011)
 
@@ -1877,7 +1877,7 @@
 ### Version 1.7.1 (3/1/2011)
 
 * Password type inputs will now have virtual keyboards with no key hover effects. Hopefully this will increase password security.
-* Some code rearrangment.
+* Some code rearrangement.
 
 ### Version 1.7 (2/25/2011)
 
@@ -1943,7 +1943,7 @@
 
 ### Version 1.6.2 (2/18/2011)
 
-* Prevent keyboard below the accept key from opening (stopped the event propogation) - fixed issue #2.
+* Prevent keyboard below the accept key from opening (stopped the event propagation) - fixed issue #2.
 
 ### Version 1.6.1 (2/13/2011)
 
