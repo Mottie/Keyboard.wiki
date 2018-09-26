@@ -3,7 +3,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 ## Contents
 
 * [Features](#features-demo)
-* [Keyboard Layout Regerences](#keyboard-layout-references)
+* [Keyboard Layout References](#keyboard-layout-references)
 * [Main Demos](#main-demos)
 * [Playgrounds](#playgrounds)
 * [More Demos](#more-demos)
