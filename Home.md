@@ -117,6 +117,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Remap keys using `beforeInsert`](https://jsfiddle.net/Mottie/xkk95vf6/) - see [issue #470](https://github.com/Mottie/Keyboard/issues/470).
 
 ### How-to
+* [Use FontAwesome icons](https://jsfiddle.net/Mottie/1shxou56/). See [issue #701](https://github.com/Mottie/Keyboard/issues/701).
 * [Multiple inputs](https://jsfiddle.net/Mottie/9t1nrrbh/) - Stacking keyboards to make it appear there is one keyboard.
 * [Auto close after input](https://jsfiddle.net/Mottie/ytxk89sL/) - Only one state can be entered.
 * [Restricted input](https://jsfiddle.net/Mottie/4vwndj18/) - A demo with long words, restricted input and no pasting allowed.
@@ -141,7 +142,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Edit table cell content using dynamically added input](http://jsfiddle.net/Mottie/kg5b7rdd/). See [issue #638](https://github.com/Mottie/Keyboard/issues/638).
 * iFrames (The iframe *must* be on the same domain as the parent!):
   * [Attach keyboard to child iframe input](https://jsfiddle.net/Mottie/2efyqt3u/). See [issue #230](https://github.com/Mottie/Keyboard/issues/230).
-  * [Show keyboard in parent of iframe](http://jsfiddle.net/Mottie/zndkuotd/). See [issue #622](https://github.com/Mottie/Keyboard/issues/662). 
+  * [Show keyboard in parent of iframe](http://jsfiddle.net/Mottie/zndkuotd/). See [issue #622](https://github.com/Mottie/Keyboard/issues/662).
 
 ### Use with editors
 * [Use with Codemirror](http://jsfiddle.net/Mottie/vyuuas1o/) - May not be fully implemented! See issues [#306](https://github.com/Mottie/Keyboard/issues/306#issuecomment-133707121) and [#551](https://github.com/Mottie/Keyboard/issues/551); thanks [jsbain](https://github.com/jsbain) and [@Tophgirl](https://github.com/Tophgirl)!
