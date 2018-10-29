@@ -117,7 +117,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Remap keys using `beforeInsert`](https://jsfiddle.net/Mottie/xkk95vf6/) - see [issue #470](https://github.com/Mottie/Keyboard/issues/470).
 
 ### How-to
-* [Use FontAwesome icons](https://jsfiddle.net/Mottie/1shxou56/). See [issue #701](https://github.com/Mottie/Keyboard/issues/701).
+* Use FontAwesome icons as [custom css](https://jsfiddle.net/Mottie/1shxou56/) or [html](https://jsfiddle.net/Mottie/6w13bvuq/) (action keys only). See [issue #701](https://github.com/Mottie/Keyboard/issues/701).
 * [Multiple inputs](https://jsfiddle.net/Mottie/9t1nrrbh/) - Stacking keyboards to make it appear there is one keyboard.
 * [Auto close after input](https://jsfiddle.net/Mottie/ytxk89sL/) - Only one state can be entered.
 * [Restricted input](https://jsfiddle.net/Mottie/4vwndj18/) - A demo with long words, restricted input and no pasting allowed.
