@@ -147,6 +147,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 ### Use with editors
 * [Use with Codemirror](http://jsfiddle.net/Mottie/vyuuas1o/) - May not be fully implemented! See issues [#306](https://github.com/Mottie/Keyboard/issues/306#issuecomment-133707121) and [#551](https://github.com/Mottie/Keyboard/issues/551); thanks [jsbain](https://github.com/jsbain) and [@Tophgirl](https://github.com/Tophgirl)!
 * [Use with Ace editor](https://jsfiddle.net/Mottie/7kpae2xv/) - see [issue #306](https://github.com/Mottie/Keyboard/issues/306#issuecomment-158651377); thanks [@knod](https://github.com/knod)!
+* [Use with summernote](https://jsfiddle.net/Mottie/56fuh17s/) - see [issue #712](https://github.com/Mottie/Keyboard/issues/712).
 
 ### Implemented
 * [Touch key auto-repeat](https://jsfiddle.net/Mottie/Em8sG/1253/) - Simulate keydown repeating character with touchstart/mousedown. This is now built into version 1.9+.
