@@ -4,6 +4,15 @@
 * Scramble keys by row or by an entire keyset.
 * Scramble keys once, each time a keyboard is opened, or after every user input.
 
+## Problems:
+
+* Currently, you cannot scramble groups of keys separately, e.g. scrambling numbers with other numbers
+  *and* scrambling letters with other letters.
+  * The only work-around is to create a separate number (or letter) row, add `{empty}` buttons in
+    positions where the those keys should go; then use CSS to reposition the grouped keys -
+    [demo](https://jsfiddle.net/Mottie/4eb1za7j/). A better method may be possible, or built-in
+    method may be added in the future.
+
 ## Setup
 
 ### **Page Head**
