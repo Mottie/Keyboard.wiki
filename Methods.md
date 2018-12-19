@@ -84,7 +84,7 @@ $.extend($.keyboard.events, {
 
 # Callbacks
 
-* Internally, the following callbacks are bound to the triggered event, so the function will not be executed before functions bound before tablesorter is initialized.
+* Internally, the following callbacks are bound to the triggered event, so the function will not be executed before functions bound before the keyboard is initialized.
   * accepted
   * beforeClose
   * beforeVisible
