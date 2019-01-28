@@ -143,6 +143,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * iFrames (The iframe *must* be on the same domain as the parent!):
   * [Attach keyboard to child iframe input](https://jsfiddle.net/Mottie/2efyqt3u/). See [issue #230](https://github.com/Mottie/Keyboard/issues/230).
   * [Show keyboard in parent of iframe](http://jsfiddle.net/Mottie/zndkuotd/). See [issue #622](https://github.com/Mottie/Keyboard/issues/662).
+  * [Use with Twitter typeahead](https://jsfiddle.net/Mottie/pvb02Lwr/). See [issue #720](https://github.com/Mottie/Keyboard/issues/720).
 
 ### Use with editors
 * [Use with Codemirror](http://jsfiddle.net/Mottie/vyuuas1o/) - May not be fully implemented! See issues [#306](https://github.com/Mottie/Keyboard/issues/306#issuecomment-133707121) and [#551](https://github.com/Mottie/Keyboard/issues/551); thanks [jsbain](https://github.com/jsbain) and [@Tophgirl](https://github.com/Tophgirl)!
