@@ -258,9 +258,12 @@ Options:
 <a name="lockinput"></a>
 ## **lockInput** - [Boolean]
 
-* Allow access to the preview window from outside the virtual keyboard.
+* Prevent access to the preview window from outside of the virtual keyboard.
 * When set to `false`, the user can type and edit in the preview window.
-* If `true`, the user will only be able to add characters to the preview window using the virtual keyboard.
+* If `true`:
+  * The user will only be able to add characters to the preview window using the virtual keyboard.
+  * Setting the caret within the preview is still possible.
+  * [Demo](http://jsfiddle.net/Mottie/aym2n0dz/).
 * Default is `false`.
 
 <a name="maxinsert"></a>

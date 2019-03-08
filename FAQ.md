@@ -1,6 +1,7 @@
 ## List of FAQ
 
 <a href="#changesize">Change Size</a> |
+<a href="#hide-native">Hide Native Keyboard</a> |
 <a href="#mobiledelay">Slow on Mobile</a> |
 <a href="#bsmodal">Use in Bootstrap Modal</a> |
 <a href="#contributing">Contributing</a>
@@ -15,6 +16,16 @@
 ```
 
 * The default font-size of 1.1em (110% of the set font size on the page) will also adjust the overall size of the keyboard. If the font size isn't the problem, then you can adjust the button size in the second line of css to change that size.
+
+## **<a name="hide-native">Q: How do I stop the native keyboard from opening?</a>**
+
+### A: There isn't a perfect solution for this issue, yet.
+
+Try:
+
+* Set the [lockInput](https://github.com/Mottie/Keyboard/wiki/Usability#lockinput) keyboard option to `true` ([ref](https://github.com/Mottie/Keyboard/issues/295#issuecomment-51412048)). This prevents input from sources outside of the virtual keyboard. Clicking to set the caret still works, but the actual caret is not visible. Consider including the [caret extension](https://github.com/Mottie/Keyboard/wiki/Extension-Caret).
+* Add a `readonly` property to the input. This is essentially what the `lockInput` option does but more directly. Again, the caret won't be visible, so consider including the caret extension.
+* Using `blur` on the input doesn't work because this plugin reapplies the focus on the input after interacting with the virtual keyboard ([demo](http://jsfiddle.net/Mottie/6v5o0uwf/)).
 
 ## **<a name="mobiledelay">Q: Why isn't the keyboard very responsive on my mobile page?</a>**
 
