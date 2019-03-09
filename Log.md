@@ -2,6 +2,15 @@
 
 * ...
 
+### Version 1.28.9 (2019-03-09)
+
+* Core:
+  * Prevent overriding modified regex. Only if no language definition regex exists. See [issue #731](https://github.com/Mottie/Keyboard/issues/731).
+  * Add `base.isTextArea` & `base.isInput`; closes [pull #727](https://github.com/Mottie/Keyboard/pull/727); thanks [@DawidSu](https://github.com/DawidSu)
+* Language:
+  * Add untranslated Czech language file. See [issue #731](https://github.com/Mottie/Keyboard/issues/731).
+  * Update layouts dist (missing Syriac files).
+
 ### Version 1.28.8 (2019-02-19)
 
 * Core:
