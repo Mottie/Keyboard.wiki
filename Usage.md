@@ -4,7 +4,8 @@ Sections:
 [Switch keyset](#switchkeyset) |
 [Add Content](#addcontent) |
 [Simulate Typing](#typingcontent) |
-[Enable/Disable](#enabledisable)
+[Enable/Disable](#enabledisable) |
+[window.prompt](#promptEmulation)
 
 <a name="getobject"></a>
 ## Get the keyboard object
@@ -123,4 +124,33 @@ $('button.toggle').click(function(){
   keyboard.enable = !keyboard.enable;
   keyboard.toggle();
 });
+```
+
+<a name="promptEmulation"></a>
+## Emulating window.prompt
+
+If we want the on-screen keyboard to emulate the built-in [window.prompt](https://developer.mozilla.org/en-US/docs/Web/API/Window/prompt) function:
+
+```js
+result = window.prompt(message, defaultValue);
+```
+and so allow the app logic of accepted values to move out of "accepted" functions and events and into their natural UI handlers, we could write
+
+```js
+function keyboardPrompt(message, defaultValue) {
+  var box = $('#keyboard');
+  box.show().val(defaultValue).attr('placeholder', message).getkeyboard().reveal();
+  return new Promise(accept => box.on('accepted cancelled', e => accept(e.type == 'accepted' ? box.val() : null)));
+}
+```
+
+Example usage:
+
+```js
+async function enterName() {
+  var name = await keyboardPrompt('What is your name?', 'Anonymous');
+  if (name != null) console.log('Your name is ' + name);
+}
+
+enterName();
 ```
