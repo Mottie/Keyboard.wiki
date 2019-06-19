@@ -2,6 +2,15 @@
 
 * ...
 
+### Version 1.30.0 (2019-06-18)
+
+* Core:
+  * The `display` option for action keys will now allow html (including colons), e.g. `<span style="color:red">Panic!</span>`.
+* Language:
+  * Add Czech translation. See [PR #742](https://github.com/Mottie/Keyboard/pull/742); thanks [@xmorave2](https://github.com/xmorave2)!
+* Meta:
+  * Updated Qunit & jQuery migrate.
+
 ### Version 1.29.0 &ndash; 1.29.1 (2019-05-02)
 
 * Core:

@@ -31,7 +31,7 @@ jQuery.keyboard.language.sq = {
 <a name="display"></a>
 ## **display** - [Object]
 
-* Use button language, symbol options or add custom HTML, like an `img` element (added in v1.25.23).
+* Use button language, symbol options or add custom HTML, like an `img` element (added in v1.25.23; updated in v1.30.0).
 * Change the displayed button text by modifying the value, in the 'key':'value' pair, with the text or symbol you want to use.
 * The value portion can have another colon ":" inside (e.g. `'\u21e5:Tab'`). Anything left of the colon will appear on the virtual keyboard button. Anything to the right will be added to the title and appear while hovering over the button.
 * The default values are shown in the following list. The abbreviated names contain only a symbol so as to fit the layout style as desired:
@@ -69,12 +69,30 @@ jQuery.keyboard.language.sq = {
     * 'active'   : 'active' - Added to the combo key title when combo keys are active (`useCombos` is `true`).
     * 'disabled' : 'disabled' - Added to the combo key title when combo keys are disabled (`useCombos` is `false`).
 
-* In v1.25.23, HTML can be added to any display value, e.g
+* In v1.25.23, basic HTML can be added to any display value, e.g
 
     ```js
     display: {
       'emotes' : '<img src="emotes-icon">'
     }
+    ```
+
+* In v1.30.0, the `display` option will allow adding raw HTML (action keys only). The entry will now not be processed, so any colons (`:`) in the string will be ignored. E.g,
+
+    ```js
+    display: {
+      'red': '<span style="color:red">Red</span>'
+    }
+    ```
+
+  The resulting key's HTML will look something like this (trucated for readability):
+
+    ```html
+    <button class="ui-keyboard-red" ...>
+      <span class="ui-keyboard-text">
+        <span style="color:red">Red</span>
+      </span>
+    </button>
     ```
 
 <a name="wheelmessage"></a>
