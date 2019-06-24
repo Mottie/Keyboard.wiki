@@ -2,6 +2,11 @@
 
 * ...
 
+### Version 1.30.1 (2019-06-24)
+
+* Core:
+  * Fix focus when keyboard is set as current. Fixes [issue #744](https://github.com/Mottie/Keyboard/issues/744).
+
 ### Version 1.30.0 (2019-06-18)
 
 * Core:
