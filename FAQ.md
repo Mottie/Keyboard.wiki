@@ -2,6 +2,7 @@
 
 <a href="#changesize">Change Size</a> |
 <a href="#hide-native">Hide Native Keyboard</a> |
+<a href="#position-keyboard">Positioning the Keyboard</a> |
 <a href="#mobiledelay">Slow on Mobile</a> |
 <a href="#bsmodal">Use in Bootstrap Modal</a> |
 <a href="#contributing">Contributing</a>
@@ -26,6 +27,31 @@ Try:
 * Set the [lockInput](https://github.com/Mottie/Keyboard/wiki/Usability#lockinput) keyboard option to `true` ([ref](https://github.com/Mottie/Keyboard/issues/295#issuecomment-51412048)). This prevents input from sources outside of the virtual keyboard. Clicking to set the caret still works, but the actual caret is not visible. Consider including the [caret extension](https://github.com/Mottie/Keyboard/wiki/Extension-Caret).
 * Add a `readonly` property to the input. This is essentially what the `lockInput` option does but more directly. Again, the caret won't be visible, so consider including the caret extension.
 * Using `blur` on the input doesn't work because this plugin reapplies the focus on the input after interacting with the virtual keyboard ([demo](http://jsfiddle.net/Mottie/6v5o0uwf/)).
+
+## **<a name="position-keyboard">Q: How do I position the Keyboard?</a>**
+
+### A: jQuery UI position utility or CSS.
+
+The keyboard relies on [jQuery UI position utility](https://jqueryui.com/position/) to position the keyboard (and autocomplete popup). I've created a [minified custom build](https://github.com/Mottie/Keyboard/blob/master/docs/js/jquery-ui-custom.min.js) using their [download builder](https://jqueryui.com/download/) for the main demo; but it hasn't been updated to work with the latest versions of jQuery.
+
+Alternatively, you can use the provided [basic dark or basic light theme](https://github.com/Mottie/Keyboard/wiki#themes) which uses the following CSS to position the keyboard at the bottom center of the page:
+
+```css
+.ui-keyboard {
+  border-radius: 0;
+  width: 100%;
+  height: auto;
+  left: 0;
+  top: auto;
+  bottom: 0;
+  position: fixed;
+  white-space: nowrap;
+  overflow-x: auto;
+  /* see issue #484 */
+  -ms-touch-action: manipulation;
+  touch-action: manipulation;
+}
+```
 
 ## **<a name="mobiledelay">Q: Why isn't the keyboard very responsive on my mobile page?</a>**
 
