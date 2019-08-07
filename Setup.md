@@ -252,8 +252,10 @@ $('#keyboard').keyboard({
     buttonDefault  : 'ui-state-default ui-corner-all',
     // hovered button
     buttonHover    : 'ui-state-hover',
-    // Action keys (e.g. Accept, Cancel, Tab, etc); replaces "actionClass"
+    // Action keys (e.g. Accept, Cancel, Tab, etc); this replaces the "actionClass" option
     buttonAction   : 'ui-state-active',
+    // Active keys (e.g. shift down, meta keyset active, combo keys active)
+    buttonActive: 'ui-state-active',
     // used when disabling the decimal button {dec}
     buttonDisabled : 'ui-state-disabled',
     // empty button class name {empty}

@@ -371,6 +371,8 @@ If you don't want to use jQuery UI's position utility, this css will place the k
       // keyboard container - this wraps the preview area (if `usePreview` is true)
       // and all keys
       container      : 'ui-widget-content ui-widget ui-corner-all ui-helper-clearfix',
+      // keyboard container extra class (same as container, but separate)
+      popup          : '',
       // default keyboard button state, these are applied to all keys, the remaining
       // css options are toggled as needed
       buttonDefault  : 'ui-state-default ui-corner-all',
@@ -378,8 +380,11 @@ If you don't want to use jQuery UI's position utility, this css will place the k
       buttonHover    : 'ui-state-hover',
       // Action keys (e.g. Accept, Cancel, Tab, etc); this replaces the "actionClass" option
       buttonAction   : 'ui-state-active',
+      // Active keys (e.g. shift down, meta keyset active, combo keys active)
+      buttonActive   : 'ui-state-active',
       // used when disabling the decimal button {dec} when a decimal exists in the input area
-      buttonDisabled : 'ui-state-disabled'
+      buttonDisabled : 'ui-state-disabled',
+      buttonEmpty    : 'ui-keyboard-empty'
     },
     ```
 
