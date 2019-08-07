@@ -378,11 +378,12 @@ If you don't want to use jQuery UI's position utility, this css will place the k
       buttonDefault  : 'ui-state-default ui-corner-all',
       // hovered button
       buttonHover    : 'ui-state-hover',
-      // Action keys (e.g. Accept, Cancel, Tab, etc); this replaces the "actionClass" option
+      // Action keys (e.g. Accept, Cancel, Tab, etc); replaces the "actionClass" option
       buttonAction   : 'ui-state-active',
       // Active keys (e.g. shift down, meta keyset active, combo keys active)
       buttonActive   : 'ui-state-active',
-      // used when disabling the decimal button {dec} when a decimal exists in the input area
+      // used when disabling the decimal button {dec} when a decimal exists in the
+      // input area
       buttonDisabled : 'ui-state-disabled',
       // empty button class name {empty}
       buttonEmpty    : 'ui-keyboard-empty'
