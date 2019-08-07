@@ -3,6 +3,7 @@
 <a href="#changesize">Change Size</a> |
 <a href="#hide-native">Hide Native Keyboard</a> |
 <a href="#position-keyboard">Positioning the Keyboard</a> |
+<a href="#position-caret">Positioning the caret</a> |
 <a href="#mobiledelay">Slow on Mobile</a> |
 <a href="#bsmodal">Use in Bootstrap Modal</a> |
 <a href="#contributing">Contributing</a>
@@ -52,6 +53,34 @@ Alternatively, you can use the provided [basic dark or basic light theme](https:
   touch-action: manipulation;
 }
 ```
+
+## **<a name="position-caret">Q: Why doesn't caret positioning work?</a>**
+
+### A: Caret position can only be read and set for inputs of type **text, search, URL, tel and password**.
+
+Specifically the `selectionStart` and `selectionEnd` methods attached to inputs *are not* available in inputs of type ([reference](https://html.spec.whatwg.org/multipage/input.html#do-not-apply)):
+
+* Hidden (`type=hidden`)
+* E-mail (`type=email`)
+* Date (`type=date`)
+* Month (`type=month`)
+* Week (`type=week`)
+* Time (`type=time`)
+* Local Date and Time (`type=datetime-local`)
+* Number (`type=number`)
+* Range (`type=range`)
+* Color (`type=color`)
+* Checkbox (`type=checkbox`)
+* Radio button (`type=radio`)
+* File upload (`type=file`)
+* Submit button (`type=submit`)
+* Image button (`type=image`)
+* Reset button (`type=reset`)
+* Button (`type=button`)
+
+This is part of the HTML standard and will likely not change. The above list may not be up-to-date, so please refer to the reference for an accurate list.
+
+The only solution is to change the input type to one of the supported types (e.g. `type=text`).
 
 ## **<a name="mobiledelay">Q: Why isn't the keyboard very responsive on my mobile page?</a>**
 
