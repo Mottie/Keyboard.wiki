@@ -384,6 +384,7 @@ If you don't want to use jQuery UI's position utility, this css will place the k
       buttonActive   : 'ui-state-active',
       // used when disabling the decimal button {dec} when a decimal exists in the input area
       buttonDisabled : 'ui-state-disabled',
+      // empty button class name {empty}
       buttonEmpty    : 'ui-keyboard-empty'
     },
     ```
