@@ -1,12 +1,12 @@
 ## List of FAQ
 
-<a href="#changesize">Change Size</a> |
-<a href="#hide-native">Hide Native Keyboard</a> |
-<a href="#position-keyboard">Positioning the Keyboard</a> |
-<a href="#position-caret">Positioning the caret</a> |
-<a href="#mobiledelay">Slow on Mobile</a> |
-<a href="#bsmodal">Use in Bootstrap Modal</a> |
-<a href="#contributing">Contributing</a>
+* <a href="#changesize">Is there an easy way to change the size of the keyboard?</a>
+* <a href="#hide-native">How do I stop the native keyboard from opening?</a>
+* <a href="#position-keyboard">How do I position the Keyboard?</a>
+* <a href="#position-caret">Why doesn't caret positioning work?</a>
+* <a href="#mobiledelay">Why isn't the keyboard very responsive on my mobile page?</a>
+* <a href="#bsmodal">How do I use the keyboard in a Bootstrap Modal?</a>
+* <a href="#contributing">How can I contribute a keyboard layout?</a>
 
 ## **<a name="changesize">Q: Is there an easy way to change the size of the keyboard?</a>**
 
