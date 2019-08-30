@@ -115,6 +115,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Include units](https://jsfiddle.net/Mottie/66x8zogz/) - This demo automatically adds &amp; removes any units in the input (e.g. "100 km"). See [issue #270](https://github.com/Mottie/Keyboard/issues/270).
 * [Numpad with auto-inserted commas](http://jsfiddle.net/egb3a1sk/1616/) - see [issue #467](https://github.com/Mottie/Keyboard/issues/467).
 * [Remap keys using `beforeInsert`](https://jsfiddle.net/Mottie/xkk95vf6/) - see [issue #470](https://github.com/Mottie/Keyboard/issues/470).
+* [Delete previous word](https://jsfiddle.net/Mottie/ohcqf41a/) - see [issue #756](https://github.com/Mottie/Keyboard/issues/756).
 
 ### How-to
 * Use FontAwesome icons as [custom css](https://jsfiddle.net/Mottie/1shxou56/) or [html](https://jsfiddle.net/Mottie/6w13bvuq/) (action keys only). See [issue #701](https://github.com/Mottie/Keyboard/issues/701).
