@@ -127,7 +127,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 * [Add clicky noise](https://jsfiddle.net/Mottie/w9zqog0h/) - This only adds a click sound while clicking or touching the virtual keyboard keys. See [issue #135](https://github.com/Mottie/Keyboard/issues/135).
 * [Using a keyboard within a dialog](https://jsfiddle.net/Mottie/nf6so7r0/) - Using jQuery UI Dialog. See [issue #335](https://github.com/Mottie/Keyboard/issues/335).
 * [Disable Accept & Bksp keys when preview is empty](https://jsfiddle.net/Mottie/u0g4u5c8/).
-* [Use with select2](https://jsfiddle.net/Mottie/egb3a1sk/1520/). See [Stackoverflow](http://stackoverflow.com/q/29298356/145346).
+* [Use with select2](https://jsfiddle.net/Mottie/mp4t3qdk/). See [Stackoverflow](http://stackoverflow.com/q/29298356/145346).
 * [Use with chosen](https://jsfiddle.net/Mottie/c2hpx9vt/); see [issue #737](https://github.com/Mottie/Keyboard/issues/737).
 * [Zoom in initially](https://jsfiddle.net/Mottie/azn1o859/) for caret placement; using [AnythingZoomer](https://github.com/CSS-Tricks/AnythingZoomer).
 * [Toggle stickyShift](https://jsfiddle.net/Mottie/omrzjmsp/) with a long click on the shift key.
