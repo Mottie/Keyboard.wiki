@@ -147,6 +147,7 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
   * [Show keyboard in parent of iframe](http://jsfiddle.net/Mottie/zndkuotd/). See [issue #622](https://github.com/Mottie/Keyboard/issues/662).
 * [Use with Twitter typeahead](https://jsfiddle.net/Mottie/pvb02Lwr/). See [issue #720](https://github.com/Mottie/Keyboard/issues/720).
 * [Use with DataTable's search](https://jsfiddle.net/Mottie/fLv6ywz2/). See [issue #300](https://github.com/Mottie/Keyboard/issues/300).
+* [Replace multiple words dynamically](https://jsfiddle.net/Mottie/avjg0L6z/). See [issue #769](https://github.com/Mottie/Keyboard/issues/769).
 
 ### Use with editors
 * [Use with Codemirror](http://jsfiddle.net/Mottie/vyuuas1o/) - May not be fully implemented! See issues [#306](https://github.com/Mottie/Keyboard/issues/306#issuecomment-133707121) and [#551](https://github.com/Mottie/Keyboard/issues/551); thanks [jsbain](https://github.com/jsbain) and [@Tophgirl](https://github.com/Tophgirl)!
