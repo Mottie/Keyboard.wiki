@@ -108,7 +108,7 @@ jQuery.keyboard.language.sq = {
 
 * Include any additional combo keys used for the language within this regular expression.
 * This regular expression will override the default from `$.keyboard.comboRegex`.
-* The default contained within the `$.keyboard.comboRegex` is `/([`\'~\^\"ao])([a-z])/mig`.
+* The default contained within the `$.keyboard.comboRegex` is ```/([`\'~\^\"ao])([a-z])/mig```.
 
 <a name="combos"></a>
 ## **combos** - [Object]
