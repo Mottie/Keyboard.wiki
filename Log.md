@@ -2,6 +2,21 @@
 
 * ...
 
+### Version 1.30.2 (2020-05-11)
+
+* Core
+  * Drop input type conversion from number to text.
+  * Throw error on non-supported input types. Fixes [issue #754](https://github.com/Mottie/Keyboard/issues/754) - This is a breaking change since before the library would convert number & email types to a text type input.
+  * Fix input type detection. See [issue #754](https://github.com/Mottie/Keyboard/issues/754).
+  * Fix destroyed keyboard detection.
+  * Update sign regex based on decimal setting. See [issue #771](https://github.com/Mottie/Keyboard/issues/771).
+* Layout
+  * Updated multiple layouts: Oriya, Tamil, Telugu, Malayalam, Hindi, Kannada, Bengali, Gujarati, Marathi, Nepali, Punjabi & Urdu; all thanks to [durga598](https://github.com/durga598)!
+* Language
+  * Fix French translation. Closes [issue #781](https://github.com/Mottie/Keyboard/issues/781) 
+* Docs
+  * Fix first layouts demo.
+
 ### Version 1.30.1 (2019-06-24)
 
 * Core:
