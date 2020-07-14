@@ -84,6 +84,10 @@ Originally posted by Jeremy Satterfield in his [blog](http://jsatt.blogspot.com/
 
 ## **More Demos**
 
+**NOTE** 
+
+If the demo you open doesn't appear to work, change the jQuery version from "Edge" to something like v1.9.1 - only because JSFiddle doesn't show an option to load jQuery UI until you choose that version - but the keyboard itself should work for all jQuery versions; it's jQuery UI - the keyboard uses the [position utility](https://jqueryui.com/position/) if you set the option - that doesn't work with jQuery 3.4.1+.
+
 ### Themes
 * Basic [Light](https://jsfiddle.net/Mottie/jsh0377k/) using [keyboard-basic.css](https://github.com/Mottie/Keyboard/blob/master/css/keyboard-basic.css).
 * Basic [Dark](https://jsfiddle.net/Mottie/6dmqhLvh/) using [keyboard-dark.css](https://github.com/Mottie/Keyboard/blob/master/css/keyboard-dark.css).
