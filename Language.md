@@ -9,19 +9,23 @@ Options:
 
 ---
 
-The language definition within each layout file is set to the target the [ISO 639-1 code](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) for the language. For example, for the albanian language, the code is "sq".
+Notes:
 
-Each block within this language definition is described in more detail below.
+- **Location**: There is a a source [`languages`](https://github.com/Mottie/Keyboard/tree/master/languages) folder which is processed, compressed and copied into the [`dist/languages` folder](https://github.com/Mottie/Keyboard/tree/master/dist/languages) (don't edit the language files here because they will be over-written).
+- **File name**: The language file name and definition within each layout file is set to use the [ISO 639-1 code](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) for the language. For example, for the Albanian language, the code is "sq".
+- **Partially complete**: Some language files that have been partially complete will include `untranslated` in the file name, e.g. `ar.untranslated.js`. Any help in translating these files would be greatly appreciated.
+- **Missing**: If the language file is missing, then create the file using the aforementioned naming convention and copy/paste the content of the [`_language_template.js` file](https://github.com/Mottie/Keyboard/blob/master/languages/_language_template.js) into the new file and modify it as needed.
+- **Content**: Each block within this language definition is described in more detail below.
 
-```js
-jQuery.keyboard.language.sq = {
-	display      : [Object],
-	wheelMessage : [String],
-	comboRegex   : [RegExp],
-	combos       : [Object],
-	rtl          : [Boolean]
-}
-```
+  ```js
+  jQuery.keyboard.language.sq = {
+  	display      : [Object],
+  	wheelMessage : [String],
+  	comboRegex   : [RegExp],
+  	combos       : [Object],
+  	rtl          : [Boolean]
+  }
+  ```
 
 <a name="language"></a>
 ## **language** [String]
