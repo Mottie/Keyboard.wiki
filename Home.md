@@ -154,7 +154,7 @@ If the demo you open doesn't appear to work, change the jQuery version from "Edg
 * [Replace multiple words dynamically](https://jsfiddle.net/Mottie/avjg0L6z/). See [issue #769](https://github.com/Mottie/Keyboard/issues/769).
 * [Use select to change layout dynamically](http://jsfiddle.net/Mottie/u0g9a6sz/). See [issue #778](https://github.com/Mottie/Keyboard/issues/778).
 * [Keyboard pattern unlock](https://jsfiddle.net/Mottie/4mz0taqf/). See [issue #782](https://github.com/Mottie/Keyboard/issues/782).
-* [Add a blurred backdrop](https://jsfiddle.net/Mottie/acng12je/). Note [`backdrop-filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter) is not supported by all browsers. See [issue #802](https://github.com/Mottie/Keyboard/issues/802).
+* [Add a blurred backdrop](https://jsfiddle.net/Mottie/acng12je/). Note [`backdrop-filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter) is not supported by all browsers by default. See [issue #802](https://github.com/Mottie/Keyboard/issues/802).
 
 ### Use with editors
 * [Use with Codemirror](http://jsfiddle.net/Mottie/vyuuas1o/). May not be fully implemented! See issues [#306](https://github.com/Mottie/Keyboard/issues/306#issuecomment-133707121) and [#551](https://github.com/Mottie/Keyboard/issues/551); thanks [jsbain](https://github.com/jsbain) and [@Tophgirl](https://github.com/Tophgirl)!
