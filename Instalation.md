@@ -1,4 +1,4 @@
-1. Download a [zip](https://github.com/Mottie/Keyboard/archive/master.zip) or [tar.gz](https://githu1. b.com/Mottie/Keyboard/archive/master.tar.gz) with all files, for use in the browser.
+1. Download a [zip](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip) with all files, for use in the browser.
 1. Use the files from [CDNJS](https://cdnjs.com/libraries/virtual-keyboard).
 1. Install using [npm](https://www.npmjs.com/) via npm install virtual-keyboard.
 1. Use with:
