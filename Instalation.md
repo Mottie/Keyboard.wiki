@@ -1,6 +1,6 @@
 1. Download a [zip](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip) with all files, for use in the browser.
 1. Use the files from [CDNJS](https://cdnjs.com/libraries/virtual-keyboard).
-1. Install using [npm](https://www.npmjs.com/) via npm install virtual-keyboard.
+1. Install using [npm](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip) via npm install virtual-keyboard.
 1. Use with:
 1. Angular [ng-virtual-keyboard](https://github.com/antonio-spinelli/ng-virtual-keyboard) by [antonio-spinelli](https://github.com/antonio-spinelli) via npm install ng-virtual-keyboard.
 1. [ember-virtual-keyboard](https://github.com/SleepyWerewolf/ember-virtual-keyboard) by [SleepyWerewolf](https://github.com/SleepyWerewolf).
