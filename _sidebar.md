@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Instalation]]
 * [[FAQ]]
 * [[Setup]]
 * [[Usage]]
